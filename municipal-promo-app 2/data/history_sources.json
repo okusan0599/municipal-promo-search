@@ -18443,9 +18443,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/12122/kouhyousyo056.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:53+00:00",
+    "lastSuccessAt": "2026-11-28T21:06:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:53+00:00",
+    "nextCrawlAt": "2026-12-01T21:06:56+00:00",
     "coveredYears": [
       2025
     ],
@@ -18508,17 +18508,17 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/business/nyusatsu/1001684/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:54+00:00",
+    "lastSuccessAt": "2026-11-28T21:06:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:54+00:00",
+    "nextCrawlAt": "2026-12-01T21:06:57+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"54e8-65e60f1a4eff1\"",
-    "lastModified": "Wed, 21 Oct 2026 22:05:24 GMT",
+    "etag": "\"54e8-66157819a4851\"",
+    "lastModified": "Sat, 28 Nov 2026 15:05:24 GMT",
     "contentHash": "4a8c458a562f62ef64ee7157270cab29e220310edeb2d5e104797d1ff1a73e0f"
   },
   {
@@ -18706,107 +18706,107 @@
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:56+00:00",
+    "lastSuccessAt": "2026-11-28T21:06:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:56+00:00",
+    "nextCrawlAt": "2026-12-01T21:06:59+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "一般競争入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "18a3b477cc383fb57d78747851d1d51b4011aea7c722d69a8c807b74277462af"
+    "contentHash": "7b00ca892cdbc91da5e0c2e716accc657543c1fcf54b0d55daa01cca7736eb9f"
   },
   {
     "id": "73d81730b92a2e1a",
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/page000812.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:59+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:59+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:02+00:00",
     "coveredYears": [
       2008
     ],
     "sourceType": "result",
     "title": "平成２０年度分入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "ec96b6a7f2d7e177ca50ce8d28d016819a630d0582e69ec06476da6b28c56400"
+    "contentHash": "945995d3ae14890d98e7e5ad0d65e6b67c0d8ca6143b1032aea8a411f4118e9f"
   },
   {
     "id": "4f16195052c8045f",
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/page000823.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:59+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:59+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:03+00:00",
     "coveredYears": [
       2011
     ],
     "sourceType": "result",
     "title": "平成23年度分入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "b2a1c719d64d130074da9eef4b87b3c71f4d1fc4ca89ef93b433c2fe0dc4532a"
+    "contentHash": "5ec97330495c713a762a91b7d88785a356579c8bf25a93c07d99e89998ad0f7f"
   },
   {
     "id": "94c359d32af51009",
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/page000824.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:00+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:00+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:04+00:00",
     "coveredYears": [
       2009
     ],
     "sourceType": "result",
     "title": "平成２１年度分入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "0c961c2e26fd6a875eb08e25fb51ee3cdac07394057eb56581ea6c5837c79c06"
+    "contentHash": "3f22bfab2e4cf63b48bbbe7625b7f96053ed81c865032ad0954ba63fd009828f"
   },
   {
     "id": "d51fbbf76960de98",
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/page000826.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:00+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:00+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:05+00:00",
     "coveredYears": [
       2010
     ],
     "sourceType": "result",
     "title": "平成２２年度分入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "95510cc8863272d5c71da5f56ed281f6e5f139d8662004c1e527b578cd3ef028"
+    "contentHash": "8cc635ca08ae78f24c25d873f88f8dd156a9dbaa49f63b5ca24e85565f603d45"
   },
   {
     "id": "52e8c32bea8c3ab7",
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/page000840.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:01+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:01+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:06+00:00",
     "coveredYears": [
       2007
     ],
@@ -18817,16 +18817,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "43b59d34b3f993dc81917f5a0b8d63a2de27ed10e49e41b37b52e2332e48735f"
+    "contentHash": "7f2d94ce107d91f729c2d75aaaac5217afa3ca5e821815ea7acc6fafe6d85f7c"
   },
   {
     "id": "54412ae548143b5e",
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/page004149.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:01+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:01+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:06+00:00",
     "coveredYears": [
       2012
     ],
@@ -18837,16 +18837,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "457d351be777f5e8d32de4923bef60524e4015005a01160a6766480a16e95071"
+    "contentHash": "cb7d5917ca3a0471afe4137d612e34d18c8d1d10a577245cf92a6cd4c22d10d2"
   },
   {
     "id": "bfda9196c94a1c82",
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/shigoto-sangyo/nyusatsu-keiyaku/ippannyusatsukeka/page004668.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:02+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:02+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:07+00:00",
     "coveredYears": [
       2013
     ],
@@ -18857,16 +18857,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "aa9509dc5165b63622f9d67ebaa349f3ef9e9db8c925b32592253b173d49121a"
+    "contentHash": "eab3876b5893919ec17c5a71d0d478223aed4c2db00efb7c830599e0b772f6ed"
   },
   {
     "id": "b7e3cd1ee33f9519",
     "municipalityCode": "082058",
     "url": "https://www.city.ishioka.lg.jp/kanko_koryu/page012261.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:03+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:03+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:08+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "やさと温泉ゆりの郷施設譲渡に係る公募型プロポーザル結果について",
@@ -18875,38 +18875,38 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "6eb89cf6a67607ed61b114e428676ab08e3299ae5151efbcd81764121786cb03"
+    "contentHash": "80a74983c5ee59b94da62693397d74fcb2fa2eb9e943bb1816e751c7667ff85b"
   },
   {
     "id": "12229c212a1569ea",
     "municipalityCode": "082074",
     "url": "https://www.city.yuki.lg.jp/sangyou-machizukuri/nyuusatsu-keiyaku/kekka-kumiai/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:05+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:05+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:10+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果一覧（区画整理組合関連）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "81ddf019ce4c2716bedd2e522cb69687765db0253878a7bb05eea95525ee3060"
+    "contentHash": "80ff502a2af39459a59f16c22752a17b296ea838d88e47c6b1275227c11777fd"
   },
   {
     "id": "cc429919fa71ef2a",
     "municipalityCode": "082074",
     "url": "https://www.city.yuki.lg.jp/sangyou-machizukuri/nyuusatsu-keiyaku/kekka-kumiai/page007196.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:05+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:05+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:10+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果一覧（区画整理組合関連）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -18918,18 +18918,18 @@
     "municipalityCode": "082074",
     "url": "https://www.city.yuki.lg.jp/sangyou-machizukuri/nyuusatsu-keiyaku/kekka/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:06+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:06+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:11+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果一覧",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "4d1fe55fa0366a55907452930c2ee89c753805ec539ad4c4ea3cad4ec47a068c"
+    "contentHash": "3b15c94371315c58fffa8d0127148dd502ed41d632209ef3a6f7de61bde4875d"
   },
   {
     "id": "d6b7f079ce919ac1",
@@ -19086,45 +19086,45 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:07+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:07+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:13+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "発注見通し及び契約結果の公表",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:00:21 GMT",
-    "contentHash": "08cf40c41d6e43a568f6395aab4604b7eda2436d8241115fa47e45e17777c444"
+    "lastModified": "Sat, 28 Nov 2026 15:00:23 GMT",
+    "contentHash": "065f8455040dd04c1f320dee7ee6beec61f7aca2cab44e1767753541e30ff96f"
   },
   {
     "id": "7f073fc3955cd733",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:08+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:08+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:13+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "契約結果の公表",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:00:21 GMT",
-    "contentHash": "ffc71aa01686d8df17bc31fd6b579b0c4f01b1b60a14d8564a99ad965651f61f"
+    "lastModified": "Sat, 28 Nov 2026 15:00:23 GMT",
+    "contentHash": "e0f72c2a1bea982c339e33aa0f93122327283d1e7b794b42cea8ace998cbc21a"
   },
   {
     "id": "9d787ed9307aaf3a",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:08+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:08+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:14+00:00",
     "coveredYears": [
       2026
     ],
@@ -19134,8 +19134,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Mon, 19 Oct 2026 15:00:24 GMT",
-    "contentHash": "e51036d73af53294f1524b01659c692eddb6a2de97c24ec35796c921b7b5be60"
+    "lastModified": "Sat, 28 Nov 2026 15:00:24 GMT",
+    "contentHash": "9a06582e6ec719a9abbf7f144b121ecb17cd7fb3a26d06dc7ac7e594638d3909"
   },
   {
     "id": "b44ba320624f120c",
@@ -19466,60 +19466,60 @@
     "municipalityCode": "412023",
     "url": "https://www.city.karatsu.lg.jp/site/nyusatsu/list205.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:11+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:11+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:14+00:00",
     "coveredYears": [
       2025
     ],
     "sourceType": "result",
     "title": "入札結果などの公表（令和7年度）の一覧",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 17:01:31 GMT",
-    "contentHash": "c681212634642c9030b00eb5f0904106cc2b451681db7a53c8f6bc71c374c7c1"
+    "lastModified": "Sat, 28 Nov 2026 17:01:32 GMT",
+    "contentHash": "b6ecba68f5b137381ba273b6406c9d222847c753b64617024be534a6fe8af73d"
   },
   {
     "id": "48dd8db0c1331311",
     "municipalityCode": "412023",
     "url": "https://www.city.karatsu.lg.jp/site/nyusatsu/list212.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:12+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:12+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:15+00:00",
     "coveredYears": [
       2026
     ],
     "sourceType": "result",
     "title": "入札結果などの公表（令和8年度）の一覧",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 17:01:31 GMT",
-    "contentHash": "06929f73483435d215b7a89f7dee309aeb7f89dcb6971ca315696520a12abe42"
+    "lastModified": "Sat, 28 Nov 2026 17:01:32 GMT",
+    "contentHash": "e125a63671a418c90a06dd1ba8ab5135e4c113d1621a626b89306d6a8d40b28f"
   },
   {
     "id": "eabff973acca43b7",
     "municipalityCode": "412023",
     "url": "https://www.city.karatsu.lg.jp/site/nyusatsu/list90.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:34:13+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:34:13+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:16+00:00",
     "coveredYears": [
       2024
     ],
     "sourceType": "result",
     "title": "入札結果などの公表（令和6年度）の一覧",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 17:01:31 GMT",
-    "contentHash": "939470d4f017ff7f1d9df23bba099f6cf596e711e04adb782c2207b6dee77d51"
+    "lastModified": "Sat, 28 Nov 2026 17:01:32 GMT",
+    "contentHash": "0c34a6cad063fca96c6f2a5cdcb3bd5c4908c9f4828366e0c4a8fe029565bea2"
   },
   {
     "id": "5734d13d2464179a",
@@ -19534,7 +19534,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果などの公表（令和5年度）の一覧",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -19554,7 +19554,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果などの公表（令和4年度）の一覧",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -48319,7 +48319,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"4cda-65eeafa40ec45\"",
@@ -48357,7 +48357,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"4ab0-65eeaf7e35a9b\"",
@@ -48375,7 +48375,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約締結状況",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -48390,7 +48390,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札・見積合わせ結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -108715,17 +108715,17 @@
     "municipalityCode": "262137",
     "url": "https://www.city.nantan.kyoto.jp/www/town/124/007/000/93988/94089_1_501_6.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:57+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:57+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:00+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "プロポーザル審査結果（新庁舎太陽光発電設備設置事業）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"804b-65e4f1d0bbdc0\"",
-    "lastModified": "Wed, 21 Oct 2026 00:49:03 GMT",
+    "etag": "\"804b-65f07e83d3880\"",
+    "lastModified": "Fri, 30 Oct 2026 05:17:06 GMT",
     "contentHash": "679335ac56c3f21f570f2b175e68c05f5b3089bf457ad3b5c0a455bdae235d51"
   },
   {
@@ -108763,9 +108763,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo0917.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:57+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:57+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -108783,9 +108783,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo0910.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:58+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:58+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -108848,9 +108848,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000012673.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-21T22:33:59+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-24T22:33:59+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:04+00:00",
     "coveredYears": [
       2026
     ],
@@ -108860,8 +108860,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:46:09 GMT",
-    "contentHash": "d5ffa3e1493695f2d33bfe835f7e80680e25c6a2a6e0e328870507dedd12474f"
+    "lastModified": "Sat, 28 Nov 2026 15:46:09 GMT",
+    "contentHash": "e0124acf3bcebf25deb96f4752ab82e5d2ea907c8e1b5a1ea908a59bf8e0a322"
   },
   {
     "id": "7533e923df9669cd",
@@ -125852,9 +125852,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260930.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:35+00:00",
+    "lastSuccessAt": "2026-11-28T21:07:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:35+00:00",
+    "nextCrawlAt": "2026-12-01T21:07:16+00:00",
     "coveredYears": [
       2026
     ],
@@ -125865,7 +125865,7 @@
     "active": true,
     "etag": null,
     "lastModified": "Wed, 30 Sep 2026 02:03:27 GMT",
-    "contentHash": "d09701d223063ba9e418f6e15800ddc624a16f1528cb93c6be6d10f0e2f6fb73"
+    "contentHash": null
   },
   {
     "id": "4c397a1419904e57",
@@ -138602,74 +138602,114 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo1126.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-11-28T21:06:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-01T21:06:53+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月26日開札結果（PDF：146KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"24661-6612bd85803b8\"",
+    "lastModified": "Thu, 26 Nov 2026 11:00:01 GMT",
+    "contentHash": "58658a576ba2fdbece8bd6a865a0f2a0fc2e265034337f7899e2947c040b0bce"
   },
   {
     "id": "8dcfba20aa1e0d01",
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo1119.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-11-28T21:06:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-01T21:06:53+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月19日開札結果（PDF：144KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"23fa5-6609e31017099\"",
+    "lastModified": "Thu, 19 Nov 2026 10:00:03 GMT",
+    "contentHash": "10ffc922dc87633121ded878e3828c684a1810838ef212d624d2b262c4b5b62e"
   },
   {
     "id": "b525428816dcd366",
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo1112.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-11-28T21:06:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-01T21:06:54+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月12日開札結果（PDF：110KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"1b673-6600fb2dd1a37\"",
+    "lastModified": "Thu, 12 Nov 2026 08:00:01 GMT",
+    "contentHash": "09afc6e7ecb4c82957a2e796463099369c6045558ca917e98b38f3035e024bdb"
   },
   {
     "id": "7f8d72e9d21b72a5",
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo1105.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-11-28T21:06:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-01T21:06:55+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月5日開札結果（PDF：118KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"1d4d8-65f8713049c50\"",
+    "lastModified": "Thu, 05 Nov 2026 13:00:04 GMT",
+    "contentHash": "86d38d97823752e0b7a14dbf3368806a1e33c2277f8a37afd2847114efc15f12"
   },
   {
     "id": "6ba8166ee441456b",
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo1029.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-11-28T21:06:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-01T21:06:55+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年10月29日開札結果（PDF：119KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
+    "active": true,
+    "etag": "\"1dae7-65ef7be52afdb\"",
+    "lastModified": "Thu, 29 Oct 2026 10:00:03 GMT",
+    "contentHash": "0ac9be7ee913d030001e591c2df67acbf3b22eabc3485d8e3a2f1c2b6d4c45ce"
+  },
+  {
+    "id": "ff8419c1d6db4aa7",
+    "municipalityCode": "362069",
+    "url": "https://www.city.awa.lg.jp/docs/2026112000026/",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "土成中学校屋内運動場空調機器設置事業優先交渉権者の決定について",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true
   }
 ]
