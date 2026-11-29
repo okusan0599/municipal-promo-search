@@ -19526,9 +19526,9 @@
     "municipalityCode": "412023",
     "url": "https://www.city.karatsu.lg.jp/site/nyusatsu/list91.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:39+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:39+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:39+00:00",
     "coveredYears": [
       2023
     ],
@@ -19538,17 +19538,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 17:01:31 GMT",
-    "contentHash": "51f1a1c7f279050963e90fa0c13691259c8eb6d174356c209eaf808c97599c7c"
+    "lastModified": "Sat, 28 Nov 2026 17:01:32 GMT",
+    "contentHash": "29f4d77e4f1ddf325f74e030081b6fee6c773a26f3d593793860f3e452447021"
   },
   {
     "id": "83a09ca0d9d440ac",
     "municipalityCode": "412023",
     "url": "https://www.city.karatsu.lg.jp/site/nyusatsu/list92.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:39+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:39+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:39+00:00",
     "coveredYears": [
       2022
     ],
@@ -19558,17 +19558,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 17:01:31 GMT",
-    "contentHash": "c6db50aa9c964b44cc5074b4d6c69df63ea151726b25ada641da5a78d491f114"
+    "lastModified": "Sat, 28 Nov 2026 17:01:32 GMT",
+    "contentHash": "c8e38f1c22e46f4c382ee897cfbcbb637e9c35971a374b980f51f810efd8a5f1"
   },
   {
     "id": "4e2f40b67df02bc8",
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/9/9/9/2/6/_/%E5%85%A5%E6%9C%AD%E8%80%85%E5%8F%8A%E3%81%B3%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:40+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:40+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:40+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札者及び入札結果一覧表 (PDF 84.8KB)",
@@ -19584,54 +19584,54 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/category/d003/c006/s013/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:41+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:41+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:41+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad9673a-6b1e\"",
-    "lastModified": "Thu, 22 Oct 2026 01:30:34 GMT",
-    "contentHash": "e5b32c9bab25d39c59ae14e5821f799dc38e567c2b717ee4d8ff1ab1a7309cc3"
+    "etag": "\"6b0b8bf7-6a64\"",
+    "lastModified": "Sun, 29 Nov 2026 02:20:39 GMT",
+    "contentHash": "416529ac0b24cd105e6351f7d7b08792ec86c6c1f9bdd4dfafff1a08703d0ab9"
   },
   {
     "id": "325b0d2a2f3e5b20",
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/sm/kmc/a0001/b0002/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:42+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:42+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:41+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果の公表",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad96890-3f57\"",
-    "lastModified": "Thu, 22 Oct 2026 01:36:16 GMT",
-    "contentHash": "c67280c0db73b0874f8f0712523dc9ed4be327cc814452ad50beaa2829851b51"
+    "etag": "\"6b0b8886-3f58\"",
+    "lastModified": "Sun, 29 Nov 2026 02:05:58 GMT",
+    "contentHash": "4728acf86dc5f228fd194861325f6058790ac1920cc98b756a76a012a22330a0"
   },
   {
     "id": "1ef73328fc547892",
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/sm/kmc/a0005/b02/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:42+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:42+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:42+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果等の公表",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad968a9-773a\"",
-    "lastModified": "Thu, 22 Oct 2026 01:36:41 GMT",
-    "contentHash": "dead35702e32478775eb0c045133d74be97e85398e917da889a180db1b9214ae"
+    "etag": "\"6b0b889c-77eb\"",
+    "lastModified": "Sun, 29 Nov 2026 02:06:20 GMT",
+    "contentHash": "5a0f0e5cf89314968cd69f68c191c73779ea280fcecc4dab6624fe8186215e67"
   },
   {
     "id": "51c1a055f88c41a7",
@@ -19698,9 +19698,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/0/1/9/0/3/_/%E5%88%A5%E8%A8%98%E7%AC%AC1%E5%8F%B7%E6%A7%98%E5%BC%8F%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:51+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:51+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:48+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札者及び入札結果一覧表、総合評価一般競争入札価格評価点結果 (PDF 84.9KB)",
@@ -19716,9 +19716,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/0/2/0/5/0/_/07_%E5%88%A5%E8%A8%98%E7%AC%AC1%E5%8F%B7%E6%A7%98%E5%BC%8F%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7(HP%E7%99%BB%E8%BC%89%E7%94%A8).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:52+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:52+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:50+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札者及び入札結果一覧表 (PDF 94.8KB)",
@@ -19734,9 +19734,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/0/1/9/6/6/_/08_%E5%88%A5%E8%A8%98%E7%AC%AC1%E5%8F%B7%E6%A7%98%E5%BC%8F%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:52+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:52+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:50+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札者及び入札結果一覧表 (PDF 101KB)",
@@ -19752,9 +19752,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/0/2/0/3/1/_/07_%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C%E8%A8%98%E9%8C%B2%E8%A1%A8(%E5%AF%A9%E6%9F%BB%E4%BC%9A%E7%B5%90%E6%9E%9C%E7%B5%90%E5%90%88)HP%E6%8E%B2%E8%BC%89%E7%94%A8.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:53+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:53+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:51+00:00",
     "coveredYears": [
       2026
     ],
@@ -19772,9 +19772,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/0/2/0/5/3/_/%E5%88%A5%E8%A8%98%E7%AC%AC1%E5%8F%B7%E6%A7%98%E5%BC%8F%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7(%E3%82%A2%E3%82%A4%E3%83%8C%E5%B7%A5%E8%8A%B8%E5%93%81%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:54+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:54+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:51+00:00",
     "coveredYears": [
       2026
     ],
@@ -19792,9 +19792,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/2/0/2/0/9/1/_/%E5%85%A5%E6%9C%AD%E8%80%85%E5%8F%8A%E3%81%B3%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C%E4%B8%80%E8%A6%A7%E8%A1%A8.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:54+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:54+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:52+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札者及び入札結果一覧表 (PDF 96.2KB)",
@@ -19930,9 +19930,9 @@
     "municipalityCode": "082236",
     "url": "https://www.city.itako.lg.jp/ji/nyu-kei/nyu-kei-propo/page009046.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:56+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:56+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:54+00:00",
     "coveredYears": [
       2026
     ],
@@ -78784,7 +78784,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果等の公表",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"6af2a1d1-3fa3\"",
@@ -108883,9 +108883,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000010169.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:44+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:44+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:43+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "電子入札案件の入札結果について",
@@ -108893,17 +108893,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:46:11 GMT",
-    "contentHash": "737448b1dc152d77393b1fb7aa294f3c4b52547a9c3d9c0c0dfff2641b2c221a"
+    "lastModified": "Sat, 28 Nov 2026 15:46:12 GMT",
+    "contentHash": "8f657e1f136e45172f7dec9659a1b9280cfd41a31170450118086bdc365ef968"
   },
   {
     "id": "0ef5fea12fd8c54e",
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000012097.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:45+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:45+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:43+00:00",
     "coveredYears": [
       2026
     ],
@@ -108913,17 +108913,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:46:27 GMT",
-    "contentHash": "f71a9b7b69c30d09a281cb7a2436040bc5d2e49b77005ad1380a31a6f8d8a326"
+    "lastModified": "Sat, 28 Nov 2026 15:46:27 GMT",
+    "contentHash": "f507f99b16d4af20382f0654de943655d2486d77f2e01b261bcbfe71647dd956"
   },
   {
     "id": "08f2762a68ba5b7e",
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000012121.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:46+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:46+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:44+00:00",
     "coveredYears": [
       2026
     ],
@@ -108933,17 +108933,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:46:32 GMT",
-    "contentHash": "1be314f911b696514cfb2be8758e1f0607518df4ff5adfda76f7bec97f126242"
+    "lastModified": "Sat, 28 Nov 2026 15:46:32 GMT",
+    "contentHash": "00c547323b13a18d07bdbe274725744f21749b0bc1920daa2b9e15c6c08da36e"
   },
   {
     "id": "5b1833c071b09c69",
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000012135.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:46+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:46+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:44+00:00",
     "coveredYears": [
       2026
     ],
@@ -108953,17 +108953,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:45:49 GMT",
-    "contentHash": "835e193288accaf7c4849b7b79e32797d84a578a8f387591dbfe86bd22838a48"
+    "lastModified": "Sat, 28 Nov 2026 15:45:49 GMT",
+    "contentHash": "200b01befe7de7349c4e530c96d4bbbea9d1faacb49e588b63442b689e06e657"
   },
   {
     "id": "5cd0b3e4ff54e0b1",
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000012151.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:47+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:47+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:45+00:00",
     "coveredYears": [
       2026
     ],
@@ -108973,17 +108973,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 15:46:32 GMT",
-    "contentHash": "98aebc730e662680c40dfabdbe52f640da9e78446b78d079280ed2f97a685a07"
+    "lastModified": "Sat, 28 Nov 2026 15:46:33 GMT",
+    "contentHash": "4b7d9136f47dbe29588d15f29fd0ba642a55a1de89f75eb96da22a1a8c69f7b1"
   },
   {
     "id": "96a8ce23ffa9048a",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260924.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:47+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:47+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:45+00:00",
     "coveredYears": [
       2026
     ],
@@ -109001,9 +109001,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260918.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:48+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:48+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:46+00:00",
     "coveredYears": [
       2026
     ],
@@ -109021,9 +109021,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260917.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:49+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:49+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:46+00:00",
     "coveredYears": [
       2026
     ],
@@ -109041,9 +109041,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260916.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:49+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:49+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:47+00:00",
     "coveredYears": [
       2026
     ],
@@ -109061,9 +109061,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260915.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:50+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:50+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:48+00:00",
     "coveredYears": [
       2026
     ],
@@ -109081,9 +109081,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/db/esb/nyusatukekka.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:50+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:50+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:48+00:00",
     "coveredYears": [
       2025
     ],
@@ -109092,18 +109092,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad9673d-7571\"",
-    "lastModified": "Thu, 22 Oct 2026 01:30:37 GMT",
-    "contentHash": "3a95459d75a9e228530fb5f02699eaece05baf14bc19fc6749cfbffbe8049268"
+    "etag": "\"6b0b8ac3-849a\"",
+    "lastModified": "Sun, 29 Nov 2026 02:15:31 GMT",
+    "contentHash": "e055e2a6442ab6f31c6a07e999e210d6a92247775283afd4e881565b37fee294"
   },
   {
     "id": "ac432650bca32bfc",
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/hf/asc/142315.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:51+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:51+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:49+00:00",
     "coveredYears": [
       2026
     ],
@@ -109112,9 +109112,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad96766-9c2d\"",
-    "lastModified": "Thu, 22 Oct 2026 01:31:18 GMT",
-    "contentHash": "0f8682bd44c321e5f4f0243fe2c5ea0112e0f72789df2fc1d8fcdfc420b7165a"
+    "etag": "\"6b0b8aec-60dc\"",
+    "lastModified": "Sun, 29 Nov 2026 02:16:12 GMT",
+    "contentHash": "652ca5ad23056893535a89c3e57c91205627ad6182626ad493d1b9fa5d9e591b"
   },
   {
     "id": "04b7734a3ed716f5",
@@ -109605,7 +109605,7 @@
     "sourceType": "result_pdf",
     "title": "３．令和８年度医事業務委託契約 (PDF 25.5KB)",
     "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "priority": 3,
     "active": true,
     "etag": "\"69a786d8-65d2\"",
     "lastModified": "Wed, 04 Mar 2026 01:11:52 GMT",
@@ -125872,9 +125872,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260929.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:36+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:36+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:36+00:00",
     "coveredYears": [
       2026
     ],
@@ -125885,16 +125885,16 @@
     "active": true,
     "etag": null,
     "lastModified": "Tue, 29 Sep 2026 02:43:13 GMT",
-    "contentHash": "a0db5081e83851440ab41aba641e2b96e5b49e062b93ec42b4fdef7acac4ceec"
+    "contentHash": null
   },
   {
     "id": "075b64dec454fa0f",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202609.files/20260925.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T01:42:37+00:00",
+    "lastSuccessAt": "2026-11-29T02:22:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:37+00:00",
+    "nextCrawlAt": "2026-12-02T02:22:37+00:00",
     "coveredYears": [
       2026
     ],
@@ -125905,7 +125905,7 @@
     "active": true,
     "etag": null,
     "lastModified": "Fri, 25 Sep 2026 01:45:25 GMT",
-    "contentHash": "b5d4d3cf6d2c0eb56a3b47ca009c6188d4e1ffb7503bd359b62aeef046b3546d"
+    "contentHash": null
   },
   {
     "id": "3ff047209a655cd7",
@@ -125926,10 +125926,10 @@
     "id": "eb3bd2fbb4edc885",
     "municipalityCode": "400009",
     "url": "https://www.pref.fukuoka.lg.jp/bid-info/jinkoidochosarakusatsu.html",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-10-22T01:42:38+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T01:42:38+00:00",
+    "lastFailureAt": "2026-11-29T02:22:38+00:00",
+    "nextCrawlAt": "2026-11-29T14:22:38+00:00",
     "coveredYears": [
       2026
     ],
@@ -125940,7 +125940,8 @@
     "active": true,
     "etag": "\"ecc8-65e5d15c3f0a5\"",
     "lastModified": "Wed, 21 Oct 2026 17:29:10 GMT",
-    "contentHash": "f072d72f533c6b7f11b4066467bda240a9526db084605565f0435427d071b0d2"
+    "contentHash": "f072d72f533c6b7f11b4066467bda240a9526db084605565f0435427d071b0d2",
+    "lastError": "404 Client Error: Not Found for url: https://www.pref.fukuoka.lg.jp/bid-info/jinkoidochosarakusatsu.html"
   },
   {
     "id": "2e5ac3393e44f848",
@@ -126084,7 +126085,7 @@
       2026
     ],
     "sourceType": "result",
-    "title": "水産経営課入札結果等の公表",
+    "title": "水産経営課入札結果等の公表 水産林務部水産経営課",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
@@ -138710,6 +138711,117 @@
     "title": "土成中学校屋内運動場空調機器設置事業優先交渉権者の決定について",
     "discoveryMethod": "procurement_page",
     "priority": 3,
+    "active": true
+  },
+  {
+    "id": "03503c215bc73d5e",
+    "municipalityCode": "392014",
+    "url": "https://www.city.kochi.kochi.jp/soshiki/204/kochicity-furusato-proposal-result2026.html",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-11-29T02:22:33+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-02T02:22:33+00:00",
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "高知市ふるさと納税推進支援業務公募型プロポーザルに係る選定結果の公表について",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": "\"6ef2-6615929bb17ad\"",
+    "lastModified": "Sat, 28 Nov 2026 17:04:00 GMT",
+    "contentHash": "a357ffbed9b21444dbdba9980032f2d871f5d17d81c8ec441b212e1fb7bafc4e"
+  },
+  {
+    "id": "6206d56534651bbf",
+    "municipalityCode": "392014",
+    "url": "https://www.city.kochi.kochi.jp/soshiki/21/enokuchishitei.html",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-11-29T02:22:34+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-02T02:22:34+00:00",
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "高知市江ノ口コミュニティセンター指定候補者の選定結果について",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": "\"6b35-6615929a26f2d\"",
+    "lastModified": "Sat, 28 Nov 2026 17:03:58 GMT",
+    "contentHash": "b67dd24203956154bc60e91e552a4a236240a3764a873ee1ce18f796f31c988c"
+  },
+  {
+    "id": "4999b39346bf2b56",
+    "municipalityCode": "393860",
+    "url": "https://www.town.ino.kochi.jp/pdf/koho/202612/koho.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "休日当番医",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
+  },
+  {
+    "id": "36363a9f92479420",
+    "municipalityCode": "392014",
+    "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/186657.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "選定結果 [PDFファイル／177KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "8cb57b1e40aaa00d",
+    "municipalityCode": "262072",
+    "url": "https://www.city.joyo.kyoto.jp/0000012489.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "令和８年７月１日入札結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "4083b60ce1c99ffd",
+    "municipalityCode": "262072",
+    "url": "https://www.city.joyo.kyoto.jp/0000012769.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "令和８年10月30日入札結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "e1e798a78557968a",
+    "municipalityCode": "262072",
+    "url": "https://www.city.joyo.kyoto.jp/0000012796.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "令和８年11月19日入札結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true
   }
 ]
