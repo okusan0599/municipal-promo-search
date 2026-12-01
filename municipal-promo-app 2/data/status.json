@@ -1,84 +1,79 @@
 {
   "state": "completed",
-  "started_at": "2026-12-01T02:28:50+00:00",
-  "updated_at": "2026-12-01T02:37:06+00:00",
+  "started_at": "2026-12-01T21:25:52+00:00",
+  "updated_at": "2026-12-01T21:35:50+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
-    "count": 113,
+    "count": 114,
     "status": {
-      "state": "error",
-      "started_at": "2026-12-01T02:28:51+00:00",
-      "updated_at": "2026-12-01T02:29:25+00:00",
+      "state": "completed",
+      "started_at": "2026-12-01T21:25:53+00:00",
+      "updated_at": "2026-12-01T21:25:58+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
-      "count": 113,
-      "errors": [
-        {
-          "query": "プロモーション OR シティプロモーション OR 広報 OR 広告 OR ブランディング OR 観光 OR 誘客 OR 移住 OR 関係人口 OR 魅力発信 OR SNS OR 動画 OR 映像 OR Web OR ホームページ OR イベント OR キャンペーン OR デザイン OR クリエイティブ OR パンフレット OR ポスター OR ロゴ OR コンサルティング OR 戦略策定 OR 基本構想 OR 事業戦略 OR マーケティング OR 市場調査 OR アンケート OR 調査分析 OR AI OR 生成AI OR 人工知能 OR データ分析 OR データ活用 OR DX OR デジタル活用 OR コミュニケーション OR 広報戦略 OR パブリシティ",
-          "error": "HTTPSConnectionPool(host='www.kkj.go.jp', port=443): Read timed out. (read timeout=25)"
-        }
-      ],
+      "count": 114,
+      "errors": [],
       "current_query": null,
-      "raw_hits_sum": 0,
+      "raw_hits_sum": 3972,
       "lookback_days": 180,
       "cache_minutes": 30,
-      "message": "APIから新規データを取得できませんでした。キャッシュがあれば継続表示します。"
+      "message": "APIから最新候補を取得しました。元公示は各案件リンクで確認してください。"
     }
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 80,
-    "failed": 20,
-    "sourcesAdded": 1,
-    "historySourcesAdded": 26
+    "succeeded": 89,
+    "failed": 11,
+    "sourcesAdded": 4,
+    "historySourcesAdded": 24
   },
   "direct": {
     "processed": 50,
-    "succeeded": 37,
-    "failed": 13,
-    "projects": 144,
-    "unchanged": 3,
-    "historySourcesAdded": 123
+    "succeeded": 47,
+    "failed": 3,
+    "projects": 192,
+    "unchanged": 0,
+    "historySourcesAdded": 174
   },
   "history": {
     "processed": 30,
-    "succeeded": 29,
-    "failed": 1,
+    "succeeded": 11,
+    "failed": 19,
     "awards": 1,
-    "documents": 38,
-    "unchanged": 8
+    "documents": 30,
+    "unchanged": 0
   },
-  "statusNormalized": 31,
-  "historyLinkedProjects": 6,
+  "statusNormalized": 0,
+  "historyLinkedProjects": 52,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
     "municipalityCoverageRate": 99.9,
-    "municipalitiesWithSources": 1510,
-    "sources": 6960,
-    "projects": 5773,
-    "projectsWithDeadline": 1852,
-    "historySources": 8067,
-    "historyMunicipalities": 538,
+    "municipalitiesWithSources": 1514,
+    "sources": 6964,
+    "projects": 5825,
+    "projectsWithDeadline": 1893,
+    "historySources": 8070,
+    "historyMunicipalities": 539,
     "historyAwards": 1913,
-    "historyLinkedProjects": 572
+    "historyLinkedProjects": 574
   },
   "sourceStats": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
     "municipalityCoverageRate": 99.9,
-    "municipalitiesWithSources": 1510,
-    "sources": 6960,
-    "projects": 5773,
-    "projectsWithDeadline": 1852,
-    "historySources": 8067,
-    "historyMunicipalities": 538,
+    "municipalitiesWithSources": 1514,
+    "sources": 6964,
+    "projects": 5825,
+    "projectsWithDeadline": 1893,
+    "historySources": 8070,
+    "historyMunicipalities": 539,
     "historyAwards": 1913,
-    "historyLinkedProjects": 572,
-    "officialDirectProjects": 4168,
-    "kkjPrimaryProjects": 1605
+    "historyLinkedProjects": 574,
+    "officialDirectProjects": 4173,
+    "kkjPrimaryProjects": 1652
   },
   "errors": [],
   "message": "GitHub Actionsで全国自治体公式サイト・過去実績・官公需APIを分割収集しています。"
