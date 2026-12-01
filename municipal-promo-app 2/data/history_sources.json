@@ -10632,7 +10632,7 @@
     ],
     "sourceType": "result",
     "title": "競争入札一覧表、入札結果について（令和6年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10651,8 +10651,8 @@
       2025
     ],
     "sourceType": "result",
-    "title": "競争入札一覧表、入札結果について（令和7年度）",
-    "discoveryMethod": "result_archive_link",
+    "title": "競争入札一覧表・入札結果について（令和7年度）",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10671,8 +10671,8 @@
       2026
     ],
     "sourceType": "result",
-    "title": "競争入札一覧表、入札結果について（令和8年度）",
-    "discoveryMethod": "result_archive_link",
+    "title": "競争入札一覧表・入札結果について（令和8年度）",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10692,7 +10692,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和4年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10712,7 +10712,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和5年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10732,7 +10732,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和6年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10752,7 +10752,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和7年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10772,7 +10772,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和8年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10929,7 +10929,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "2016年10月3日 入札 平成28年度建設工事等発注予定表を更新",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -10944,7 +10944,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "2017年11月7日 入札 平成29年度建設工事等発注予定表を更新",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -11111,7 +11111,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"0c2ef931\"",
@@ -12884,7 +12884,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "第5次広陵町総合計画更新（中期基本計画策定）委託業務に係る公募型プロポーザル審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -12925,7 +12925,7 @@
     ],
     "sourceType": "result",
     "title": "広陵町空家等実態調査及び空家等対策計画策定業務委託公募型プロポーザルの審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -13360,7 +13360,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "安全の確保",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -13375,7 +13375,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "未来のための伝承・発信",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -13390,7 +13390,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "復興委員会",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -13611,7 +13611,7 @@
     ],
     "sourceType": "result",
     "title": "設計図書・入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -20958,9 +20958,9 @@
     "municipalityCode": "093611",
     "url": "https://www.town.mibu.tochigi.jp/docs/2026032600023/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:33:58+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:33:58+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:40+00:00",
     "coveredYears": [
       2026
     ],
@@ -20969,9 +20969,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"6ac2f657-10834\"",
-    "lastModified": "Mon, 05 Oct 2026 00:59:03 GMT",
-    "contentHash": "1ab5b36f9b65272048e5dbe0faeac66fa912ddb159892996389a7c9935a0c78a"
+    "etag": "\"6b08cc50-10834\"",
+    "lastModified": "Fri, 27 Nov 2026 00:18:24 GMT",
+    "contentHash": "c98bb72db50d850b10882449f2ce0c0491379d7c99df83adcc795bb301b00435"
   },
   {
     "id": "ecb825cb53b77db9",
@@ -35845,18 +35845,18 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3090/33543/R10604_itaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:33:59+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:43+00:00",
     "lastFailureAt": "2026-09-27T19:09:07+00:00",
-    "nextCrawlAt": "2026-10-25T22:33:59+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:43+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年6月4日の入札結果（委託）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"882-65e6987d5af32\"",
-    "lastModified": "Thu, 22 Oct 2026 08:20:03 GMT",
-    "contentHash": "9e5411cd5573873e9834f49bc7bdbbf1c4d0ebc9599eb67ff14ef191a4e06e09",
+    "etag": "\"2e810-5a0b21d4160c0-gzip\"",
+    "lastModified": "Fri, 13 Mar 2020 01:08:59 GMT",
+    "contentHash": "f6453e8816ece647da3e457e332358b8871a5eb0876e5f35e525ff7d793f1b24",
     "lastError": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
@@ -40453,7 +40453,7 @@
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result",
-    "title": "е…Ҙжңӯгғ»еҘ‘зҙ„гҒ®зөҗжһң(зү©е“Ғгғ»дҝ®з№•)",
+    "title": "入札・契約の結果(物品・修繕)",
     "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
@@ -40468,7 +40468,7 @@
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result",
-    "title": "е…Ҙжңӯгғ»еҘ‘зҙ„гҒ®зөҗжһңпјҲе»әиЁӯе·ҘдәӢпјү",
+    "title": "入札・契約の結果（建設工事）",
     "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
@@ -48495,7 +48495,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（業務委託・その他）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -109639,9 +109639,9 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/0/2/5/2/3/_/%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:33:53+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:33:53+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:36+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "８．医薬品購入単価契約 (PDF 57.5KB)",
@@ -109657,9 +109657,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/soshiki/23/93143.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:33:54+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:33:54+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:37+00:00",
     "coveredYears": [
       2026
     ],
@@ -109669,17 +109669,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 22:02:28 GMT",
-    "contentHash": "742e3ddb222c04d99aefbe215bf1e2288da65f0d606f1ffc9df0e3a20d9ebebc"
+    "lastModified": "Tue, 01 Dec 2026 02:02:25 GMT",
+    "contentHash": "fbdecc2dd3535889e93a965fd8e4942b32641fda17b9efa19450aac3b8e1709e"
   },
   {
     "id": "9ac03234a7ea5760",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/soshiki/64/93132.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:33:55+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:33:55+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:38+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "配管設計CADシステム導入業務委託公募型プロポーザル審査結果",
@@ -109687,17 +109687,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 22:02:27 GMT",
-    "contentHash": "8fba06cba558a6e2fed88a1eb0aada98bd1fa46dff517ea16d9e412484fa00d3"
+    "lastModified": "Tue, 01 Dec 2026 02:02:25 GMT",
+    "contentHash": "3aa1f8bc78654fe8b27420b8f0806d6f0f60a47a8f11f0677dc4723a04a3f19f"
   },
   {
     "id": "2fc0b0d322c1a478",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/soshiki/7/49878.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:33:55+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:33:55+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:39+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（文化振興課）",
@@ -109705,8 +109705,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 22:02:28 GMT",
-    "contentHash": "749536128388859ecdd4e8e7e824c735962bdc75176ca3856bc6165e9919dadc"
+    "lastModified": "Tue, 01 Dec 2026 02:02:25 GMT",
+    "contentHash": "9b977642829bf51f98ec68ccb357b393f3ab447cd5ed1b2acd06114425c8d33d"
   },
   {
     "id": "be7d826f2e961890",
@@ -109773,9 +109773,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000012/12615/R8166_2026082709202973.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:34:00+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:34:00+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:45+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "敬老会記念品贈呈事業（単価契約）",
@@ -109791,9 +109791,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000012/12615/R8152_2026082709194625.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:34:01+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:34:01+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:46+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "城陽市要介護認定等訪問調査業務委託（単価契約）",
@@ -109809,9 +109809,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000005488.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:34:02+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:34:02+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:47+00:00",
     "coveredYears": [
       2020
     ],
@@ -109821,7 +109821,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 15:46:28 GMT",
+    "lastModified": "Mon, 30 Nov 2026 15:46:27 GMT",
     "contentHash": "f8a0a84d65725145cc82370df9e09588d74922779de663496abd18f720bac045"
   },
   {
@@ -109829,9 +109829,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000005517.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:34:03+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:34:03+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:47+00:00",
     "coveredYears": [
       2020
     ],
@@ -109841,7 +109841,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 15:46:36 GMT",
+    "lastModified": "Mon, 30 Nov 2026 15:46:34 GMT",
     "contentHash": "1e67aad40fbc5075d32c70d8d31394174430df23c9d31c6d259ba1b3245f96fc"
   },
   {
@@ -109849,9 +109849,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000005601.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:34:03+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:34:03+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:48+00:00",
     "coveredYears": [
       2020
     ],
@@ -109861,7 +109861,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 15:45:56 GMT",
+    "lastModified": "Mon, 30 Nov 2026 15:45:55 GMT",
     "contentHash": "88edc2205f60398578a8d9fa1ba04f272aa74a895cac4adaebb964e25f1e4270"
   },
   {
@@ -109869,9 +109869,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000005607.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:31+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:31+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:53+00:00",
     "coveredYears": [
       2020
     ],
@@ -109881,7 +109881,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 15:46:18 GMT",
+    "lastModified": "Mon, 30 Nov 2026 15:46:17 GMT",
     "contentHash": "3c6b01fe32bb7101b140fa5eae822823e110a9e5c12134f7828b7be6ba6d9678"
   },
   {
@@ -109889,9 +109889,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/0000005626.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:32+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:32+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:54+00:00",
     "coveredYears": [
       2020
     ],
@@ -109901,7 +109901,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 22 Oct 2026 15:45:56 GMT",
+    "lastModified": "Mon, 30 Nov 2026 15:45:55 GMT",
     "contentHash": "8790ab8f2755834d6b538d26723ec374387ba459d253db85200b66e916dc779b"
   },
   {
@@ -109909,9 +109909,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000012/12230/R8092_2026043013131111.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:33+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:33+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:58+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "カラー複合機賃借事業その２（単価契約）",
@@ -109927,9 +109927,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000012/12230/R8083_2026043013131111.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:34+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:34+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:59+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "胃がん等検診業務委託（単価契約）",
@@ -109945,9 +109945,9 @@
     "municipalityCode": "262072",
     "url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000012/12230/R8096_2026043013132224.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:35+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:35+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:00+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "城陽市立図書館各コミセン間運送業務委託その３（単価契約）",
@@ -109963,27 +109963,27 @@
     "municipalityCode": "010006",
     "url": "https://www.pref.hokkaido.lg.jp/db/esb/113167.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:36+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:36+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:00+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約結果等のお知らせ",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6adab8c8-4489\"",
-    "lastModified": "Fri, 23 Oct 2026 01:30:48 GMT",
-    "contentHash": "fc1e2eec745c42deac86e0825bef0a1920d9f613b4ee4aeec271407d8052e3a8"
+    "etag": "\"6b0e2dcd-4489\"",
+    "lastModified": "Tue, 01 Dec 2026 02:15:41 GMT",
+    "contentHash": "92ee7d9d8028dac729e7e66bea643cef18311f87de641b8564a9f45dd9a4244d"
   },
   {
     "id": "7c84a9b5094aa947",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/93143_262688_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:37+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:37+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:01+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "公募型プロポーザル審査結果  [PDFファイル／82KB]",
@@ -109991,7 +109991,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 01:02:40 GMT",
+    "lastModified": "Tue, 01 Dec 2026 02:02:39 GMT",
     "contentHash": "7de2b7247f04bb8d1b86e233230294b0b49b58046bd6c89ae95e9272211419be"
   },
   {
@@ -109999,9 +109999,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/attachment/60916.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:37+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:37+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:02+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果 [PDFファイル／50KB]",
@@ -110017,9 +110017,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/93245_262959_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:39+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:39+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:03+00:00",
     "coveredYears": [
       2022
     ],
@@ -110029,7 +110029,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 01:02:40 GMT",
+    "lastModified": "Tue, 01 Dec 2026 02:02:39 GMT",
     "contentHash": "ec5c89c31dea25a1125adf4612c0c2a5055ca67b5890311eac56d0ddc30042cd"
   },
   {
@@ -110037,9 +110037,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/93245_262960_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:39+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:39+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:03+00:00",
     "coveredYears": [
       2023
     ],
@@ -110049,7 +110049,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 01:02:40 GMT",
+    "lastModified": "Tue, 01 Dec 2026 02:02:39 GMT",
     "contentHash": "ab247c016482c82a0f9d9698e4ed6487703f5ab099f39bd0ca16b5900540ccdb"
   },
   {
@@ -110057,9 +110057,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/93245_262961_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:40+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:40+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:04+00:00",
     "coveredYears": [
       2023
     ],
@@ -110069,7 +110069,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 01:02:40 GMT",
+    "lastModified": "Tue, 01 Dec 2026 02:02:39 GMT",
     "contentHash": "3562d169ca55bed39584929cdfe4089aa2dded22181bcc118c434c2d00eb016d"
   },
   {
@@ -110077,9 +110077,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/93245_262962_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:41+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:41+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:04+00:00",
     "coveredYears": [
       2023
     ],
@@ -110089,7 +110089,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 01:02:40 GMT",
+    "lastModified": "Tue, 01 Dec 2026 02:02:39 GMT",
     "contentHash": "fd532521c11f98c29e1fb10deffe8f90933d7a219b32e76bdcb3c5dae0368e93"
   },
   {
@@ -110097,9 +110097,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/93245_262963_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:41+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:41+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:05+00:00",
     "coveredYears": [
       2023
     ],
@@ -110109,7 +110109,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 01:02:41 GMT",
+    "lastModified": "Tue, 01 Dec 2026 02:02:39 GMT",
     "contentHash": "615a9dfa59a1b783605802d802d04452c3c7b39c094030d59463e958a0c2cb40"
   },
   {
@@ -110117,9 +110117,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/93245_262979_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:42+00:00",
+    "lastSuccessAt": "2026-12-01T02:37:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:42+00:00",
+    "nextCrawlAt": "2026-12-04T02:37:05+00:00",
     "coveredYears": [
       2026
     ],
@@ -110129,7 +110129,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 01:02:41 GMT",
+    "lastModified": "Tue, 01 Dec 2026 02:02:39 GMT",
     "contentHash": "4056258eeba7c16fa96754bf166cd5c99bc96e6909659bdcc24285dfbbd94caa"
   },
   {
@@ -111151,10 +111151,10 @@
     "id": "bfedc43fdca9bf8a",
     "municipalityCode": "012360",
     "url": "https://www.city.hokuto.hokkaido.jp/fs/2/5/5/0/6/1/_/R7.10itaku.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-27T19:08:29+00:00",
-    "lastFailureAt": "2026-10-25T11:57:02+00:00",
-    "nextCrawlAt": "2026-10-25T23:57:02+00:00",
+    "lastFailureAt": "2026-12-01T02:36:49+00:00",
+    "nextCrawlAt": "2026-12-02T02:36:49+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札結果 (PDF 155KB)",
@@ -127618,9 +127618,9 @@
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2026082400055/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-22T22:33:53+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-25T22:33:53+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:36+00:00",
     "coveredYears": [
       2026
     ],
@@ -127631,7 +127631,7 @@
     "active": true,
     "etag": "W/\"6ad9abf0-657a\"",
     "lastModified": "Thu, 22 Oct 2026 06:23:44 GMT",
-    "contentHash": "b936a54397114680f50070665261843a35b1068f7be0048ffbbadb45a06339c6"
+    "contentHash": null
   },
   {
     "id": "b02722b10e9a60c5",
@@ -127653,9 +127653,9 @@
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2026082400055/file_contents/file_20261022415203_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:26+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:26+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:49+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果",
@@ -127664,24 +127664,24 @@
     "active": true,
     "etag": "\"6ad9abf0-2fa07\"",
     "lastModified": "Thu, 22 Oct 2026 06:23:44 GMT",
-    "contentHash": "5437f59c11789164c2fb1f58cf4ee88bb4c5657e804d5becd09ce64640815640"
+    "contentHash": null
   },
   {
     "id": "787a6b649d5099ca",
     "municipalityCode": "093611",
     "url": "https://www.town.mibu.tochigi.jp/docs/2026032600023/file_contents/R8-12.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:28+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:28+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:51+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札結果R8-12[PDF：130KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ac2f657-2078b\"",
-    "lastModified": "Mon, 05 Oct 2026 00:59:03 GMT",
+    "etag": "\"6b08cc50-2078b\"",
+    "lastModified": "Fri, 27 Nov 2026 00:18:24 GMT",
     "contentHash": "65658ee1841c6939765b61aa49b2a0f874bdb6f3f8ca095924dd3e984611ab4f"
   },
   {
@@ -127689,9 +127689,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/zeikin/oshirase/ketteinituite.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T01:45:29+00:00",
+    "lastSuccessAt": "2026-12-01T02:36:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T01:45:29+00:00",
+    "nextCrawlAt": "2026-12-04T02:36:53+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "次期指定金融機関の優先交渉権者の選定結果",
@@ -127699,8 +127699,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 21 Oct 2026 00:00:11 GMT",
-    "contentHash": "6abedd1df1fb94baa9cad4834a470b0a2ed45220b6f7bed9277787668c6a90a7"
+    "lastModified": "Mon, 30 Nov 2026 15:00:52 GMT",
+    "contentHash": "517d3df7fc45e52523b23f7378848d4042119e44e13cc1b5d4abebd1575601e3"
   },
   {
     "id": "a46b7eb008c1f9f1",
@@ -139032,6 +139032,36 @@
     "title": "https://www.koumi-town.jp/office2/archives/db6e0333c41b0a5fa546d79097b7304374abdf04.pdf",
     "discoveryMethod": "sitemap",
     "priority": 3,
+    "active": true
+  },
+  {
+    "id": "4f4ea7d6aae40f37",
+    "municipalityCode": "030007",
+    "url": "https://www.pref.iwate.jp/shinsaifukkou/fukkounougoki/1038143/1103535.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "令和8年度岩手県東日本大震災津波追悼式",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
+  },
+  {
+    "id": "283916946124f192",
+    "municipalityCode": "093611",
+    "url": "https://www.town.mibu.tochigi.jp/docs/2026032600023/file_contents/R8-17.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "入札結果R8-17[PDF：139KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true
   }
 ]
