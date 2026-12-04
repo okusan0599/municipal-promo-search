@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2026-12-03T19:37:22+00:00",
-  "updated_at": "2026-12-03T19:45:09+00:00",
+  "started_at": "2026-12-04T10:19:03+00:00",
+  "updated_at": "2026-12-04T10:28:51+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 114,
     "status": {
       "state": "error",
-      "started_at": "2026-12-03T19:37:23+00:00",
-      "updated_at": "2026-12-03T19:37:49+00:00",
+      "started_at": "2026-12-04T10:19:04+00:00",
+      "updated_at": "2026-12-04T10:19:30+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -17,7 +17,7 @@
       "errors": [
         {
           "query": "プロモーション OR シティプロモーション OR 広報 OR 広告 OR ブランディング OR 観光 OR 誘客 OR 移住 OR 関係人口 OR 魅力発信 OR SNS OR 動画 OR 映像 OR Web OR ホームページ OR イベント OR キャンペーン OR デザイン OR クリエイティブ OR パンフレット OR ポスター OR ロゴ OR コンサルティング OR 戦略策定 OR 基本構想 OR 事業戦略 OR マーケティング OR 市場調査 OR アンケート OR 調査分析 OR AI OR 生成AI OR 人工知能 OR データ分析 OR データ活用 OR DX OR デジタル活用 OR コミュニケーション OR 広報戦略 OR パブリシティ",
-          "error": "HTTPSConnectionPool(host='www.kkj.go.jp', port=443): Read timed out."
+          "error": "HTTPSConnectionPool(host='www.kkj.go.jp', port=443): Read timed out. (read timeout=25)"
         }
       ],
       "current_query": null,
@@ -29,55 +29,55 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 79,
-    "failed": 21,
-    "sourcesAdded": 1,
-    "historySourcesAdded": 13
+    "succeeded": 85,
+    "failed": 15,
+    "sourcesAdded": 2,
+    "historySourcesAdded": 27
   },
   "direct": {
     "processed": 50,
-    "succeeded": 25,
-    "failed": 25,
-    "projects": 130,
+    "succeeded": 41,
+    "failed": 9,
+    "projects": 208,
     "unchanged": 2,
-    "historySourcesAdded": 94
+    "historySourcesAdded": 151
   },
   "history": {
     "processed": 30,
-    "succeeded": 29,
-    "failed": 1,
-    "awards": 2,
-    "documents": 110,
-    "unchanged": 10
+    "succeeded": 30,
+    "failed": 0,
+    "awards": 9,
+    "documents": 65,
+    "unchanged": 11
   },
   "statusNormalized": 41,
-  "historyLinkedProjects": 5,
+  "historyLinkedProjects": 4,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
     "municipalityCoverageRate": 99.9,
-    "municipalitiesWithSources": 1515,
-    "sources": 6965,
-    "projects": 5834,
+    "municipalitiesWithSources": 1516,
+    "sources": 6967,
+    "projects": 5838,
     "projectsWithDeadline": 1894,
-    "historySources": 8080,
+    "historySources": 8083,
     "historyMunicipalities": 539,
-    "historyAwards": 1913,
+    "historyAwards": 1917,
     "historyLinkedProjects": 574
   },
   "sourceStats": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
     "municipalityCoverageRate": 99.9,
-    "municipalitiesWithSources": 1515,
-    "sources": 6965,
-    "projects": 5834,
+    "municipalitiesWithSources": 1516,
+    "sources": 6967,
+    "projects": 5838,
     "projectsWithDeadline": 1894,
-    "historySources": 8080,
+    "historySources": 8083,
     "historyMunicipalities": 539,
-    "historyAwards": 1913,
+    "historyAwards": 1917,
     "historyLinkedProjects": 574,
-    "officialDirectProjects": 4182,
+    "officialDirectProjects": 4186,
     "kkjPrimaryProjects": 1652
   },
   "errors": [],
