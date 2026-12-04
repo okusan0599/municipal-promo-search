@@ -13146,7 +13146,7 @@
     ],
     "sourceType": "result",
     "title": "令和6年度 入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6aec131c-90c7\"",
@@ -13166,7 +13166,7 @@
     ],
     "sourceType": "result",
     "title": "令和7年度 入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6aec132b-b5d7\"",
@@ -24302,9 +24302,9 @@
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2018090600046/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T18:36:32+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T18:36:32+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:16+00:00",
     "coveredYears": [
       2018
     ],
@@ -24322,9 +24322,9 @@
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2018092800048/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T18:36:33+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T18:36:33+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:17+00:00",
     "coveredYears": [
       2018
     ],
@@ -24342,9 +24342,9 @@
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2025090300029/file_contents/251023-1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T18:36:35+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:18+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T18:36:35+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:18+00:00",
     "coveredYears": [
       2025
     ],
@@ -24355,16 +24355,16 @@
     "active": true,
     "etag": "\"6ad9c93c-6c8d7\"",
     "lastModified": "Thu, 22 Oct 2026 08:28:44 GMT",
-    "contentHash": "64be188c7350a00bb5205867a1dd788c8170acddef385415603fb27fca864b9b"
+    "contentHash": null
   },
   {
     "id": "4abc129d64d72c94",
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2025090300029/file_contents/251023-2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T18:36:37+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T18:36:37+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:19+00:00",
     "coveredYears": [
       2025
     ],
@@ -24375,16 +24375,16 @@
     "active": true,
     "etag": "\"6ad9c93c-42101\"",
     "lastModified": "Thu, 22 Oct 2026 08:28:44 GMT",
-    "contentHash": "2f56a4b6264193fb13ebd66d9ea1a73773e791e45b04fcdd779ac2bbafca4e13"
+    "contentHash": null
   },
   {
     "id": "c19b8f6a3185bc94",
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2026050700026/file_contents/260507-1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T18:36:38+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T18:36:38+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:21+00:00",
     "coveredYears": [
       2026
     ],
@@ -24393,18 +24393,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad0684c-30885\"",
-    "lastModified": "Thu, 15 Oct 2026 05:44:44 GMT",
-    "contentHash": "59d59d46ca3f6e7fe0e97a8fa4109514c720606f81fa92fc346b49f91c13b074"
+    "etag": "\"6afe89db-3bdea\"",
+    "lastModified": "Thu, 19 Nov 2026 05:32:11 GMT",
+    "contentHash": "9e68e69db18652b8d25c25a3b43170007b9e4ed6ca888258e03f8ba0c6c7365e"
   },
   {
     "id": "c6c4a6d90999ab1e",
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2026050700026/file_contents/260507-2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T18:36:39+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:22+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T18:36:39+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:22+00:00",
     "coveredYears": [
       2026
     ],
@@ -24413,18 +24413,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad0684c-2677f\"",
-    "lastModified": "Thu, 15 Oct 2026 05:44:44 GMT",
-    "contentHash": "f2ff21c0e05b469627f24aa0d1a2d054632428c047df8b33059de272301620b5"
+    "etag": "\"6afe89dc-2a9ef\"",
+    "lastModified": "Thu, 19 Nov 2026 05:32:12 GMT",
+    "contentHash": "13152a3010b921ef8e20b07a02a0136d99a3e408a28b8947def725a9601b549f"
   },
   {
     "id": "d90c8cbf98a0a557",
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2026061200133/file_contents/250401-1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T18:36:40+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T18:36:40+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:23+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "釜石市市営建設工事等及び財産の買入れ等に係る入札結果等公表要領[PDF：98.5KB]",
@@ -24485,9 +24485,9 @@
     "municipalityCode": "032115",
     "url": "https://www.city.kamaishi.iwate.jp/docs/2026071500018/file_contents/250401-1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:39+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:39+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:27+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "釜石市市営建設工事等及び財産の買入れ等に係る入札結果等公表要領[PDF：98.5KB]",
@@ -24548,9 +24548,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/070926入札結果（下水道）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:40+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:40+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:28+00:00",
     "coveredYears": [
       2025
     ],
@@ -24559,8 +24559,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-16c91\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-16c91\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "a2ef4a6718cc5e317424e2b4e4b3d57f52c6faff0455fb734f6acaf70c4554ab"
   },
   {
@@ -24568,9 +24568,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/071009入札結果（下水道）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:41+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:41+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:29+00:00",
     "coveredYears": [
       2025
     ],
@@ -24579,8 +24579,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-118fa\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-118fa\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "7124482b1f52fcd4164961656e90830e43b4c5e71077985da4320ea497b3a94f"
   },
   {
@@ -24588,9 +24588,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/071107入札結果（下水道）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:42+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:42+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:30+00:00",
     "coveredYears": [
       2025
     ],
@@ -24599,8 +24599,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-11c7a\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-11c7a\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "2dfd80b0e6ae263b264017e27e143c1c8ee9a698f90fc5beeb1348099b12cc47"
   },
   {
@@ -24608,9 +24608,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/0716入札結果（下水道事業）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:43+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:43+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:31+00:00",
     "coveredYears": [
       2025
     ],
@@ -24619,8 +24619,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-11cae\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-11cae\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "80d1fa4aa87139b9934ffdd774f976ebc05960e7bcb246cb1f7a585d0ae1937b"
   },
   {
@@ -24628,9 +24628,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/滝沢市上下水道事業建設改良工事等に係る入札及び契約に関する事項の公表規程.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:44+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:44+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:32+00:00",
     "coveredYears": [
       2015
     ],
@@ -24639,8 +24639,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-17934\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-17934\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "53d6c3e6d7862300899dd88237ac48494fb54ec986d04321d432056e0f5c9edd"
   },
   {
@@ -24648,9 +24648,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/080806入札結果（下水道）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:45+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:45+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:33+00:00",
     "coveredYears": [
       2026
     ],
@@ -24659,8 +24659,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-11c64\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-11c64\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "770afe0ec35d90e08bb33482a480b77eda05bee9f60bea80b2ba4c68668aea7c"
   },
   {
@@ -24668,9 +24668,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/080723入札結果（下水道）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:46+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:46+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:34+00:00",
     "coveredYears": [
       2026
     ],
@@ -24679,8 +24679,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-11f2a\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-11f2a\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "0e8f16859d5529ed4a97a9af9e468392ac723a0ade47ea9cd0cb7075b4d57069"
   },
   {
@@ -24688,9 +24688,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/080529入札結果（下水道）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:47+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:47+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:35+00:00",
     "coveredYears": [
       2026
     ],
@@ -24699,8 +24699,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-11faa\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-11faa\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "71684d3ec9dce0de188bcb33ac09e0c30ca4f1411b022f718c2fe068581184e2"
   },
   {
@@ -24708,9 +24708,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001491_00/入札結果/080323入札結果（下水道事業）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:48+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:48+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:35+00:00",
     "coveredYears": [
       2026
     ],
@@ -24719,8 +24719,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad711c7-147ad\"",
-    "lastModified": "Tue, 20 Oct 2026 07:01:27 GMT",
+    "etag": "\"6ae19bd8-147ad\"",
+    "lastModified": "Wed, 28 Oct 2026 06:53:12 GMT",
     "contentHash": "f6b15d995b0edc35c7a8f6396c7cb10258c85dab35a5c9e95765d458dc72e745"
   },
   {
@@ -24728,9 +24728,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001300_00/R8.7.23　入札結果（水道）.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:48+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:48+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:37+00:00",
     "coveredYears": [
       2026
     ],
@@ -24739,8 +24739,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aacd737-105cd\"",
-    "lastModified": "Fri, 18 Sep 2026 06:16:23 GMT",
+    "etag": "\"6ad97207-105cd\"",
+    "lastModified": "Thu, 22 Oct 2026 02:16:39 GMT",
     "contentHash": "7b4a82dca27a016580bd26a2db8a070080d02e0fa6ab238a9d27bef4c3e45452"
   },
   {
@@ -24748,9 +24748,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001300_00/令和8年7月3日入札結果.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:50+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:50+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:38+00:00",
     "coveredYears": [
       2026
     ],
@@ -24759,8 +24759,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aacd737-195d0\"",
-    "lastModified": "Fri, 18 Sep 2026 06:16:23 GMT",
+    "etag": "\"6ad97207-195d0\"",
+    "lastModified": "Thu, 22 Oct 2026 02:16:39 GMT",
     "contentHash": "a49661473217bcaefb49dc627f43c93aac7c7be19b7c6bda1e8f51a705d1f942"
   },
   {
@@ -24768,9 +24768,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001300_00/入札結果/0716入札結果.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:50+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:50+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:38+00:00",
     "coveredYears": [
       2025
     ],
@@ -24779,8 +24779,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aacd737-1a094\"",
-    "lastModified": "Fri, 18 Sep 2026 06:16:23 GMT",
+    "etag": "\"6ad97207-1a094\"",
+    "lastModified": "Thu, 22 Oct 2026 02:16:39 GMT",
     "contentHash": "1bf7ffbcde123db38e1ac8b1088c6833f1dc0907373dfd85529893b6350de52e"
   },
   {
@@ -24788,9 +24788,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001300_00/入札結果/0724入札結果.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:51+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:51+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:39+00:00",
     "coveredYears": [
       2025
     ],
@@ -24799,8 +24799,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aacd737-179ee\"",
-    "lastModified": "Fri, 18 Sep 2026 06:16:23 GMT",
+    "etag": "\"6ad97207-179ee\"",
+    "lastModified": "Thu, 22 Oct 2026 02:16:39 GMT",
     "contentHash": "1c9a5b171d842832be3288fd724c52e330fedd8d4ee9ced6c968e26db87fb03c"
   },
   {
@@ -24808,9 +24808,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001300_00/滝沢市上下水道事業建設改良工事等に係る入札及び契約に関する事項の公表規程.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:52+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:52+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:40+00:00",
     "coveredYears": [
       2015
     ],
@@ -24819,8 +24819,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aacd737-17934\"",
-    "lastModified": "Fri, 18 Sep 2026 06:16:23 GMT",
+    "etag": "\"6ad97207-17934\"",
+    "lastModified": "Thu, 22 Oct 2026 02:16:39 GMT",
     "contentHash": "53d6c3e6d7862300899dd88237ac48494fb54ec986d04321d432056e0f5c9edd"
   },
   {
@@ -24828,9 +24828,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001300_00/入札結果（R8）/R8.5.14入札結果_水道.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:53+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:53+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:42+00:00",
     "coveredYears": [
       2026
     ],
@@ -24839,8 +24839,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aacd737-37616\"",
-    "lastModified": "Fri, 18 Sep 2026 06:16:23 GMT",
+    "etag": "\"6ad97207-37616\"",
+    "lastModified": "Thu, 22 Oct 2026 02:16:39 GMT",
     "contentHash": "c1c0813da763b4e0befe9f09ac713bd740ffe03c0faa93e75a20f2cb39a9186e"
   },
   {
@@ -24848,9 +24848,9 @@
     "municipalityCode": "032166",
     "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000001300_00/入札結果（R8）/R8.4.23入札結果_水道.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:53+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:53+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:42+00:00",
     "coveredYears": [
       2026
     ],
@@ -24859,8 +24859,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aacd737-10f6a\"",
-    "lastModified": "Fri, 18 Sep 2026 06:16:23 GMT",
+    "etag": "\"6ad97207-10f6a\"",
+    "lastModified": "Thu, 22 Oct 2026 02:16:39 GMT",
     "contentHash": "2e65cee8e2f342ca16ac10894dd2239ce7813d958fd54036feb388dd2865e010"
   },
   {
@@ -24988,9 +24988,9 @@
     "municipalityCode": "121002",
     "url": "https://www.city.chiba.jp/business/hatchu/nyusatsujoho/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:54+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:54+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:43+00:00",
     "coveredYears": [
       2008
     ],
@@ -25203,40 +25203,40 @@
     "municipalityCode": "122076",
     "url": "https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/kekka/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:56+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:56+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:45+00:00",
     "coveredYears": [
       2019
     ],
     "sourceType": "result",
     "title": "入札結果（契約課による発注案件）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 21:30:17 GMT",
-    "contentHash": "c97e1211f7062fcccf0a7089b1fb012d65a0dcd5a68ba6418d741468208cffa8"
+    "lastModified": "Fri, 04 Dec 2026 18:01:17 GMT",
+    "contentHash": "2f74a4258f69b613e5ac76937d3d118525c517790f5275bdbb08d38a0f3a4a92"
   },
   {
     "id": "e56ef9df51e542b6",
     "municipalityCode": "122076",
     "url": "https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/kekka_tantou/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:56+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:56+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:45+00:00",
     "coveredYears": [
       2019
     ],
     "sourceType": "result",
     "title": "入札結果（事業担当課による発注案件）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 21:30:17 GMT",
-    "contentHash": "d78b927ae3c04f4b887ea52297730ec5ead71d1282231e14a3c6fb9bbdae52a0"
+    "lastModified": "Fri, 04 Dec 2026 18:01:19 GMT",
+    "contentHash": "27f19885ab5cf784780f6c695f0588c398f2c089d54382022ad632337c8a276b"
   },
   {
     "id": "4e648728ad70d216",
@@ -25264,7 +25264,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約について",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -25288,18 +25288,18 @@
     "municipalityCode": "122262",
     "url": "https://www.city.futtsu.lg.jp/0000008166.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-23T22:25:57+00:00",
+    "lastSuccessAt": "2026-12-04T19:54:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:57+00:00",
+    "nextCrawlAt": "2026-12-07T19:54:46+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "富津市外国人英語指導助手活用事業に係る指名型プロポーザル方式の審査結果",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"ad05-65e833d84fffc\"",
-    "lastModified": "Fri, 23 Oct 2026 15:00:26 GMT",
-    "contentHash": "a077bba3f863824638630561fe2d16dfe9e80e1a588464fda415f45db2715355"
+    "etag": "\"acb5-661d0233dc6fa\"",
+    "lastModified": "Fri, 04 Dec 2026 15:00:32 GMT",
+    "contentHash": "668b394530a7dda45571ca56c137703221c488aff5e0c333b5fca250d9e60e2d"
   },
   {
     "id": "c1deae0ce8f02b51",
@@ -25455,10 +25455,10 @@
     "id": "702dee4e76a0f24c",
     "municipalityCode": "122297",
     "url": "https://www.city.sodegaura.lg.jp/life/17/150/1269/",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-10-23T22:25:58+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-26T22:25:58+00:00",
+    "lastFailureAt": "2026-12-04T19:54:47+00:00",
+    "nextCrawlAt": "2026-12-05T07:54:47+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
@@ -25467,7 +25467,8 @@
     "active": true,
     "etag": null,
     "lastModified": "Fri, 23 Oct 2026 22:15:36 GMT",
-    "contentHash": "b2cd4e75c02bafc1bec120bdb3feb02603acdb57a505e4cbd51703c72531cf1c"
+    "contentHash": "b2cd4e75c02bafc1bec120bdb3feb02603acdb57a505e4cbd51703c72531cf1c",
+    "lastError": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
     "id": "8ebd1aa5fb451344",
@@ -38989,10 +38990,10 @@
     "id": "3e21a86c8347c8ff",
     "municipalityCode": "082112",
     "url": "https://www.city.joso.lg.jp/data/doc/1787818685_doc_134_0.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-28T17:49:47+00:00",
-    "lastFailureAt": "2026-10-26T06:37:55+00:00",
-    "nextCrawlAt": "2026-10-26T18:37:55+00:00",
+    "lastFailureAt": "2026-12-04T19:54:27+00:00",
+    "nextCrawlAt": "2026-12-05T19:54:27+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札結果_R8.8.27 [PDF形式／289.78KB]",
