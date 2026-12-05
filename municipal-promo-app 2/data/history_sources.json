@@ -26290,9 +26290,9 @@
     "municipalityCode": "131067",
     "url": "https://www.city.taito.lg.jp/gakushu/sports/sportssisetsuichiran/riverside/20250418.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:19+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:19+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:11+00:00",
     "coveredYears": [
       2025
     ],
@@ -26310,9 +26310,9 @@
     "municipalityCode": "131067",
     "url": "https://www.city.taito.lg.jp/jigyosha/keiyaku/proposal/eakon_yusen.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:20+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:20+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:12+00:00",
     "coveredYears": [
       2026
     ],
@@ -26321,18 +26321,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"587b-65e2a78993d2c\"",
-    "lastModified": "Mon, 19 Oct 2026 05:06:05 GMT",
-    "contentHash": "ba40399a8a64e56770119c9518ca965bf05ec5761f2898666fbdb5f387ec44a5"
+    "etag": "W/\"5469-661a05fcd3c37\"",
+    "lastModified": "Wed, 02 Dec 2026 06:01:30 GMT",
+    "contentHash": "a56d0e29052576d9c3ed453d4c8b25030dccdf3d5adfb5ea950a12627c7f703e"
   },
   {
     "id": "2d3778c315cc1814",
     "municipalityCode": "131067",
     "url": "https://www.city.taito.lg.jp/jigyosha/keiyaku/proposal/edoikikousyodou.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:20+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:20+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:13+00:00",
     "coveredYears": [
       2026
     ],
@@ -26341,9 +26341,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"586e-65e2a789a23a5\"",
-    "lastModified": "Mon, 19 Oct 2026 05:06:05 GMT",
-    "contentHash": "91961424a0301d010a13eecb2be0d9127803454570ab3c84ead83ad11195b4d1"
+    "etag": "W/\"545c-661a05fcde048\"",
+    "lastModified": "Wed, 02 Dec 2026 06:01:30 GMT",
+    "contentHash": "ae32cffdde157d53ac7934f8bbece767e6e6b9bb2605d691047db327faef7711"
   },
   {
     "id": "b2ed0881c2949221",
@@ -26858,18 +26858,18 @@
     "municipalityCode": "142069",
     "url": "https://www.city.odawara.kanagawa.jp/field/envi/envi_topics/p41866.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:47:54+00:00",
+    "lastSuccessAt": "2026-12-05T12:17:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:47:54+00:00",
+    "nextCrawlAt": "2026-12-08T12:17:57+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "ごみ収集車両運行管理システム運用業務委託に係る公募型プロポーザルについて【選定結果】",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"1d0fa-65e85fae2b4ee-gzip\"",
-    "lastModified": "Fri, 23 Oct 2026 18:16:33 GMT",
-    "contentHash": "e67a974dfdbc8a7920382f721062490c32b85a822ea24b7e04e7617b32617a6f"
+    "etag": "\"1d0fa-661a03b315111-gzip\"",
+    "lastModified": "Wed, 02 Dec 2026 05:51:16 GMT",
+    "contentHash": "9b5b95689d486f99346fe6655655bf9d7c9ffc09ce923fdb28b1d4c4f54bc6a0"
   },
   {
     "id": "2e96f0364dc338df",
@@ -26882,7 +26882,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "01_小田原市ごみ収集車両運行管理システム運用業務委託公募型プロポーザル実施要領 PDF形式 ：601ＫＢ",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -26897,7 +26897,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "03_小田原市ごみ収集車両運行管理システム運用業務評価基準表 PDF形式 ：152.6ＫＢ",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -26912,7 +26912,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "02_小田原市ごみ収集車両運行管理システム運用業務仕様書 PDF形式 ：557.4ＫＢ",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -26927,7 +26927,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "質問回答書 PDF形式 ：464.1ＫＢ",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -26936,9 +26936,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/butupin.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:47:56+00:00",
+    "lastSuccessAt": "2026-12-05T12:17:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:47:56+00:00",
+    "nextCrawlAt": "2026-12-08T12:17:58+00:00",
     "coveredYears": [
       2018
     ],
@@ -26956,9 +26956,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/konnsaru.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:47:57+00:00",
+    "lastSuccessAt": "2026-12-05T12:17:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:47:57+00:00",
+    "nextCrawlAt": "2026-12-08T12:17:59+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "測量及び建設コンサルタント等業務入札結果一覧 (PDFファイル: 171.3KB)",
@@ -26974,9 +26974,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:47:58+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:47:58+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:00+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "建設工事入札結果一覧 (PDFファイル: 189.7KB)",
@@ -26992,9 +26992,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/snota.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:47:58+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:47:58+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:00+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "その他委託業務入札結果一覧 (PDFファイル: 204.9KB)",
@@ -27010,9 +27010,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/tatemono.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:47:59+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:47:59+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:01+00:00",
     "coveredYears": [
       2018
     ],
@@ -27030,9 +27030,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/0001kouji2_02.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:48:00+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:48:00+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:02+00:00",
     "coveredYears": [
       2022
     ],
@@ -27050,9 +27050,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/0002konsaru2_02.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:48:00+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:48:00+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:03+00:00",
     "coveredYears": [
       2022
     ],
@@ -27070,9 +27070,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/0003bupin1_02.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T01:48:01+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T01:48:01+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:03+00:00",
     "coveredYears": [
       2022
     ],
@@ -27090,9 +27090,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/0004sonota2_02.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:17+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:17+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:10+00:00",
     "coveredYears": [
       2022
     ],
@@ -27110,9 +27110,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/01kouji5_02.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:21+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:21+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:13+00:00",
     "coveredYears": [
       2022
     ],
@@ -27130,9 +27130,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/00152933.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:22+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:22+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:14+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "物品関係入札結果一覧(7月〜9月) (PDFファイル: 306.3KB)",
@@ -27148,9 +27148,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/06879585.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:22+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:22+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:15+00:00",
     "coveredYears": [
       2019
     ],
@@ -27168,9 +27168,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/12007080.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:23+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:23+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:15+00:00",
     "coveredYears": [
       2019
     ],
@@ -27188,9 +27188,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/13594143.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:24+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:24+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:16+00:00",
     "coveredYears": [
       2019
     ],
@@ -27208,9 +27208,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/16382651.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:25+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:25+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:17+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "建設工事入札結果一覧(10月〜12月) (PDFファイル: 153.2KB)",
@@ -27226,9 +27226,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/89723341.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:25+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:18+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:25+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:18+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "建設工事入札結果一覧(4月〜6月) (PDFファイル: 130.2KB)",
@@ -27244,9 +27244,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/91150823.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:26+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:18+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:26+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:18+00:00",
     "coveredYears": [
       2019
     ],
@@ -27264,9 +27264,9 @@
     "municipalityCode": "472123",
     "url": "https://www.city.tomigusuku.lg.jp/material/files/group/26/buxtupin.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T07:33:27+00:00",
+    "lastSuccessAt": "2026-12-05T12:18:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T07:33:27+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:19+00:00",
     "coveredYears": [
       2019
     ],
@@ -39276,10 +39276,10 @@
     "id": "49e636c9218edf61",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/gyousei/sangyoubusiness/nyuusatsukeiyaku/nyuusatu/nyusatsukekkanokohyo/001247.html",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-28T17:49:59+00:00",
-    "lastFailureAt": "2026-10-26T14:29:07+00:00",
-    "nextCrawlAt": "2026-10-27T02:29:07+00:00",
+    "lastFailureAt": "2026-12-05T12:18:05+00:00",
+    "nextCrawlAt": "2026-12-06T12:18:05+00:00",
     "coveredYears": [
       2010,
       2011
@@ -39298,10 +39298,10 @@
     "id": "bce1cbd92ae69ae6",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/gyousei/sangyoubusiness/nyuusatsukeiyaku/nyuusatu/nyusatsukekkanokohyo/001248.html",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-28T17:50:00+00:00",
-    "lastFailureAt": "2026-10-26T14:29:08+00:00",
-    "nextCrawlAt": "2026-10-27T02:29:08+00:00",
+    "lastFailureAt": "2026-12-05T12:18:06+00:00",
+    "nextCrawlAt": "2026-12-06T12:18:06+00:00",
     "coveredYears": [
       2011,
       2012
@@ -39320,10 +39320,10 @@
     "id": "6a2266d064ae023f",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/gyousei/sangyoubusiness/nyuusatsukeiyaku/nyuusatu/nyusatsukekkanokohyo/001249.html",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-28T17:50:00+00:00",
-    "lastFailureAt": "2026-10-26T14:29:08+00:00",
-    "nextCrawlAt": "2026-10-27T02:29:08+00:00",
+    "lastFailureAt": "2026-12-05T12:18:06+00:00",
+    "nextCrawlAt": "2026-12-06T12:18:06+00:00",
     "coveredYears": [
       2012,
       2013
@@ -39342,10 +39342,10 @@
     "id": "6a2fa953fe1cc7d4",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/gyousei/sangyoubusiness/nyuusatsukeiyaku/nyuusatu/nyusatsukekkanokohyo/001250.html",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-28T23:28:19+00:00",
-    "lastFailureAt": "2026-10-26T14:29:09+00:00",
-    "nextCrawlAt": "2026-10-27T02:29:09+00:00",
+    "lastFailureAt": "2026-12-05T12:18:07+00:00",
+    "nextCrawlAt": "2026-12-06T12:18:07+00:00",
     "coveredYears": [
       2013,
       2014
@@ -39364,10 +39364,10 @@
     "id": "cc95ba29f1389d2d",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/gyousei/sangyoubusiness/nyuusatsukeiyaku/nyuusatu/nyusatsukekkanokohyo/001251.html",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-28T23:28:19+00:00",
-    "lastFailureAt": "2026-10-26T14:29:09+00:00",
-    "nextCrawlAt": "2026-10-27T02:29:09+00:00",
+    "lastFailureAt": "2026-12-05T12:18:08+00:00",
+    "nextCrawlAt": "2026-12-06T12:18:08+00:00",
     "coveredYears": [
       2014,
       2015
@@ -49138,10 +49138,10 @@
     "id": "707ec64beb779210",
     "municipalityCode": "350001",
     "url": "https://www.pref.yamaguchi.lg.jp/soshiki/183/361254.html",
-    "failureCount": 2,
+    "failureCount": 3,
     "lastSuccessAt": "2026-09-09T22:44:17+00:00",
-    "lastFailureAt": "2026-10-26T06:37:41+00:00",
-    "nextCrawlAt": "2026-10-27T06:37:41+00:00",
+    "lastFailureAt": "2026-12-05T12:18:09+00:00",
+    "nextCrawlAt": "2026-12-08T12:18:09+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "「やまぐちP R I D E」の醸成に向けた地域連携教育の効果検証実施業務委託公募型プロポーザル審査結果について",
@@ -112357,10 +112357,10 @@
     "id": "7adebee0341bbe08",
     "municipalityCode": "082261",
     "url": "https://www.city.naka.lg.jp/data/doc/1789362623_doc_621_0.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-09-28T23:28:16+00:00",
-    "lastFailureAt": "2026-10-26T14:29:09+00:00",
-    "nextCrawlAt": "2026-10-27T02:29:09+00:00",
+    "lastFailureAt": "2026-12-05T12:18:09+00:00",
+    "nextCrawlAt": "2026-12-06T12:18:09+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "指名競争入札結果（Ｒ８） [PDF形式／789.37KB]",
@@ -139354,5 +139354,38 @@
     "etag": "W/\"58b4-661a05fd133db\"",
     "lastModified": "Wed, 02 Dec 2026 06:01:30 GMT",
     "contentHash": "d98730081020ca7b76f7ea461b24841ad0e56f4c438b51fb9d5b7f50c3b1c6d0"
+  },
+  {
+    "id": "c8adacc428b26dec",
+    "municipalityCode": "092118",
+    "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/25359.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-12-05T12:17:56+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-08T12:17:56+00:00",
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "被災者支援システムプロポーザル審査結果 [PDFファイル／72KB]",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": null,
+    "lastModified": "Fri, 27 Nov 2026 08:15:08 GMT",
+    "contentHash": "881bb73cd4300779fdac1b2a36a9e86cc48e594774a5870acae026ab53ba6783"
+  },
+  {
+    "id": "ba952d67503a1176",
+    "municipalityCode": "205834",
+    "url": "https://www.town.shinano.lg.jp/docs/14601107.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "信濃町町有施設照明のLED化業務委託に係わる公募型プロポーザルの結果公表について",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
   }
 ]
