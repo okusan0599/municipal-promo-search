@@ -15890,7 +15890,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（教育委員会）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"6b01b361-a041\"",
@@ -15930,7 +15930,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（農業委員会事務局）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"6b01b372-9e70\"",
@@ -15948,7 +15948,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -30299,9 +30299,9 @@
     "municipalityCode": "034835",
     "url": "https://www.town.iwaizumi.lg.jp/docs/2018041600019/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:09+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:09+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:46+00:00",
     "coveredYears": [
       2018
     ],
@@ -30310,18 +30310,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad9a984-675a\"",
-    "lastModified": "Thu, 22 Oct 2026 06:13:24 GMT",
-    "contentHash": "4d3833ba7475b7eac44400d189e9a28e0f54ba114734f6b58b3b1f2e7061403c"
+    "etag": "\"6b110bb9-6761\"",
+    "lastModified": "Thu, 03 Dec 2026 06:27:05 GMT",
+    "contentHash": "66308b9e8492c4c1b8ab639c9c52e7f3f11e6a48b10c5cca14ae1725e9a8a0f7"
   },
   {
     "id": "f4e86ecca2468f4f",
     "municipalityCode": "034835",
     "url": "https://www.town.iwaizumi.lg.jp/docs/2019071200019/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:10+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:10+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:47+00:00",
     "coveredYears": [
       2019
     ],
@@ -30330,18 +30330,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad9a984-6574\"",
-    "lastModified": "Thu, 22 Oct 2026 06:13:24 GMT",
-    "contentHash": "9d55600c7cad93ba731e5fff59fd3da298760e059f37e6d3f3618ee51e367a79"
+    "etag": "\"6b110bb8-657b\"",
+    "lastModified": "Thu, 03 Dec 2026 06:27:04 GMT",
+    "contentHash": "8f430b03504f6bf081fc11ef1dbf6e14f5c84ea3ebc6263a3086a78b612c4e0a"
   },
   {
     "id": "2118ac062136de11",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/4/1/20559.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:12+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:12+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:47+00:00",
     "coveredYears": [
       2025,
       2026
@@ -30351,18 +30351,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2e9b-a624\"",
-    "lastModified": "Thu, 22 Oct 2026 15:41:15 GMT",
-    "contentHash": "9c5e2b31d58fc556aa5d6e7f5c90426e6b8e3d919aa185eb26214a06d870bcf9"
+    "etag": "\"6b0d9a3a-a620\"",
+    "lastModified": "Mon, 30 Nov 2026 15:46:02 GMT",
+    "contentHash": "485cd10be49637dc6b5b247f4b3b28e44c2e61e85622b5087b8b66af0826674f"
   },
   {
     "id": "308f661a3e15bf5c",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/4/1/8527.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:12+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:12+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:48+00:00",
     "coveredYears": [
       2024,
       2025
@@ -30372,18 +30372,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2d94-aeed\"",
-    "lastModified": "Thu, 22 Oct 2026 15:36:52 GMT",
-    "contentHash": "78ae1201b1a0e2695a2756a84de864f90ebe6e3063986516ce2f973cbbcb2ca9"
+    "etag": "\"6b0d9933-aee9\"",
+    "lastModified": "Mon, 30 Nov 2026 15:41:39 GMT",
+    "contentHash": "e4fbde0ae33163b63171adaf952ccebb33b72fc57e846f239ac2f800e5d4bec2"
   },
   {
     "id": "74c0a8408116c268",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/2/18791.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:13+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:13+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:49+00:00",
     "coveredYears": [
       2024,
       2025
@@ -30393,18 +30393,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2bcd-c807\"",
-    "lastModified": "Thu, 22 Oct 2026 15:29:17 GMT",
-    "contentHash": "a29612346f946399d841f9a79cb9fb9b26461729f5142795e61161afa1f34207"
+    "etag": "\"6b0d975a-c803\"",
+    "lastModified": "Mon, 30 Nov 2026 15:33:46 GMT",
+    "contentHash": "7245996036e86c48a6c76f37477dc8bd58219a52d6347bbd947c56301968dfe0"
   },
   {
     "id": "99c8c320d7c72f74",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/2/20728.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:13+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:13+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:49+00:00",
     "coveredYears": [
       2025,
       2026
@@ -30414,18 +30414,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2bea-c278\"",
-    "lastModified": "Thu, 22 Oct 2026 15:29:46 GMT",
-    "contentHash": "c14c2324dbb1fe2db9d3c8d569a77c39b8eb0f94f6921e2c69628d73922389db"
+    "etag": "\"6b0d977c-c274\"",
+    "lastModified": "Mon, 30 Nov 2026 15:34:20 GMT",
+    "contentHash": "0cd4d022a2f8a589816daff9197c84282aa155181b50d591bb6821cfeb5080be"
   },
   {
     "id": "90725dae116ce7eb",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/2/22507.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:14+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:14+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:50+00:00",
     "coveredYears": [
       2026
     ],
@@ -30434,18 +30434,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2c16-b219\"",
-    "lastModified": "Thu, 22 Oct 2026 15:30:30 GMT",
-    "contentHash": "505e2b7a484d2d108254f2cb9b7a91d27bc1179d8c91005428701d9f183b8d4e"
+    "etag": "\"6b0d97a3-b2cc\"",
+    "lastModified": "Mon, 30 Nov 2026 15:34:59 GMT",
+    "contentHash": "4dc38d35fb14672a2ff8ba63641a2d0f8adb5e8730237a920285ed1ae63c203e"
   },
   {
     "id": "60bc7c5e80d3683c",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/4/18467.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:14+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:14+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:50+00:00",
     "coveredYears": [
       2024,
       2025
@@ -30455,18 +30455,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2bc9-b67e\"",
-    "lastModified": "Thu, 22 Oct 2026 15:29:13 GMT",
-    "contentHash": "10fcf4f71d57c662715ba561db03532c7be822445ed32c4d317788073553df88"
+    "etag": "\"6b0d9756-b67a\"",
+    "lastModified": "Mon, 30 Nov 2026 15:33:42 GMT",
+    "contentHash": "05cd9d32626b063fd4a69ab1e15f470bfec60896e1b9074eed05a082fd1fa3df"
   },
   {
     "id": "604f72509a562fd8",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/4/20519.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:15+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:15+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:51+00:00",
     "coveredYears": [
       2025,
       2026
@@ -30476,18 +30476,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2be5-b29c\"",
-    "lastModified": "Thu, 22 Oct 2026 15:29:41 GMT",
-    "contentHash": "c3f12dc79b7f379182551f944555e9533cf74d0b792a9e53698b7002a692de38"
+    "etag": "\"6b0d9777-b298\"",
+    "lastModified": "Mon, 30 Nov 2026 15:34:15 GMT",
+    "contentHash": "80053197b2fd40ef25bc362ee6afc646768ac8a5fb2611dab64649557c1ae974"
   },
   {
     "id": "fef0287e1cf4a4a9",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/4/22326.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:16+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:16+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:51+00:00",
     "coveredYears": [
       2026
     ],
@@ -30496,18 +30496,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2c0c-ac8f\"",
-    "lastModified": "Thu, 22 Oct 2026 15:30:20 GMT",
-    "contentHash": "5440af5611b77b6759ad41bf579a9bb406318da5569d24ebc6938d21379c1e72"
+    "etag": "\"6b0e0e1d-aef5\"",
+    "lastModified": "Tue, 01 Dec 2026 00:00:29 GMT",
+    "contentHash": "35ddad0083874e6b91801e5b4635e38ed4941c5cf2683de995873e1b137e9943"
   },
   {
     "id": "6e57481ea8f235a9",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/5/11962.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:16+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:16+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:52+00:00",
     "coveredYears": [
       2022,
       2023
@@ -30517,18 +30517,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2b7e-c312\"",
-    "lastModified": "Thu, 22 Oct 2026 15:27:58 GMT",
-    "contentHash": "a1c36a51059eb2720b58b493a694b50005f5dee576a40483b113b91e1e98b2dc"
+    "etag": "\"6b0d970a-c30e\"",
+    "lastModified": "Mon, 30 Nov 2026 15:32:26 GMT",
+    "contentHash": "a70e95658f16c8475cd08337909eb1a5e715fc7b7c3745471821e02b56597e28"
   },
   {
     "id": "73c85a532ce081b0",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/5/16800.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:17+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:17+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:52+00:00",
     "coveredYears": [
       2023,
       2024
@@ -30538,18 +30538,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2bb4-bf00\"",
-    "lastModified": "Thu, 22 Oct 2026 15:28:52 GMT",
-    "contentHash": "cbde94cf0764dd836f85adf400bf129c5592622c02e7f744556678e1389fce6b"
+    "etag": "\"6b0d9741-befc\"",
+    "lastModified": "Mon, 30 Nov 2026 15:33:21 GMT",
+    "contentHash": "4788e7bbf75c7d7646c49dfc0ba357ed760c9fdf17eb745ed60082cf8657652e"
   },
   {
     "id": "0c8fe4e14e2afa3f",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/5/18821.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:17+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:17+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:53+00:00",
     "coveredYears": [
       2024,
       2025
@@ -30559,18 +30559,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2bce-bfa0\"",
-    "lastModified": "Thu, 22 Oct 2026 15:29:18 GMT",
-    "contentHash": "b02d8c03e6e303c16e39c8726c7acdf7ad90bb7257c89972bed16b40e61f1fdd"
+    "etag": "\"6b0d975b-bf9c\"",
+    "lastModified": "Mon, 30 Nov 2026 15:33:47 GMT",
+    "contentHash": "360b0d9ff5cdf8240bf069061928b46c7e4eda5d2eeb0a2f7c820dcfd90d9375"
   },
   {
     "id": "df1022b765bef5df",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/5/20759.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:18+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:18+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:53+00:00",
     "coveredYears": [
       2025,
       2026
@@ -30580,18 +30580,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2beb-c1fd\"",
-    "lastModified": "Thu, 22 Oct 2026 15:29:47 GMT",
-    "contentHash": "651d8777d66c870d6068b74c0c7972d63749f5c4ad6175ff354b5635939e864e"
+    "etag": "\"6b0d977d-c1f9\"",
+    "lastModified": "Mon, 30 Nov 2026 15:34:21 GMT",
+    "contentHash": "4c78b9007076b1a485cc81541e8fdc1fc98a70a180e0f682e0a94e8f1a0f3e87"
   },
   {
     "id": "8e2b69f65679149e",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/5/22506.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:19+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:19+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:54+00:00",
     "coveredYears": [
       2026
     ],
@@ -30600,18 +30600,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2c16-b0e4\"",
-    "lastModified": "Thu, 22 Oct 2026 15:30:30 GMT",
-    "contentHash": "016fbbe9dfc68969d7ea92741acee5e24f391cfd3056faec0080ae56efc12cb1"
+    "etag": "\"6b0d97a2-b3fe\"",
+    "lastModified": "Mon, 30 Nov 2026 15:34:58 GMT",
+    "contentHash": "6fcc3b2b08e9016d4d0ab8c270561a0f161bab0b737550fc92ceb17076b04974"
   },
   {
     "id": "225ed2d5f436c655",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/shisei/jigyoshamuke/nyusatsu_keiyakujoho/8/17805.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:19+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:19+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:54+00:00",
     "coveredYears": [
       2023
     ],
@@ -30620,18 +30620,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ada2bbd-ab7d\"",
-    "lastModified": "Thu, 22 Oct 2026 15:29:01 GMT",
-    "contentHash": "3ee18fb1e0caacfcbe6a71a9745d3bebc7558796ce67aac7f4a75de77f9cb2a7"
+    "etag": "\"6b0d974b-ab79\"",
+    "lastModified": "Mon, 30 Nov 2026 15:33:31 GMT",
+    "contentHash": "93d7749beec3eb5e2a0bf0e2f5d5cc7d147d76aef15f23654dbd25410fa0cd79"
   },
   {
     "id": "23733037efe80d66",
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/information/2025/12/guidebook-result.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:20+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:20+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:56+00:00",
     "coveredYears": [
       2025,
       2026
@@ -30642,17 +30642,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 07:36:26 GMT",
-    "contentHash": "cf672806b05d3d1555f9ce83a50cb5b82b7240a79ce3a0739dabbbc66677d1b6"
+    "lastModified": "Fri, 04 Dec 2026 03:13:24 GMT",
+    "contentHash": "01757173e93c6c8836a9cd7be0aa9dee6c42c47ecae083bf6fd0920a937e4ef4"
   },
   {
     "id": "ef0220d36931d6ca",
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/sangyou/nyusatsu/kekka/puropozaru.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:21+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:21+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:56+00:00",
     "coveredYears": [
       2026
     ],
@@ -30662,17 +30662,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 07:57:42 GMT",
-    "contentHash": "50894eda23fa4a442e7fcdba91de90613781392ead6d98aff853b25b634397be"
+    "lastModified": "Fri, 04 Dec 2026 03:35:03 GMT",
+    "contentHash": "b91ebf791cc9451fa89cf4a3af668e0931a15e9add309dc299c919f4f9ea4aaf"
   },
   {
     "id": "9f03bce8f88e0346",
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/sangyou/nyusatsu/kekka/puropozaru3-1.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T16:48:22+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T16:48:22+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:57+00:00",
     "coveredYears": [
       2021,
       2026
@@ -30683,8 +30683,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 23 Oct 2026 07:55:41 GMT",
-    "contentHash": "1026ba5a6ab2549a199a2d4b096b35fc522027321631d747470f71754eb000ae"
+    "lastModified": "Fri, 04 Dec 2026 03:32:54 GMT",
+    "contentHash": "b18554fec63ad7a438af04a51ec9c026c7c241969b9c42edb70dbbeb4659955f"
   },
   {
     "id": "426f2320535fca0f",
@@ -42470,7 +42470,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "仕様書 [PDFファイル／2.87MB]",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -42485,7 +42485,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "募集要項 [PDFファイル／238KB]",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -42500,7 +42500,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "洲本市公告（洲本給食センター調理配送等業務） [PDFファイル／539KB]",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -42515,7 +42515,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査基準 [PDFファイル／68KB]",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -127904,9 +127904,9 @@
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0924_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:33+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:33+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:57+00:00",
     "coveredYears": [
       2026
     ],
@@ -127917,16 +127917,16 @@
     "active": true,
     "etag": "\"6ac867fa-47adc\"",
     "lastModified": "Fri, 09 Oct 2026 04:05:14 GMT",
-    "contentHash": "60fa57bf5ff89ba16122c643ec2150b6684300c8c0e9105b51d2e4a7bf979b44"
+    "contentHash": null
   },
   {
     "id": "d7717b2b3c4898d3",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0909_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:33+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:33+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:58+00:00",
     "coveredYears": [
       2026
     ],
@@ -127937,16 +127937,16 @@
     "active": true,
     "etag": "\"6ac85450-63eb6\"",
     "lastModified": "Fri, 09 Oct 2026 02:41:20 GMT",
-    "contentHash": "7111a372db1b06b06260d2478e613465d0109aacbc9dc4a1e3ad06764f52fc94"
+    "contentHash": null
   },
   {
     "id": "39066649f3c324f6",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0826_2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:34+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:34+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:59+00:00",
     "coveredYears": [
       2026
     ],
@@ -127957,16 +127957,16 @@
     "active": true,
     "etag": "\"6ac84a1f-41986\"",
     "lastModified": "Fri, 09 Oct 2026 01:57:51 GMT",
-    "contentHash": "93769797464ad00a189a8b19a692b236f2cc1e2c4d6c969c05185e1b0d529a61"
+    "contentHash": null
   },
   {
     "id": "058f974d2e0262d4",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0805_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:35+00:00",
+    "lastSuccessAt": "2026-12-06T12:15:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:35+00:00",
+    "nextCrawlAt": "2026-12-09T12:15:59+00:00",
     "coveredYears": [
       2026
     ],
@@ -127977,16 +127977,16 @@
     "active": true,
     "etag": "\"6ac846fe-96e7b\"",
     "lastModified": "Fri, 09 Oct 2026 01:44:30 GMT",
-    "contentHash": "9fba43dbd9d132f0664214e6e2c00544257493e34cff6b552348d277e3720a2c"
+    "contentHash": null
   },
   {
     "id": "d674fb9adda10657",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0722_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:35+00:00",
+    "lastSuccessAt": "2026-12-06T12:16:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:35+00:00",
+    "nextCrawlAt": "2026-12-09T12:16:00+00:00",
     "coveredYears": [
       2026
     ],
@@ -127997,16 +127997,16 @@
     "active": true,
     "etag": "\"6ac84500-a6af2\"",
     "lastModified": "Fri, 09 Oct 2026 01:36:00 GMT",
-    "contentHash": "04632e895242aecb468c26ac57b67c232f818bc9d4effc454c93469191000247"
+    "contentHash": null
   },
   {
     "id": "a14117da3c0dc021",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka00909_jousui.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:37+00:00",
+    "lastSuccessAt": "2026-12-06T12:16:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:37+00:00",
+    "nextCrawlAt": "2026-12-09T12:16:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -128017,16 +128017,16 @@
     "active": true,
     "etag": "\"6ac85839-424ea\"",
     "lastModified": "Fri, 09 Oct 2026 02:58:01 GMT",
-    "contentHash": "98cc7f761259d53acb1d7502c52c07a600d1452737fce756a2c214b8ffc4dd55"
+    "contentHash": null
   },
   {
     "id": "f3edcda240c32e81",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0924_jousui_2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:38+00:00",
+    "lastSuccessAt": "2026-12-06T12:16:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:38+00:00",
+    "nextCrawlAt": "2026-12-09T12:16:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -128037,16 +128037,16 @@
     "active": true,
     "etag": "\"6ac868ea-2159c\"",
     "lastModified": "Fri, 09 Oct 2026 04:09:14 GMT",
-    "contentHash": "fc948d0d19ee92f4318ba4841a29a666e4d6827576e3bab9762292b57e8d3f81"
+    "contentHash": null
   },
   {
     "id": "572b2b11db9d5ef3",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0826_jousui_2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-24T19:42:38+00:00",
+    "lastSuccessAt": "2026-12-06T12:16:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-27T19:42:38+00:00",
+    "nextCrawlAt": "2026-12-09T12:16:02+00:00",
     "coveredYears": [
       2026
     ],
@@ -128057,7 +128057,7 @@
     "active": true,
     "etag": "\"6ac84c96-49b66\"",
     "lastModified": "Fri, 09 Oct 2026 02:08:22 GMT",
-    "contentHash": "011a2cd285c509dc46157ff5ab7dd7ed23bb8223e7c617fec512bb8e485b49c5"
+    "contentHash": null
   },
   {
     "id": "7ec2f442b92f43a2",
@@ -137317,7 +137317,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約可能事業者(母子等就業支援団体)の募集",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -139581,15 +139581,21 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/91659.html",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-06T12:15:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-09T12:15:43+00:00",
+    "coveredYears": [
+      2026,
+      2027
+    ],
     "sourceType": "result",
     "title": "建設工事の入札結果（令和8年12月・令和9年1月分）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Sun, 06 Dec 2026 12:04:18 GMT",
+    "contentHash": "28aad7770d2b2c293d36cf5b6af43632ed3e6e14f1116bd771741253c0e6c3da"
   },
   {
     "id": "de245ade77d68a11",
@@ -139619,6 +139625,134 @@
     "title": "外山飲料水供給施設改良詳細設計業務委託 (PDF 135KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 3,
+    "active": true
+  },
+  {
+    "id": "e90f4cbdf09b6eab",
+    "municipalityCode": "242110",
+    "url": "https://www.city.toba.mie.jp/material/files/group/92/dennsihoshou_R81201.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和9年1月から発注する案件より、電子保証を導入します。（令和8年12月1日） (PDFファイル: 223.2KB)",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
+  },
+  {
+    "id": "af2f81e0bc9b7a9e",
+    "municipalityCode": "242110",
+    "url": "https://www.city.toba.mie.jp/material/files/group/92/shougakuzuikei_R81201.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和9年4月より、建設工事等の入札制度を一部改正します。（令和8年12月1日） (PDFファイル: 74.0KB)",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
+  },
+  {
+    "id": "6471d7b258aa86a7",
+    "municipalityCode": "272272",
+    "url": "https://www.city.higashiosaka.lg.jp/0000044769.html",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-12-06T12:15:44+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-09T12:15:44+00:00",
+    "coveredYears": [
+      2027
+    ],
+    "sourceType": "result",
+    "title": "令和9年度からの東大阪市営住宅に係る指定管理予定候補者の選定結果について",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": "\"5cde-661e48d501d5b\"",
+    "lastModified": "Sat, 05 Dec 2026 15:21:51 GMT",
+    "contentHash": "8b6b8c56855a492a2000ae695437b441d2d56287cf80d90e3b9ce6c0c002947e"
+  },
+  {
+    "id": "1891e8c9db77957a",
+    "municipalityCode": "282057",
+    "url": "https://www.city.sumoto.lg.jp/soshiki/33/39419.html",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-12-06T12:15:45+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-09T12:15:45+00:00",
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "「洲本給食センター調理配送等業務委託　プロポーザル審査結果について」",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": "\"5218-661f5da9e03ab\"",
+    "lastModified": "Sun, 06 Dec 2026 12:00:22 GMT",
+    "contentHash": "3bfec94bc313f07f78a0fe2922ad4187176af89f17f625df74dbdebea15435c7"
+  },
+  {
+    "id": "bbd3252b4baf18d3",
+    "municipalityCode": "272272",
+    "url": "https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000044/44769/senteikekka.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "選定結果 (PDF形式、310.31KB) 別ウィンドウで開きます",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "c767e77e6887561b",
+    "municipalityCode": "042153",
+    "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka1007.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年10月7日入札結果 (PDFファイル: 680.3KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "59a92f2bd06c6050",
+    "municipalityCode": "042153",
+    "url": "https://www.city.osaki.miyagi.jp/material/files/group/45/shinnsakekka.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "古川東中学校及び古川南中学校給食調理業務委託プロポーザルの審査結果 (PDFファイル: 76.4KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "95d80bf1fceb8a91",
+    "municipalityCode": "042153",
+    "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka1007_jousui_1.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年10月7日入札結果 (PDFファイル: 278.8KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true
   }
 ]
