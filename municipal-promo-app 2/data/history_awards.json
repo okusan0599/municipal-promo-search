@@ -17052,7 +17052,7 @@
     "dataQuality": "official_result",
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
-    "lastChecked": "2026-10-24T12:54:44+00:00"
+    "lastChecked": "2026-12-06T02:32:48+00:00"
   },
   {
     "dedupeKey": "9d524fcd9cdc436fc4062958b4065fdec5adff696bc32a6481d3996548cda09d",
@@ -29383,7 +29383,7 @@
     "dataQuality": "official_result",
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
-    "lastChecked": "2026-10-24T12:54:41+00:00"
+    "lastChecked": "2026-12-06T02:32:45+00:00"
   },
   {
     "dedupeKey": "2e5da32a70fb3ef0ea3265fedc7e7c4a8c61cdf31b81b057bd7bfb7423282e13",
@@ -29402,7 +29402,7 @@
     "dataQuality": "official_result",
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
-    "lastChecked": "2026-10-24T12:54:43+00:00"
+    "lastChecked": "2026-12-06T02:32:46+00:00"
   },
   {
     "dedupeKey": "4e4145ba05883ea0f5811e4dc1e619888136a62c25c062b5659faeca70f48f1f",
@@ -36087,5 +36087,30 @@
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
     "lastChecked": "2026-12-04T10:28:25+00:00"
+  },
+  {
+    "dedupeKey": "b04213556748d27a822ebf074b4555ad526f3b7a7498005f987d4fa8d0fc58ed",
+    "id": "award-827eb8ca4d400287be20aada",
+    "municipalityCode": "402028",
+    "area": "九州",
+    "region": "福岡県",
+    "municipality": "大牟田市",
+    "organization": "大牟田市",
+    "title": "路面電車 204 号車内店舗運営等業務 2. 審査の方法 プロポーザル審査委員会により、提出書類及びプレゼンテーションに基づき 提案内容を審査した。 プレゼンテーション実施日(審査実施日) 11 月 6 日 3. 審査委員 職位 産業経済部副部長 産業経済部産業振興課長 産業経済部まちなか活性化推進室長 企画総務部広報課長 産業経済部観光おもてなし課長 4.",
+    "vendor": "として選定する。 6 複数の提案者が同点(最高点)の場合、審査項目「1 企画内容」 、 「2 業務遂行能力」 、 「3 取組姿勢」の順で各項目の",
+    "awardDate": "2026-12-03",
+    "year": 2026,
+    "sourceUrl": "https://www.city.omuta.lg.jp/kiji00321592/3_21592_136227_up_ip806vrz.pdf",
+    "sourceSystem": "municipality_result",
+    "dataQuality": "official_result",
+    "dentsuCategories": [
+      "pr_communications",
+      "tourism_place_branding"
+    ],
+    "dentsuCategoryLabels": [
+      "広報・PR・コミュニケーション",
+      "観光・地域ブランディング"
+    ],
+    "lastChecked": "2026-12-06T02:32:36+00:00"
   }
 ]
