@@ -10712,7 +10712,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和5年度）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10732,7 +10732,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和6年度）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10752,7 +10752,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和7年度）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -17168,7 +17168,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -30916,8 +30916,8 @@
       2025
     ],
     "sourceType": "result",
-    "title": "公用車売却に係る一般競争入札結果",
-    "discoveryMethod": "result_archive_link",
+    "title": "令和7年11月28日公用車売却に係る入札結果",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"a786-65299d7c252ed\"",
@@ -30937,7 +30937,7 @@
       2026
     ],
     "sourceType": "result",
-    "title": "令和8年10月29日入札結果",
+    "title": "日入札結果",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
@@ -30955,7 +30955,7 @@
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result",
-    "title": "令和8年10月21日見積合せ結果公表（オープンカウンター）",
+    "title": "令和8年11月27日見積合せ結果公表（オープンカウンター）",
     "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
@@ -30970,7 +30970,7 @@
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result",
-    "title": "定期登録",
+    "title": "令和9・10年度競争入札参加資格審査申請について",
     "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
@@ -30987,9 +30987,9 @@
       2008
     ],
     "sourceType": "result",
-    "title": "令和元年度入札結果",
-    "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "title": "令和元年度",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true,
     "etag": "\"1f465-65299d7c343bd\"",
     "lastModified": "Mon, 25 May 2026 00:56:03 GMT",
@@ -31008,9 +31008,9 @@
       2020
     ],
     "sourceType": "result",
-    "title": "令和2年度入札結果",
-    "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "title": "令和2年度",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true,
     "etag": "\"2003e-65299d7c437bb\"",
     "lastModified": "Mon, 25 May 2026 00:56:03 GMT",
@@ -31029,9 +31029,9 @@
       2021
     ],
     "sourceType": "result",
-    "title": "令和3年度入札結果",
-    "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "title": "令和3年度",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true,
     "etag": "\"1dcec-65299d7c51c3d\"",
     "lastModified": "Mon, 25 May 2026 00:56:03 GMT",
@@ -32934,9 +32934,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/gyosei/nyusatsu-keiyaku/nyusatsukekka/page001535.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:08+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:08+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:32+00:00",
     "coveredYears": [
       2018,
       2023
@@ -32955,9 +32955,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/gyosei/nyusatsu-keiyaku/nyusatsukekka/page001743.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:09+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:09+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:33+00:00",
     "coveredYears": [
       2018,
       2024
@@ -32976,9 +32976,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/gyosei/nyusatsu-keiyaku/nyusatsukekka/page001859.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:10+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:10+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:33+00:00",
     "coveredYears": [
       2018,
       2025
@@ -32997,9 +32997,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/gyosei/nyusatsu-keiyaku/nyusatsukekka/page002040.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:11+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:11+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:34+00:00",
     "coveredYears": [
       2018,
       2026,
@@ -33012,7 +33012,7 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "d49fb98ca3dc46af3d58a6f82d6e4f0945e6638229ebe7406575bba0f4f04114"
+    "contentHash": "485377d5073f5f1a4f3c9300c1579dc30c0a7650f71aaa97585152434e47754b"
   },
   {
     "id": "7cd8fa4c089a4d3e",
@@ -33033,10 +33033,10 @@
     "id": "a2fab465ba75e795",
     "municipalityCode": "016349",
     "url": "https://www.town.shikaoi.lg.jp/work/nyusatsu/nyusatsu_kekka",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-10-25T01:23:14+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:14+00:00",
+    "lastFailureAt": "2026-12-07T13:53:35+00:00",
+    "nextCrawlAt": "2026-12-08T01:53:35+00:00",
     "coveredYears": [
       2026
     ],
@@ -33047,7 +33047,8 @@
     "active": true,
     "etag": "\"3e5f63-7d6f-65e78f62cf834\"",
     "lastModified": "Fri, 23 Oct 2026 02:44:39 GMT",
-    "contentHash": "974a34e0499ada9e3fc192a84888151ee61c66799c2c781f2c33c27e33e17898"
+    "contentHash": "974a34e0499ada9e3fc192a84888151ee61c66799c2c781f2c33c27e33e17898",
+    "lastError": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
     "id": "30d8d443968e8187",
@@ -33069,9 +33070,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00010000/00010080/%E4%BB%A4%E5%92%8C5%E5%B9%B43%E6%9C%8822%E6%97%A5.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:16+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:16+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:37+00:00",
     "coveredYears": [
       2023
     ],
@@ -33089,9 +33090,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00009200/00009240/%E4%BB%A4%E5%92%8C4%E5%B9%B44%E6%9C%8812%E6%97%A50930.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:17+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:17+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:37+00:00",
     "coveredYears": [
       2022
     ],
@@ -33109,9 +33110,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00009200/00009277/%E4%BB%A4%E5%92%8C4%E5%B9%B44%E6%9C%8819%E6%97%A5.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:18+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:18+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:38+00:00",
     "coveredYears": [
       2022
     ],
@@ -33129,9 +33130,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00009200/00009278/%E4%BB%A4%E5%92%8C4%E5%B9%B44%E6%9C%8825%E6%97%A5%E2%91%A0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:23+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:23+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:45+00:00",
     "coveredYears": [
       2022
     ],
@@ -33149,9 +33150,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00009200/00009288/%E4%BB%A4%E5%92%8C4%E5%B9%B44%E6%9C%8825%E6%97%A5%E2%91%A1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:23+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:23+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:45+00:00",
     "coveredYears": [
       2022
     ],
@@ -33169,9 +33170,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r5/10231.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:24+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:24+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:46+00:00",
     "coveredYears": [
       2023
     ],
@@ -33181,17 +33182,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 27 Aug 2026 03:49:26 GMT",
-    "contentHash": "a7094eaa05da87cfbf337be9d987db143d8f0e0260741635b46a0f3519accebb"
+    "lastModified": "Fri, 13 Nov 2026 08:45:34 GMT",
+    "contentHash": "bfcf9f6f3b316420952a9147b30d179fb4034720a43413c15e163405c5bdf07d"
   },
   {
     "id": "beccea3114dccd07",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00010200/00010212/%E4%BB%A4%E5%92%8C5%E5%B9%B44%E6%9C%8813%E6%97%A5%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:25+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:25+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:47+00:00",
     "coveredYears": [
       2023
     ],
@@ -33209,9 +33210,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00010200/00010228/%E4%BB%A4%E5%92%8C5%E5%B9%B44%E6%9C%8819%E6%97%A5%E2%91%A0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:26+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:26+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:48+00:00",
     "coveredYears": [
       2023
     ],
@@ -33229,9 +33230,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00010200/00010229/%E4%BB%A4%E5%92%8C5%E5%B9%B44%E6%9C%8819%E2%91%A1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:26+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:26+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:49+00:00",
     "coveredYears": [
       2023
     ],
@@ -33249,9 +33250,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00010200/00010230/%E4%BB%A4%E5%92%8C5%E5%B9%B44%E6%9C%8825%E6%97%A5%E2%91%A0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:27+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:27+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:50+00:00",
     "coveredYears": [
       2023
     ],
@@ -33269,9 +33270,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r6/11087.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:28+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:28+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:50+00:00",
     "coveredYears": [
       2024
     ],
@@ -33281,17 +33282,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 27 Aug 2026 03:49:30 GMT",
-    "contentHash": "ed734153356789f65619013cd0d5b564ac62782e1c97bd36c96faa3770d87f28"
+    "lastModified": "Fri, 13 Nov 2026 08:45:38 GMT",
+    "contentHash": "cf43048c3e8b9499e2f8d98220464775260718d124cde17d6f762fcbb8319dec"
   },
   {
     "id": "9de10eada981eea7",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r6/11168.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:28+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:28+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:51+00:00",
     "coveredYears": [
       2024
     ],
@@ -33301,17 +33302,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 27 Aug 2026 03:49:03 GMT",
-    "contentHash": "70d67daa4e68a3078c16cef3859600904b451f38fd322c82101cb66fb51717cb"
+    "lastModified": "Fri, 13 Nov 2026 08:45:26 GMT",
+    "contentHash": "6a7629e63c1da04a3bc61112b56eedcb7976fb52182299ef5c33989ff20dc545"
   },
   {
     "id": "2f3e239238af76f1",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00011000/00011084/R60412%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:29+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:29+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:52+00:00",
     "coveredYears": [
       2024
     ],
@@ -33329,9 +33330,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00011000/00011085/0419%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:30+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:30+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:53+00:00",
     "coveredYears": [
       2024
     ],
@@ -33349,9 +33350,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00011000/00011086/04231000.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:32+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:32+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:54+00:00",
     "coveredYears": [
       2024
     ],
@@ -33369,9 +33370,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r7/13565.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:32+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:32+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:54+00:00",
     "coveredYears": [
       2025
     ],
@@ -33381,17 +33382,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 27 Aug 2026 03:48:47 GMT",
-    "contentHash": "844197f89d714708dfb556325429343d68264310a1bfe47372d735a76362c9ef"
+    "lastModified": "Fri, 13 Nov 2026 08:44:53 GMT",
+    "contentHash": "03195c1935b5cf000213884f3137044a45c9956b131201c111cbf76748954159"
   },
   {
     "id": "74078220974c7a78",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r7/13566.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:32+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:32+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:55+00:00",
     "coveredYears": [
       2025
     ],
@@ -33401,17 +33402,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 27 Aug 2026 03:48:47 GMT",
-    "contentHash": "f252d5f2431c780b95ea868d183861cc8e81b2e11d78e4084771bbc5bc6706d0"
+    "lastModified": "Fri, 13 Nov 2026 08:44:53 GMT",
+    "contentHash": "a44be40e863af9b6fd5c37caf06432e53fe0056720ce7298d43d304fea5ad9fe"
   },
   {
     "id": "a2fa4adbad342802",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r7/13567.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:33+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:33+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:56+00:00",
     "coveredYears": [
       2025
     ],
@@ -33421,17 +33422,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 27 Aug 2026 03:48:47 GMT",
-    "contentHash": "f8dad59742befbe3eed10fad2b06e85d4b8785261bd18789258feb2bd41425e5"
+    "lastModified": "Fri, 13 Nov 2026 08:44:53 GMT",
+    "contentHash": "0b90bb4c1a99c95af721572c7e48531c4734a4d5f900920a1706f52829a88efa"
   },
   {
     "id": "ecb6641af32a467c",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00013500/00013563/070414%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:34+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:34+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:58+00:00",
     "coveredYears": [
       2025
     ],
@@ -33449,9 +33450,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00013500/00013564/070418%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:35+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:35+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:58+00:00",
     "coveredYears": [
       2025
     ],
@@ -110955,9 +110956,9 @@
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa5/Zaimu0120231026093.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:19+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:19+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:40+00:00",
     "coveredYears": [
       2023
     ],
@@ -110967,17 +110968,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sat, 24 Oct 2026 15:00:02 GMT",
-    "contentHash": "da8b58161f5f3ba7a10dffbbe04a2320a481d989cf636806e070317cd32de449"
+    "lastModified": "Mon, 07 Dec 2026 06:21:38 GMT",
+    "contentHash": "d068da4d2c39a2605537ed50dbd830c82e5bceffd10899078d15488624776bda"
   },
   {
     "id": "f9d739d56ed201f2",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/92862_261756_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:20+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:20+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:40+00:00",
     "coveredYears": [
       2026
     ],
@@ -110987,7 +110988,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 25 Oct 2026 01:02:41 GMT",
+    "lastModified": "Mon, 07 Dec 2026 13:02:31 GMT",
     "contentHash": "6a0e0c7af2dbcb24c90856605e7cf13ab95953b9ef19fcfe42e0a1cca69240b6"
   },
   {
@@ -110995,9 +110996,9 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/92862_262141_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:20+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:20+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:41+00:00",
     "coveredYears": [
       2026
     ],
@@ -111007,7 +111008,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 25 Oct 2026 01:02:41 GMT",
+    "lastModified": "Mon, 07 Dec 2026 13:02:31 GMT",
     "contentHash": "7e659eb39b17d60778933a0f51a13d6eaf47150287ae5f301c7279f9ba44a4c4"
   },
   {
@@ -111015,9 +111016,9 @@
     "municipalityCode": "222194",
     "url": "https://www.city.shimoda.shizuoka.jp/category/081300nyuusatsu_keiyaku/159372.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T01:23:21+00:00",
+    "lastSuccessAt": "2026-12-07T13:53:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T01:23:21+00:00",
+    "nextCrawlAt": "2026-12-10T13:53:43+00:00",
     "coveredYears": [
       2026
     ],
@@ -111026,9 +111027,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"7aac-65e9910a9f417\"",
-    "lastModified": "Sat, 24 Oct 2026 17:02:42 GMT",
-    "contentHash": "3624488153b0c2374d6af5633224b9f1ea2d01a49c1427f7f2329b7b1425a067"
+    "etag": "\"7aac-661fa12d55ea7\"",
+    "lastModified": "Sun, 06 Dec 2026 17:02:25 GMT",
+    "contentHash": "fa8b6ec4e10a614bee501d234c74648c913833cca152c003eb1c7ce0ecb75e8f"
   },
   {
     "id": "89d0ed7e0c8e3572",
@@ -139854,14 +139855,34 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94741_267763_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-07T13:53:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-10T13:53:32+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年12月3日　郵便入札結果（中央公民館）  [PDFファイル／61KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
+    "active": true,
+    "etag": null,
+    "lastModified": "Mon, 07 Dec 2026 13:02:32 GMT",
+    "contentHash": "f1d56e3c5133df944ce1f529ad9cb0abca78a75184606e45b83b27031b0b8a96"
+  },
+  {
+    "id": "31874533cf6776be",
+    "municipalityCode": "362069",
+    "url": "https://www.city.awa.lg.jp/docs/2026120100022/",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "阿波市学校給食センター調理等委託業務の優先交渉権者決定について",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true
   }
 ]
