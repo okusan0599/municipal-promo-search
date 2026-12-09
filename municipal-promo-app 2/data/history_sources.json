@@ -10772,7 +10772,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和8年度）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -11111,7 +11111,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"0c2ef931\"",
@@ -34838,9 +34838,9 @@
     "municipalityCode": "213624",
     "url": "https://www.town.sekigahara.gifu.jp/secure/8727/6,審査項目＆評価表.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:51+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:51+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:50+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "6,審査項目＆評価表.pdf",
@@ -35645,9 +35645,9 @@
     "municipalityCode": "222194",
     "url": "https://www.city.shimoda.shizuoka.jp/category/081300nyuusatsu_keiyaku/159130.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:52+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:52+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:51+00:00",
     "coveredYears": [
       2026
     ],
@@ -35656,9 +35656,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"794f-65e9910a8cf1e\"",
-    "lastModified": "Sat, 24 Oct 2026 17:02:42 GMT",
-    "contentHash": "08f615a7232445331b3dcd904fbab2489df39dfe1f8bad3e195d81f722b20740"
+    "etag": "\"7b55-66231d841c38d\"",
+    "lastModified": "Wed, 09 Dec 2026 11:34:41 GMT",
+    "contentHash": "cf9a9f16427f4fa53c25159390a0f107c9fd7e8c3ca9d9b594b14ee69ae9b0e2"
   },
   {
     "id": "4f7f86c4ffb2e20a",
@@ -35680,9 +35680,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r8/14697.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:54+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:54+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:52+00:00",
     "coveredYears": [
       2026
     ],
@@ -35692,17 +35692,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Tue, 06 Oct 2026 07:30:02 GMT",
-    "contentHash": "b28121e5151749876d9e0e879355d2728f937bb14d1fac3fda82d62469fc0e35"
+    "lastModified": "Fri, 04 Dec 2026 08:00:02 GMT",
+    "contentHash": "4f65a6da03e2a85296263f169f8567f9a63482aa033c7799806aaae61d270093"
   },
   {
     "id": "01a1fbdfe4cfdd82",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r8/14752.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:54+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:54+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:53+00:00",
     "coveredYears": [
       2026
     ],
@@ -35711,18 +35711,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": null,
-    "lastModified": "Tue, 06 Oct 2026 07:30:02 GMT",
-    "contentHash": "9845c00fc1929a311780e029ccecb3a3638835623e4ae9f21ab2435b69d5b7c1"
+    "etag": "\"419d5466\"",
+    "lastModified": "Fri, 04 Dec 2026 08:00:02 GMT",
+    "contentHash": "ede998724dff0bdb0423d7e09cf7ac00683bd3147f456e1b1b23b3c68700afe3"
   },
   {
     "id": "11da143b7c8911d0",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r8/14939.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:55+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:55+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:54+00:00",
     "coveredYears": [
       2026
     ],
@@ -35732,17 +35732,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Tue, 06 Oct 2026 07:30:02 GMT",
-    "contentHash": "324763adf30ad40b875cb8861fc2635148e349aced74d5af7967b67d09b5a398"
+    "lastModified": "Fri, 04 Dec 2026 08:00:02 GMT",
+    "contentHash": "9c2174b06d3f375805c295b8e42213628492705c2af987e5c23ab774ee17fd78"
   },
   {
     "id": "dc42d22ee6c45780",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/sangyo/nyusatsu-keiyaku/nyusatsukekka-r8/14945.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:56+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:56+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:54+00:00",
     "coveredYears": [
       2026
     ],
@@ -35752,17 +35752,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Tue, 06 Oct 2026 07:30:02 GMT",
-    "contentHash": "ba74db7ebb756e45fcc2828b4978a81b1f8e569faaad27b731d92f805fa37140"
+    "lastModified": "Fri, 04 Dec 2026 08:00:02 GMT",
+    "contentHash": "14836e3fa8ff97eb5bf3c938663fe125638e7abb07a86cd3b9445e77f0fcd24c"
   },
   {
     "id": "b8997096616372f5",
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00014600/00014664/R080413%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:57+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:57+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:55+00:00",
     "coveredYears": [
       2026
     ],
@@ -35780,9 +35780,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/sangyo/nyusatsu/result",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:58+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:58+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:57+00:00",
     "coveredYears": [
       2000
     ],
@@ -35791,26 +35791,26 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"c04c-65e7a7fb85413\"",
-    "lastModified": "Fri, 23 Oct 2026 04:34:42 GMT",
-    "contentHash": "06100b6eb2475bbc7db03f31adcb884b01a585a721f2896fe845fa01ac28ec38"
+    "etag": null,
+    "lastModified": null,
+    "contentHash": "11938a7a7403da503543c5d2dd88b886ba9b0fead427d0bfd17aef62a4e8b39a"
   },
   {
     "id": "881b13995c4b22bf",
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3090/33543/R10509_kouji.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:39:01+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:39:01+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:58+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年5月9日の入札結果（工事）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"36620-65e7ab0829591\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:20 GMT",
+    "etag": "\"36620-5a0b21d4160c0\"",
+    "lastModified": "Fri, 13 Mar 2020 01:08:59 GMT",
     "contentHash": "f3e8b172a42695b8f0dbb350c6d5982e10c474ea65e1d7f3f295ca8348e5eedc"
   },
   {
@@ -35818,17 +35818,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3090/33543/R10520_kouji.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:39:03+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:39:03+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:59+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年5月20日の入札結果（工事）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"1b73a-65e7ab082eb81\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:20 GMT",
+    "etag": "\"1b73a-5a0b21d4160c0-gzip\"",
+    "lastModified": "Fri, 13 Mar 2020 01:08:59 GMT",
     "contentHash": "3c74fc70530c3a82dc2ebd52c2de547cbdd5c1bdae9cd658a38db10bef73ee48"
   },
   {
@@ -35836,17 +35836,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3090/33543/R10604_kouji.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:39:06+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:39:06+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:01+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年6月4日の入札結果（工事）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"4db57-65e7ab083ddb1\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:20 GMT",
+    "etag": "\"4db57-5a0b21d4160c0-gzip\"",
+    "lastModified": "Fri, 13 Mar 2020 01:08:59 GMT",
     "contentHash": "cfeb20661fa82ccf689c5312b416c4ef8dd84d8e3a0489343d91f08fc2b64d7b"
   },
   {
@@ -35873,17 +35873,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3090/33543/R10625_kouji.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:39:08+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:39:08+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:02+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年6月25日の入札結果（工事）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"37df6-65e7ab084fec2\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:20 GMT",
+    "etag": "\"37df6-5a0b21d4160c0\"",
+    "lastModified": "Fri, 13 Mar 2020 01:08:59 GMT",
     "contentHash": "8685a2a2a932cbe0fe931800d3618925a972eed12342893279d6a156c7b2fbac"
   },
   {
@@ -35891,9 +35891,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/41340/10.21nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:17+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:17+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:03+00:00",
     "coveredYears": [
       2020
     ],
@@ -35902,8 +35902,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"f121-65e7ab09b1aee\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"f121-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "c59218b9f1b35728240cf5d7632666de34bf70485928b0067f1c320d6dec42e5"
   },
   {
@@ -35911,9 +35911,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/41340/5.12nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:20+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:20+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:05+00:00",
     "coveredYears": [
       2020
     ],
@@ -35922,8 +35922,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"eb1d-65e7ab098e86d\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"eb1d-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "da34faac7aa5517918feccfd3e4832d2410a763153658388cc2ff6818e2b8e35"
   },
   {
@@ -35931,9 +35931,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/41340/5.21nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:21+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:21+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:07+00:00",
     "coveredYears": [
       2020
     ],
@@ -35942,8 +35942,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"11843-65e7ab0991b36\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"11843-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "7fce2df0439c054d268493b0c63b92f460ac0eb709788702bd59b7e381fe89de"
   },
   {
@@ -35951,9 +35951,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/41340/6.30nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:23+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:23+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:08+00:00",
     "coveredYears": [
       2020
     ],
@@ -35962,8 +35962,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"eb58-65e7ab09978f6\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"eb58-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "f342c33d17b1f12c56cb556d08436f71e8b6f79cb71cbb349bf78e11b3ccb987"
   },
   {
@@ -35971,9 +35971,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/41340/6.4nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:24+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:24+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:09+00:00",
     "coveredYears": [
       2020
     ],
@@ -35982,8 +35982,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"f845-65e7ab0994a16\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"f845-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "947cbba84811f671962b4123753c5b9d4d8ea4e2ca0e8cd27678e522c1d161cb"
   },
   {
@@ -35991,9 +35991,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/40444/R020421kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:25+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:25+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:10+00:00",
     "coveredYears": [
       2020
     ],
@@ -36002,8 +36002,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"17461-65e7ab08ce633\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:21 GMT",
+    "etag": "\"17461-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "d9a82836754debf52b0d5aa8933679d94cb465fbe1dc121c879ceae61d003264"
   },
   {
@@ -36011,9 +36011,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/40444/R020421itaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:27+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:27+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:11+00:00",
     "coveredYears": [
       2020
     ],
@@ -36022,8 +36022,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"180ed-65e7ab08d383b\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:21 GMT",
+    "etag": "\"180ed-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "4d59ae86b9e9acb9700bfe99c62544be5b161ce006f286b85ee94964c1f9bf94"
   },
   {
@@ -36031,9 +36031,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/40444/R020512itaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:28+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:28+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:12+00:00",
     "coveredYears": [
       2020
     ],
@@ -36042,8 +36042,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"18677-65e7ab08d76bb\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:21 GMT",
+    "etag": "\"18677-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "3b1c6aec310dd6513fedc81d96ce8ba18b0662b5f379dcb2355a06a70b2c6e2f"
   },
   {
@@ -36051,9 +36051,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/40444/R020521kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:30+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:30+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:14+00:00",
     "coveredYears": [
       2020
     ],
@@ -36062,8 +36062,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"2adea-65e7ab08ddc4b\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:21 GMT",
+    "etag": "\"2adea-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "886559497d79c3582f6d5a6f71d4c5409475f32aeaf62a6dcc641082425ce82c"
   },
   {
@@ -36071,9 +36071,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/3853/40444/R020521itaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:32+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:32+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:16+00:00",
     "coveredYears": [
       2020
     ],
@@ -36082,8 +36082,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"2bbf8-65e7ab08e611b\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:21 GMT",
+    "etag": "\"2bbf8-5bdcae6285680-gzip\"",
+    "lastModified": "Thu, 18 Mar 2021 07:53:46 GMT",
     "contentHash": "19002dd701d8c89e69852542f0e538126d9c345ab54d9261eb1d35e65d27d077"
   },
   {
@@ -36091,9 +36091,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/4705/49533/R030422kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:34+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:34+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:16+00:00",
     "coveredYears": [
       2021
     ],
@@ -36102,8 +36102,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"3b7e4-65e7ab09bda56\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"3b7e4-5d223aba18a1d-gzip\"",
+    "lastModified": "Thu, 02 Dec 2021 06:12:08 GMT",
     "contentHash": "37661a0b6d5681208c84e984bb83c0f17bb0f8601bc1b5a4455e955590af4170"
   },
   {
@@ -36111,9 +36111,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/4705/49533/R030422itaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:38+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:38+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:17+00:00",
     "coveredYears": [
       2021
     ],
@@ -36122,8 +36122,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"55c46-65e7ab09c824e\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"55c46-5d223ab9fc112-gzip\"",
+    "lastModified": "Thu, 02 Dec 2021 06:12:08 GMT",
     "contentHash": "f284a72a84e59a9bffcf2ba6c516f0bbb36e6219203dacf92819aff8801d8ea0"
   },
   {
@@ -36131,9 +36131,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/4705/49533/R030518kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:39+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:39+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:17+00:00",
     "coveredYears": [
       2021
     ],
@@ -36142,8 +36142,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"17d86-65e7ab09cd83e\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"17d86-5d223aba0da54-gzip\"",
+    "lastModified": "Thu, 02 Dec 2021 06:12:08 GMT",
     "contentHash": "776f425c24b4f182543bd9c25f295084d787fd3d45c553d68c1cdd1c2bd8f2cd"
   },
   {
@@ -71796,7 +71796,7 @@
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result_pdf",
-    "title": "実施要領（※終了しました）（PDF：400KB）",
+    "title": "過去の実施要領（終了）（PDF：400KB）",
     "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
@@ -111442,9 +111442,9 @@
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/nyuusatsu_kekka/1016935.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T16:38:50+00:00",
+    "lastSuccessAt": "2026-12-09T15:09:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T16:38:50+00:00",
+    "nextCrawlAt": "2026-12-12T15:09:49+00:00",
     "coveredYears": [
       2026
     ],
@@ -111453,9 +111453,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6935-65eab9151e9c1\"",
-    "lastModified": "Sun, 25 Oct 2026 15:07:10 GMT",
-    "contentHash": "800d30928b2b6921e0d458f886b707e3f8be423f2506efa7dcd0cc213e222c69"
+    "etag": "\"6a40-662323a8fe6e9\"",
+    "lastModified": "Wed, 09 Dec 2026 12:02:10 GMT",
+    "contentHash": "2d6ebc48d439bce6db201f082bd69b432eed0a15616a2812ca2a6bcdb041aa94"
   },
   {
     "id": "f0d8ac16e90d8a15",
@@ -111582,9 +111582,9 @@
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/nyuusatsu_kekka/1016937.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:18+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:18+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:04+00:00",
     "coveredYears": [
       2026
     ],
@@ -111593,18 +111593,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"692d-65eab91522459\"",
-    "lastModified": "Sun, 25 Oct 2026 15:07:10 GMT",
-    "contentHash": "92abc60524305314c7126d09e3aa81d9ebcf82f3ffb46e8c3bb4c632d1639993"
+    "etag": "\"6a38-662323a902d39\"",
+    "lastModified": "Wed, 09 Dec 2026 12:02:10 GMT",
+    "contentHash": "259faca728258200eb02f8a14976cfe1a05057abdee713396df1c34e811b348d"
   },
   {
     "id": "6b83afaa9062a64f",
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/935/kita.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:19+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:19+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:05+00:00",
     "coveredYears": [
       2026
     ],
@@ -111787,9 +111787,9 @@
     "municipalityCode": "260002",
     "url": "https://www.pref.kyoto.jp/kikakuriji/news/logi/documents/kianpdfreport.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:20+00:00",
+    "lastSuccessAt": "2026-12-09T15:10:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:20+00:00",
+    "nextCrawlAt": "2026-12-12T15:10:06+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "選定結果等の公表について（PDF：263KB）",
@@ -140714,12 +140714,45 @@
     "municipalityCode": "212105",
     "url": "https://www.city.ena.lg.jp/material/files/group/3/20261119souzai83.pdf",
     "failureCount": 0,
+    "lastSuccessAt": "2026-12-09T15:09:48+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-12T15:09:48+00:00",
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "契総財第83号 上矢作病院 プロパンガス単価契約 (PDFファイル: 39.8KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true,
+    "etag": "\"6afe8bed-9f0f\"",
+    "lastModified": "Thu, 19 Nov 2026 05:41:01 GMT",
+    "contentHash": "de032fbf8793d1ae8f240a9923c32351236ed75e9fee0a66121b9fdcb804b630"
+  },
+  {
+    "id": "de1caf813c6d99e6",
+    "municipalityCode": "222194",
+    "url": "https://www.city.shimoda.shizuoka.jp/file/r8.10.29入札結果.pdf",
+    "failureCount": 0,
     "lastSuccessAt": null,
     "lastFailureAt": null,
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result_pdf",
-    "title": "契総財第83号 上矢作病院 プロパンガス単価契約 (PDFファイル: 39.8KB)",
+    "title": "R8.10.29入札結果(pdf 946kb)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "5f998630fb42344c",
+    "municipalityCode": "222194",
+    "url": "https://www.city.shimoda.shizuoka.jp/file/r8.11.25入札結果.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "R8.11.25入札結果(pdf 224kb)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true

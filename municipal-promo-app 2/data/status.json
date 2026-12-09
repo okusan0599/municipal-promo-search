@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2026-12-09T01:55:28+00:00",
-  "updated_at": "2026-12-09T02:05:36+00:00",
+  "started_at": "2026-12-09T15:00:46+00:00",
+  "updated_at": "2026-12-09T15:10:18+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 113,
     "status": {
       "state": "completed",
-      "started_at": "2026-12-09T01:55:29+00:00",
-      "updated_at": "2026-12-09T01:55:35+00:00",
+      "started_at": "2026-12-09T15:00:47+00:00",
+      "updated_at": "2026-12-09T15:00:53+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -24,29 +24,29 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 76,
-    "failed": 24,
+    "succeeded": 88,
+    "failed": 12,
     "sourcesAdded": 0,
-    "historySourcesAdded": 14
+    "historySourcesAdded": 32
   },
   "direct": {
     "processed": 50,
-    "succeeded": 46,
-    "failed": 4,
+    "succeeded": 40,
+    "failed": 10,
     "projects": 184,
-    "unchanged": 12,
-    "historySourcesAdded": 114
+    "unchanged": 5,
+    "historySourcesAdded": 111
   },
   "history": {
     "processed": 30,
-    "succeeded": 23,
-    "failed": 7,
-    "awards": 0,
-    "documents": 99,
-    "unchanged": 8
+    "succeeded": 30,
+    "failed": 0,
+    "awards": 2,
+    "documents": 47,
+    "unchanged": 3
   },
-  "statusNormalized": 26,
-  "historyLinkedProjects": 29,
+  "statusNormalized": 0,
+  "historyLinkedProjects": 0,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
@@ -55,7 +55,7 @@
     "sources": 6977,
     "projects": 5980,
     "projectsWithDeadline": 1981,
-    "historySources": 8162,
+    "historySources": 8164,
     "historyMunicipalities": 542,
     "historyAwards": 1920,
     "historyLinkedProjects": 581
@@ -68,7 +68,7 @@
     "sources": 6977,
     "projects": 5980,
     "projectsWithDeadline": 1981,
-    "historySources": 8162,
+    "historySources": 8164,
     "historyMunicipalities": 542,
     "historyAwards": 1920,
     "historyLinkedProjects": 581,
