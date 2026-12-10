@@ -10712,7 +10712,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和5年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10732,7 +10732,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和6年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10752,7 +10752,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和7年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -10772,7 +10772,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（令和8年度）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -11111,7 +11111,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"0c2ef931\"",
@@ -36151,9 +36151,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/4705/49533/R030603kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:42+00:00",
+    "lastSuccessAt": "2026-12-10T05:53:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:42+00:00",
+    "nextCrawlAt": "2026-12-13T05:53:58+00:00",
     "coveredYears": [
       2021
     ],
@@ -36162,8 +36162,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"7fe1f-65e7ab09dca6e\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"7fe1f-5d223ab9dd8c7-gzip\"",
+    "lastModified": "Thu, 02 Dec 2021 06:12:08 GMT",
     "contentHash": "8d54534712425deaffff9f0a8b771a944da9796431752a0cee2893363fcf8181"
   },
   {
@@ -36171,9 +36171,9 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/4705/49533/R030629kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:44+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:44+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:02+00:00",
     "coveredYears": [
       2021
     ],
@@ -36182,8 +36182,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"67d63-65e7ab09e6a97\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:22 GMT",
+    "etag": "\"67d63-5d223aba11104-gzip\"",
+    "lastModified": "Thu, 02 Dec 2021 06:12:08 GMT",
     "contentHash": "2058991e208a505873de1e96ca9ba8c4bde0f0be651668bdc933ee6f3b2ea970"
   },
   {
@@ -36191,17 +36191,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040602kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:47+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:47+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:06+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "6月2日の入札結果",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"fce8e-65e7ab0ab37f1\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"fce8e-5fe26627ef886-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "6564ac58b7238c62faad558201539410cbe73967154780da82abac8b5f8838db"
   },
   {
@@ -36209,17 +36209,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040823kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:48+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:48+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:07+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "8月23日の入札結果",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"1a485-65e7ab0b11faa\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"1a485-5fe26627ef0b6-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "7e67eabebe93184b6dfacfbc82a9e7d659a300f1ec43539cf6b42303eee4c57e"
   },
   {
@@ -36227,17 +36227,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040906kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:49+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:49+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:09+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "9月6日の入札結果",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"32ce5-65e7ab0b194da\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"32ce5-5fe26627eecce-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "c19e6d58c94be0c6e5afbdb0bb4e1def265bf1290ebcd0c7d5bd9ac150acdc56"
   },
   {
@@ -36245,17 +36245,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040921kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:49+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:49+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:11+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "9月21日の入札結果",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"1b786-65e7ab0b1fe52\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"1b786-5fe26627f0056-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "b684fa5787ec39aedfd78ab080ccac6a3dccaf94566257d7bf770aa73ee31cd9"
   },
   {
@@ -36263,17 +36263,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R041006kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:51+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:51+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:12+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "10月6日の入札結果",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"19bb4-65e7ab0b26bb2\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"19bb4-5fe26627ef49e-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "50b67f5bcf0823e7811eff3cb8d71e7493fe01e93c4fe0d19aa7fcb09eeaa118"
   },
   {
@@ -36281,17 +36281,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040519kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:53+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:53+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:15+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "5月19日の入札結果（工事）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"56035-65e7ab0a95b61\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"56035-5fe26627eecce-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "92a372e170d4c60b5d54985c0505034f4d3bc3d3c28e3dba909ebd86751765bb"
   },
   {
@@ -36299,17 +36299,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040519itaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:53+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:53+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:17+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "5月19日の入札結果（委託）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"1705d-65e7ab0a9d479\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"1705d-5fe26627ef0b6-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "a9f60e3b0273bb54dfb1bc14b81fad73f4866117440ce8a5e31316839085e49b"
   },
   {
@@ -36317,17 +36317,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040628kouzi.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:55+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:55+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:19+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "6月28日の入札結果（工事）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad3b-65e7ab0abcc61\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"6ad3b-5fe26627ee8e5-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "8d47f2794b5b8baae61513cf30ccce32b53e07ae33ff13f66e7fcd4bce550d86"
   },
   {
@@ -36335,17 +36335,17 @@
     "municipalityCode": "016918",
     "url": "https://betsukai.jp/resources/output/contents/file/release/5702/59733/R040628itaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:56+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:56+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:21+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "6月28日の入札結果（委託）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"17195-65e7ab0ac2251\"",
-    "lastModified": "Fri, 23 Oct 2026 04:48:23 GMT",
+    "etag": "\"17195-5fe26627efc6e-gzip\"",
+    "lastModified": "Thu, 15 Jun 2023 07:54:58 GMT",
     "contentHash": "163d99cab544f919e853615e148513eb97f41ea66d122f3b481512035ea60164"
   },
   {
@@ -36353,9 +36353,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/13386/kouhyousyo0326.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:57+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:24+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:57+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:24+00:00",
     "coveredYears": [
       2026
     ],
@@ -36373,9 +36373,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/13386/kouhyousyo0319.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:58+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:25+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:58+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:25+00:00",
     "coveredYears": [
       2026
     ],
@@ -36393,9 +36393,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/13386/kouhyousyo0312.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T19:56:59+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T19:56:59+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:26+00:00",
     "coveredYears": [
       2026
     ],
@@ -36413,9 +36413,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/13386/kouhyousyo0305.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:36+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:36+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:27+00:00",
     "coveredYears": [
       2026
     ],
@@ -36433,9 +36433,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/13386/kouhyousyo0226.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:38+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:38+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:28+00:00",
     "coveredYears": [
       2026
     ],
@@ -36453,9 +36453,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo0903.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:39+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:39+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:29+00:00",
     "coveredYears": [
       2026
     ],
@@ -36473,9 +36473,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo0827.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:40+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:40+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:31+00:00",
     "coveredYears": [
       2026
     ],
@@ -36493,9 +36493,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo0820.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:40+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:40+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:32+00:00",
     "coveredYears": [
       2026
     ],
@@ -36513,9 +36513,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo0806.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:41+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:41+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:33+00:00",
     "coveredYears": [
       2026
     ],
@@ -36533,9 +36533,9 @@
     "municipalityCode": "462161",
     "url": "https://www.city.hioki.kagoshima.jp/documents/14832/kouhyousyo0730.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:42+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:42+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:34+00:00",
     "coveredYears": [
       2026
     ],
@@ -36553,9 +36553,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/business/nyusatsu/1001684/1002702.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:43+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:43+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:35+00:00",
     "coveredYears": [
       2021
     ],
@@ -36564,8 +36564,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"757e-65eb168fa742b\"",
-    "lastModified": "Sun, 25 Oct 2026 22:05:23 GMT",
+    "etag": "\"757e-6624085efc2dd\"",
+    "lastModified": "Thu, 10 Dec 2026 05:05:24 GMT",
     "contentHash": "29450b9eb6dadff9e942ecdd5e97ac14ae6c77c6ced5aca9c0214e84260a77d8"
   },
   {
@@ -36573,9 +36573,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/business/nyusatsu/1001684/1002703.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:44+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:44+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:35+00:00",
     "coveredYears": [
       2020
     ],
@@ -36584,8 +36584,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"767b-65eb168faba7b\"",
-    "lastModified": "Sun, 25 Oct 2026 22:05:23 GMT",
+    "etag": "\"767b-6624085f00d15\"",
+    "lastModified": "Thu, 10 Dec 2026 05:05:24 GMT",
     "contentHash": "9ce95b54f3a36a84882af4afbf8407268b402f918a54efe2f504c1c8d32afbd0"
   },
   {
@@ -36593,9 +36593,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/business/nyusatsu/1001684/1002704.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:45+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:45+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:36+00:00",
     "coveredYears": [
       2019
     ],
@@ -36604,8 +36604,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"7668-65eb168fb00cb\"",
-    "lastModified": "Sun, 25 Oct 2026 22:05:23 GMT",
+    "etag": "\"7668-6624085f0574d\"",
+    "lastModified": "Thu, 10 Dec 2026 05:05:24 GMT",
     "contentHash": "6a5f3256f5bd4283ee2c2ab2ebe31ab79062e99aeb4ef1d58b947652146ae50a"
   },
   {
@@ -36613,9 +36613,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/business/nyusatsu/1001684/1002705.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:46+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:46+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:36+00:00",
     "coveredYears": [
       2018
     ],
@@ -36624,8 +36624,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"761e-65eb168fb4b03\"",
-    "lastModified": "Sun, 25 Oct 2026 22:05:23 GMT",
+    "etag": "\"761e-6624085f0a56d\"",
+    "lastModified": "Thu, 10 Dec 2026 05:05:24 GMT",
     "contentHash": "1d9f4f4be00fe628fa6709733377f508a6d29a62cb0f75a01566b105d183e9da"
   },
   {
@@ -36633,9 +36633,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/business/nyusatsu/1001684/1004121.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:47+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:47+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:37+00:00",
     "coveredYears": [
       2023
     ],
@@ -36644,8 +36644,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"70fa-65eb168fa2223\"",
-    "lastModified": "Sun, 25 Oct 2026 22:05:23 GMT",
+    "etag": "\"70fa-6624085ef6905\"",
+    "lastModified": "Thu, 10 Dec 2026 05:05:24 GMT",
     "contentHash": "68617245e1e04b6ca1b1bbd175ff7b2cb79a331d30948169fdc9a85097c89f30"
   },
   {
@@ -36653,9 +36653,9 @@
     "municipalityCode": "082031",
     "url": "https://www.city.tsuchiura.lg.jp/data/doc/1266285170_doc_10.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:49+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:49+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:39+00:00",
     "coveredYears": [
       2010
     ],
@@ -111805,9 +111805,9 @@
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/937/minami.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-25T22:46:37+00:00",
+    "lastSuccessAt": "2026-12-10T05:54:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-28T22:46:37+00:00",
+    "nextCrawlAt": "2026-12-13T05:54:27+00:00",
     "coveredYears": [
       2026
     ],
@@ -140732,29 +140732,35 @@
     "municipalityCode": "222194",
     "url": "https://www.city.shimoda.shizuoka.jp/file/r8.10.29入札結果.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-10T05:53:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
+    "nextCrawlAt": "2026-12-13T05:53:53+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "R8.10.29入札結果(pdf 946kb)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"e70b1-6623690fc6a19\"",
+    "lastModified": "Wed, 09 Dec 2026 17:12:40 GMT",
+    "contentHash": "63f5165917fa3162b4257a4098a6c53123ab77cc647d0dfc133068789e15cf50"
   },
   {
     "id": "5f998630fb42344c",
     "municipalityCode": "222194",
     "url": "https://www.city.shimoda.shizuoka.jp/file/r8.11.25入札結果.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-10T05:53:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
+    "nextCrawlAt": "2026-12-13T05:53:53+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "R8.11.25入札結果(pdf 224kb)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"36ed6-6623690ff0613\"",
+    "lastModified": "Wed, 09 Dec 2026 17:12:40 GMT",
+    "contentHash": "23af816a8a79015b6537e8b5f00ce958ae932901a1189d96dff3119b986e3e14"
   }
 ]
