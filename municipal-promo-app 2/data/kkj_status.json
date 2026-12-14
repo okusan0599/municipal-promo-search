@@ -1,14 +1,14 @@
 {
   "state": "completed",
-  "started_at": "2026-12-13T10:02:26+00:00",
-  "updated_at": "2026-12-13T10:02:31+00:00",
+  "started_at": "2026-12-14T01:59:34+00:00",
+  "updated_at": "2026-12-14T01:59:40+00:00",
   "source": "官公需情報ポータルサイト検索API",
   "query_groups_total": 1,
   "query_groups_completed": 1,
   "count": 114,
   "errors": [],
   "current_query": null,
-  "raw_hits_sum": 3718,
+  "raw_hits_sum": 3690,
   "lookback_days": 180,
   "cache_minutes": 30,
   "message": "APIから最新候補を取得しました。元公示は各案件リンクで確認してください。"
