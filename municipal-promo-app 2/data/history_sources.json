@@ -42694,7 +42694,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b1f3f1a-a22f\"",
@@ -42714,7 +42714,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b1f3f14-a107\"",
@@ -43055,7 +43055,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "『斑鳩町デジタル防災行政無線システム整備事業』プロポーザルの審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -43073,7 +43073,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "斑鳩町財務会計システム賃貸借業務公募型プロポーザルの審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -43091,7 +43091,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "史跡藤ノ木古墳 文化財体験アプリ制作業務に係る公募型プロポーザルの審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -43111,8 +43111,8 @@
     ],
     "sourceType": "result",
     "title": "『斑鳩町マルシェ・宿泊施設等事業者誘致事業』優先交渉権者の決定について",
-    "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true,
     "etag": null,
     "lastModified": "Tue, 15 Dec 2026 15:00:49 GMT",
@@ -43131,8 +43131,8 @@
     ],
     "sourceType": "result",
     "title": "「斑鳩町公私連携幼保連携型認定こども園設置運営事業」優先交渉権者の決定について",
-    "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true,
     "etag": null,
     "lastModified": "Tue, 15 Dec 2026 15:00:40 GMT",
@@ -44364,9 +44364,9 @@
     "municipalityCode": "112321",
     "url": "https://www.city.kuki.lg.jp/shisei/jigyo/nyusatsu_keiyaku/1002295/1007058/1005784.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:04+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:04+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:04+00:00",
     "coveredYears": [
       2024,
       2025
@@ -44376,18 +44376,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"89fb-65eda716ef91e\"",
-    "lastModified": "Tue, 27 Oct 2026 23:02:39 GMT",
-    "contentHash": "c4a9d98d0ef8c679a01668c99b595d5fe7694a90e6c6d76cadd19979915a3a6a"
+    "etag": "\"89fe-662c920015d8e\"",
+    "lastModified": "Thu, 17 Dec 2026 00:03:45 GMT",
+    "contentHash": "8e8f6335c760ffc155ad65c39f8c905fbd40e7e24573172fb7e6dd4c76cd1dcc"
   },
   {
     "id": "c8ac1217e73f599b",
     "municipalityCode": "112321",
     "url": "https://www.city.kuki.lg.jp/shisei/jigyo/nyusatsu_keiyaku/1002295/1007058/1005785.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:05+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:05+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:05+00:00",
     "coveredYears": [
       2025
     ],
@@ -44396,18 +44396,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"88f7-65eda716f379e\"",
-    "lastModified": "Tue, 27 Oct 2026 23:02:39 GMT",
-    "contentHash": "2e3dbd88faf177e21e661ec3d08e8d001fe7317d4afe176a1caf77ad2c56d661"
+    "etag": "\"88fa-662c920019c0e\"",
+    "lastModified": "Thu, 17 Dec 2026 00:03:45 GMT",
+    "contentHash": "3172a32eafca80fc863273b0def5ef19a65b8c39a4fbf45ee7bc1a2b109ee2e8"
   },
   {
     "id": "5bb8afca5feb4b0b",
     "municipalityCode": "112321",
     "url": "https://www.city.kuki.lg.jp/shisei/jigyo/nyusatsu_keiyaku/1002295/1007058/1005786.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:06+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:06+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:06+00:00",
     "coveredYears": [
       2024,
       2025
@@ -44417,18 +44417,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8b4b-65eda716f7236\"",
-    "lastModified": "Tue, 27 Oct 2026 23:02:39 GMT",
-    "contentHash": "2d1ca590ba091111524b2a612cf83f93c8d7856784e4e63f0a40103bfb00374c"
+    "etag": "\"8b4e-662c92001d6a6\"",
+    "lastModified": "Thu, 17 Dec 2026 00:03:45 GMT",
+    "contentHash": "0abd2b70f647c0c23c8023ea362f67eaeb4b5ed7462ea5508ba7861703585b04"
   },
   {
     "id": "b3c86f0f5f7ac430",
     "municipalityCode": "112321",
     "url": "https://www.city.kuki.lg.jp/shisei/jigyo/nyusatsu_keiyaku/1002295/1007058/1005788.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:06+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:06+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:06+00:00",
     "coveredYears": [
       2025
     ],
@@ -44437,9 +44437,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8a86-65eda71700e77\"",
-    "lastModified": "Tue, 27 Oct 2026 23:02:39 GMT",
-    "contentHash": "d9aeb75d464a99dea119d4c0980760d5e584907244dd0c28a87bdac850433933"
+    "etag": "\"8a89-662c92002960f\"",
+    "lastModified": "Thu, 17 Dec 2026 00:03:45 GMT",
+    "contentHash": "293351cbbee3d5e247d8ff15f4cd24190d426275173c35c9cf2321f6fc279ece"
   },
   {
     "id": "1914173a2405b034",
@@ -44656,9 +44656,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/jigyosha/nyusatsu-kekka31/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:07+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:07+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:07+00:00",
     "coveredYears": [
       2019,
       2020
@@ -44670,16 +44670,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "4a381133c3d3246bb95218bdcf3f9cb876b81fd2706a8393f2128dbe3fdbfada"
+    "contentHash": "6278588b6f6c00934128c933983c45e7361c996b861917ee675a0fdffb61a697"
   },
   {
     "id": "b5e524820fdac802",
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/04/kekka-chousha2ndLED.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:08+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:08+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:08+00:00",
     "coveredYears": [
       2026
     ],
@@ -44697,9 +44697,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/04/kekka-hokencenterLED.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:09+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:09+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:09+00:00",
     "coveredYears": [
       2026
     ],
@@ -44717,9 +44717,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/05/kekka-R8maintoilet.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:10+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:10+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:10+00:00",
     "coveredYears": [
       2026
     ],
@@ -44737,9 +44737,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/05/kekka-houkatsusystem.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:10+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:10+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:10+00:00",
     "coveredYears": [
       2026
     ],
@@ -44757,9 +44757,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/07/kekka-seikatsukanrendouro.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:11+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:11+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:11+00:00",
     "coveredYears": [
       2026
     ],
@@ -44777,9 +44777,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/07/kekka-chiseki-yanase2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:12+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:12+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:12+00:00",
     "coveredYears": [
       2026
     ],
@@ -44797,9 +44797,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/07/kekka-R8kokudokyoujinka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:12+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:12+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:13+00:00",
     "coveredYears": [
       2026
     ],
@@ -44817,9 +44817,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/07/kekka-R8kyouryou.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:13+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:13+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:13+00:00",
     "coveredYears": [
       2026
     ],
@@ -44837,9 +44837,9 @@
     "municipalityCode": "113638",
     "url": "https://www.town.nagatoro.saitama.jp/wp-content/uploads/2026/06/kekka-kansen6koutsuuanzen.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:14+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:14+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:14+00:00",
     "coveredYears": [
       2026
     ],
@@ -44857,63 +44857,63 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/kekka_suidoubu.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:14+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:14+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:14+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（上下水道課）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9819-65d62dc08b400\"",
-    "lastModified": "Fri, 09 Oct 2026 06:57:20 GMT",
-    "contentHash": "69c3f6674b01d1359271ffe127a8048ce271169e71becc1e9b14bba0a4343e7f"
+    "etag": "\"9e40-66096fc637000\"",
+    "lastModified": "Thu, 19 Nov 2026 01:24:16 GMT",
+    "contentHash": "5677218d5a319f27fb36faca67028cc95006cb56d7eb4a9e1ebdad89b5571ec3"
   },
   {
     "id": "c8edf99db22ba5dd",
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/nyuusatukekka_kuzukawa.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:15+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:15+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:15+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（葛川支所）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"35b7-6319d1028cdc0\"",
-    "lastModified": "Mon, 31 Mar 2025 05:55:11 GMT",
-    "contentHash": null
+    "etag": "\"35ba-65ef55eef3f40\"",
+    "lastModified": "Thu, 29 Oct 2026 07:10:13 GMT",
+    "contentHash": "5534bb8fbe19bd23c829aa97d74c4707eb83b6861953974acfe3d64d7734a03b"
   },
   {
     "id": "196657b417a8edaf",
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/tokuteizuii.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:15+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:15+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:16+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "特定随意契約の公表",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"3815-65c81138fed40\"",
-    "lastModified": "Mon, 28 Sep 2026 01:35:09 GMT",
-    "contentHash": null
+    "etag": "\"3818-65ef55f0dc3c0\"",
+    "lastModified": "Thu, 29 Oct 2026 07:10:15 GMT",
+    "contentHash": "869b01259b1ab923ea17466a881c447fc12e3308a56c8c7d29d80c0c44dd9802"
   },
   {
     "id": "eca93ec2e2e7853f",
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20210414.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:17+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:17+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:17+00:00",
     "coveredYears": [
       2021
     ],
@@ -44931,9 +44931,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20210427.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:19+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:19+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:17+00:00",
     "coveredYears": [
       2021
     ],
@@ -44951,9 +44951,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20210510.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:20+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:18+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:20+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:18+00:00",
     "coveredYears": [
       2021
     ],
@@ -44971,9 +44971,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20210513.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:20+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:20+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:19+00:00",
     "coveredYears": [
       2021
     ],
@@ -44991,9 +44991,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20220322.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:21+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:21+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:19+00:00",
     "coveredYears": [
       2022
     ],
@@ -45011,9 +45011,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20220311.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:22+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:20+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:22+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:20+00:00",
     "coveredYears": [
       2022
     ],
@@ -45031,9 +45031,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20220302.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T00:01:23+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T00:01:23+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:21+00:00",
     "coveredYears": [
       2022
     ],
@@ -45051,9 +45051,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka2022225.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T06:00:17+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:22+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T06:00:17+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:22+00:00",
     "coveredYears": [
       2022
     ],
@@ -45071,9 +45071,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R3nyuusatukekka20220215.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T06:00:18+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T06:00:18+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:23+00:00",
     "coveredYears": [
       2022
     ],
@@ -45091,9 +45091,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R4nyuusatukekka20220413.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T06:00:25+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T06:00:25+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:23+00:00",
     "coveredYears": [
       2022
     ],
@@ -45111,9 +45111,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R4nyuusatukekka20220427.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T06:00:26+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:24+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T06:00:26+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:24+00:00",
     "coveredYears": [
       2022
     ],
@@ -45131,9 +45131,9 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R4nyuusatukekka20220517.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T06:00:28+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:25+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T06:00:28+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:25+00:00",
     "coveredYears": [
       2022
     ],
@@ -129244,20 +129244,20 @@
     "municipalityCode": "022101",
     "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R080928nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-28T06:00:16+00:00",
+    "lastSuccessAt": "2026-12-17T00:24:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-10-31T06:00:16+00:00",
+    "nextCrawlAt": "2026-12-20T00:24:21+00:00",
     "coveredYears": [
       2026
     ],
     "sourceType": "result_pdf",
-    "title": "入札結果13(令和8年9月28日)一般競争入札分 (67KB)",
+    "title": "入札結果15(令和8年9月28日)一般競争入札分 (67KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"10b33-65d246ec6ebc0\"",
     "lastModified": "Tue, 06 Oct 2026 04:28:39 GMT",
-    "contentHash": "ce7ac328e1dab67c27a0e6739b09f1f12d0d19b793de52ec9714bd10518e73c1"
+    "contentHash": null
   },
   {
     "id": "bc3780ffdf20d8fd",
@@ -142245,6 +142245,66 @@
     "title": "入札公告 [PDFファイル／205KB]",
     "discoveryMethod": "procurement_page",
     "priority": 3,
+    "active": true
+  },
+  {
+    "id": "32797b2bd470b177",
+    "municipalityCode": "022101",
+    "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/R081116kekka.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "入札結果19(令和8年11月16日)一般競争入札分 (44KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "f1e34239114fc27b",
+    "municipalityCode": "022101",
+    "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/nyuukaisatuitiranndobokukouzisannkenn.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "入札結果18(令和8年11月5日)一般競争入札分 (112KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "fc799aecc43fe11d",
+    "municipalityCode": "022101",
+    "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/nyuukaisatuitirannhinumasugidateitaku.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "入札結果17(令和8年10月29日)一般競争入札分 (35KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "951f6182f539f5d8",
+    "municipalityCode": "022101",
+    "url": "https://www.city.hirakawa.lg.jp/shigoto/keiyaku/kekka/files/nyuukaisatuitirannfukiagesikiribenn.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "入札結果16(令和8年10月6日)一般競争入札分 (45KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true
   }
 ]
