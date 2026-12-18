@@ -28061,7 +28061,7 @@
     "dataQuality": "official_result",
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
-    "lastChecked": "2026-10-28T23:24:05+00:00"
+    "lastChecked": "2026-12-18T02:35:46+00:00"
   },
   {
     "dedupeKey": "450c4a123be516642fd9a9844b5591890c9549a9cffee48c916ad1864aede43f",
@@ -36225,5 +36225,24 @@
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
     "lastChecked": "2026-12-17T19:12:39+00:00"
+  },
+  {
+    "dedupeKey": "e89404879d74ef5706b86f86b3370833b1727738bb6489e5eb70b3da293a54b7",
+    "id": "award-b37931b08d5c56eddd6c1609",
+    "municipalityCode": "322091",
+    "area": "中国",
+    "region": "島根県",
+    "municipality": "雲南市",
+    "organization": "雲南市",
+    "title": "令和5年度の入札結果はこちら",
+    "vendor": "137",
+    "awardDate": "2024-03-25",
+    "year": 2024,
+    "sourceUrl": "https://www.city.unnan.shimane.jp/unnan/sangyou/nyusatsu/nyusatsukekka/files/2023nendokekkaitiran.pdf",
+    "sourceSystem": "municipality_result",
+    "dataQuality": "official_result",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "lastChecked": "2026-12-18T02:34:19+00:00"
   }
 ]
