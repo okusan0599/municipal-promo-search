@@ -1,22 +1,22 @@
 {
   "state": "completed",
-  "started_at": "2026-12-19T18:32:39+00:00",
-  "updated_at": "2026-12-19T18:41:17+00:00",
+  "started_at": "2026-12-19T22:16:37+00:00",
+  "updated_at": "2026-12-19T22:22:33+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 118,
     "status": {
       "state": "completed",
-      "started_at": "2026-12-19T18:32:39+00:00",
-      "updated_at": "2026-12-19T18:32:44+00:00",
+      "started_at": "2026-12-19T22:16:38+00:00",
+      "updated_at": "2026-12-19T22:16:44+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
       "count": 118,
       "errors": [],
       "current_query": null,
-      "raw_hits_sum": 3736,
+      "raw_hits_sum": 3737,
       "lookback_days": 180,
       "cache_minutes": 30,
       "message": "APIから最新候補を取得しました。元公示は各案件リンクで確認してください。"
@@ -24,37 +24,37 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 88,
-    "failed": 12,
+    "succeeded": 76,
+    "failed": 24,
     "sourcesAdded": 0,
-    "historySourcesAdded": 32
+    "historySourcesAdded": 21
   },
   "direct": {
     "processed": 50,
-    "succeeded": 44,
-    "failed": 6,
-    "projects": 193,
-    "unchanged": 8,
-    "historySourcesAdded": 128
+    "succeeded": 32,
+    "failed": 18,
+    "projects": 64,
+    "unchanged": 11,
+    "historySourcesAdded": 64
   },
   "history": {
     "processed": 30,
-    "succeeded": 25,
-    "failed": 5,
-    "awards": 81,
-    "documents": 51,
-    "unchanged": 16
+    "succeeded": 29,
+    "failed": 1,
+    "awards": 0,
+    "documents": 14,
+    "unchanged": 22
   },
   "statusNormalized": 0,
-  "historyLinkedProjects": 1,
+  "historyLinkedProjects": 5,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
     "municipalityCoverageRate": 99.9,
     "municipalitiesWithSources": 1526,
     "sources": 6993,
-    "projects": 6223,
-    "projectsWithDeadline": 2127,
+    "projects": 6228,
+    "projectsWithDeadline": 2131,
     "historySources": 8345,
     "historyMunicipalities": 546,
     "historyAwards": 1941,
@@ -66,14 +66,14 @@
     "municipalityCoverageRate": 99.9,
     "municipalitiesWithSources": 1526,
     "sources": 6993,
-    "projects": 6223,
-    "projectsWithDeadline": 2127,
+    "projects": 6228,
+    "projectsWithDeadline": 2131,
     "historySources": 8345,
     "historyMunicipalities": 546,
     "historyAwards": 1941,
     "historyLinkedProjects": 603,
-    "officialDirectProjects": 4314,
-    "kkjPrimaryProjects": 1909
+    "officialDirectProjects": 4318,
+    "kkjPrimaryProjects": 1910
   },
   "errors": [],
   "message": "GitHub Actionsで全国自治体公式サイト・過去実績・官公需APIを分割収集しています。"

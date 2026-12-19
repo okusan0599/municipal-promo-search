@@ -52132,54 +52132,54 @@
     "municipalityCode": "392014",
     "url": "https://www.city.kochi.kochi.jp/soshiki/188/seinen-center-saikobo-shinsakekka.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:49+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:20+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:49+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:20+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "高知市青年センターの指定候補者の審査結果について",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"6a80-65efda4d07c1d\"",
-    "lastModified": "Thu, 29 Oct 2026 17:02:25 GMT",
-    "contentHash": "897065215636c0c182a6bbeb2323c2a7123686147d1c4f3023996a423d9e2ba0"
+    "etag": "\"6a80-662ff96cc1575\"",
+    "lastModified": "Sat, 19 Dec 2026 17:02:26 GMT",
+    "contentHash": "3838aa8d3d96b1e9f4f4222462f4d9bc1fa8cc242fb712069a980c3d0c90ff60"
   },
   {
     "id": "069879a030dafdbe",
     "municipalityCode": "392014",
     "url": "https://www.city.kochi.kochi.jp/soshiki/4/siteikannrikekka25.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:49+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:20+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:49+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:20+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "指定管理者の選定結果等の公表について",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"216c5-65efda86dfdcd\"",
-    "lastModified": "Thu, 29 Oct 2026 17:03:25 GMT",
-    "contentHash": "449b845e47f0463c712f521fb3fd9cdb2a61c3304580cfd5caf683e5ce3f1f6a"
+    "etag": "\"216c5-662ff9a63a79d\"",
+    "lastModified": "Sat, 19 Dec 2026 17:03:26 GMT",
+    "contentHash": "76b566787eb01a97edfc4f97a4adeb5203475df98c037e93940d78702c68202c"
   },
   {
     "id": "1b7a51d2c2802263",
     "municipalityCode": "392014",
     "url": "https://www.city.kochi.kochi.jp/soshiki/60/shiteikanrikekka2025.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:50+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:50+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:21+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "R7高知市営住宅及び共同施設の指定候補者の審査結果について",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"6b5a-65efda4557405\"",
-    "lastModified": "Thu, 29 Oct 2026 17:02:17 GMT",
-    "contentHash": "1ff73e122703a87095712ab6a1061b1a696eb384e4abfe0b93576fa229f10d2a"
+    "etag": "\"6b5a-662ff96632a15\"",
+    "lastModified": "Sat, 19 Dec 2026 17:02:19 GMT",
+    "contentHash": "cf1030ff3023dd104fc00c919ed0bd4dbfd48d8711b28401310460c00f00df6e"
   },
   {
     "id": "b788a0f55dadb486",
@@ -52216,9 +52216,9 @@
     "municipalityCode": "392031",
     "url": "https://www.city.aki.kochi.jp/download/?t=LD&id=8860&fid=81982",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:51+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:22+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:51+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:22+00:00",
     "coveredYears": [
       2000,
       2023
@@ -52252,10 +52252,12 @@
     "municipalityCode": "392057",
     "url": "https://www.city.tosa.lg.jp/download/?t=LD&id=6490&fid=53166",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:51+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:22+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:51+00:00",
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-22T22:22:22+00:00",
+    "coveredYears": [
+      2017
+    ],
     "sourceType": "result",
     "title": "審査結果（PDF：38KB）",
     "discoveryMethod": "procurement_page",
@@ -52263,16 +52265,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "a764b69e43b4cd8f80c70036078ecd04a6acca07f07d50926ead57e88ae8e664"
+    "contentHash": "66110c907644ce10a93e5a2a87448ab8100a8cb833607f42f678a629c53223d8"
   },
   {
     "id": "d28e566843f726be",
     "municipalityCode": "123471",
     "url": "https://www.town.tako.chiba.jp/docs/2024042200028/file_contents/20250321_06.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:52+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:52+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:23+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "国保多古中央病院感染性医療廃棄物処理業務委託（単価契約）[PDF：51.5KB]",
@@ -52288,9 +52290,9 @@
     "municipalityCode": "123471",
     "url": "https://www.town.tako.chiba.jp/docs/2024042200028/file_contents/20250321_13.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:53+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:24+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:53+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:24+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "多古町在宅高齢者等介護用品支給事業（単価契約）[PDF：48.9KB]",
@@ -59294,10 +59296,10 @@
     "id": "f68c4b1dfa6110cd",
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0708_jousui.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-04T15:32:17+00:00",
-    "lastFailureAt": "2026-11-02T07:54:20+00:00",
-    "nextCrawlAt": "2026-11-02T19:54:20+00:00",
+    "lastFailureAt": "2026-12-19T22:22:25+00:00",
+    "nextCrawlAt": "2026-12-20T22:22:25+00:00",
     "coveredYears": [
       2026
     ],
@@ -130594,9 +130596,9 @@
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022g/2022/2023-01-26/2_00154.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:39+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:39+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:11+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130608,16 +130610,16 @@
     "active": true,
     "etag": "\"64a36e1d-16992\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:57 GMT",
-    "contentHash": "41fc3257bf234cf521f4a9c597574213b24f178065655ac307c5a0cc85f5a42f"
+    "contentHash": null
   },
   {
     "id": "efe194848cc00a07",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022g/2022/2023-01-26/2_00153.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:40+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:40+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:12+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130629,16 +130631,16 @@
     "active": true,
     "etag": "\"64a36e1d-165af\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:57 GMT",
-    "contentHash": "da546b2d1654da1d9e8bff75185fd5c18f51445adca6edb34f9785a7818d61b2"
+    "contentHash": null
   },
   {
     "id": "a9beccfd4d1af74b",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022g/2022/2023-01-26/2_00152.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:41+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:41+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:13+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130650,16 +130652,16 @@
     "active": true,
     "etag": "\"64a36e1d-17d6a\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:57 GMT",
-    "contentHash": "3e869dd06ba0bc6c4a03e0f89eb99dba653d8e42f4ddf0b54f9e3a81f2598b87"
+    "contentHash": null
   },
   {
     "id": "26beddc177c60a04",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022g/2022/2022-12-22/2_00141.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:41+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:41+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:13+00:00",
     "coveredYears": [
       2022
     ],
@@ -130670,16 +130672,16 @@
     "active": true,
     "etag": "\"64a36e1d-17b2c\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:57 GMT",
-    "contentHash": "20c4b41410e302fd9d22a68fd318359fe7145891ed5b68967ee49b61209593b2"
+    "contentHash": null
   },
   {
     "id": "85a816ce784eecb9",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022g/2022/2022-12-22/2_00140.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:42+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:42+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:14+00:00",
     "coveredYears": [
       2022
     ],
@@ -130690,7 +130692,7 @@
     "active": true,
     "etag": "\"64a36e1d-171ba\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:57 GMT",
-    "contentHash": "1534941fbb69457ce79fffe1e27e2933adc66e1670eec3041a5efa9c25161df3"
+    "contentHash": null
   },
   {
     "id": "cdc84f8c3a111303",
@@ -130772,9 +130774,9 @@
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022k/2022/2023-02-09/1_00163.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:43+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:43+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:15+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130786,16 +130788,16 @@
     "active": true,
     "etag": "\"64a36df8-16bd7\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:20 GMT",
-    "contentHash": "cd50f2c6a8c5fcc5a48aa6fbd904c02dcfe4780bc70635214210f1178be44066"
+    "contentHash": null
   },
   {
     "id": "4cb093c589077984",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022k/2022/2023-01-26/1_00149.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:44+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:44+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:16+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130807,16 +130809,16 @@
     "active": true,
     "etag": "\"64a36df8-16549\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:20 GMT",
-    "contentHash": "be26d08afea6d256d171a92ff9156b6493e1688963fab4dc9a65886ff9619dce"
+    "contentHash": null
   },
   {
     "id": "63221b5ba0b6040d",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022k/2022/2023-01-26/1_00067.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:45+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:45+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:16+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130828,16 +130830,16 @@
     "active": true,
     "etag": "\"64a36df8-16c1f\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:20 GMT",
-    "contentHash": "d155cf2fee0d157314fd4360011d99aab92104b3e4e4f969d277e4a2f216c97d"
+    "contentHash": null
   },
   {
     "id": "0ca84eb144ff22c6",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022k/2022/2022-11-24/1_00142.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:46+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:46+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:17+00:00",
     "coveredYears": [
       2022
     ],
@@ -130848,16 +130850,16 @@
     "active": true,
     "etag": "\"64a36df8-153ae\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:20 GMT",
-    "contentHash": "01cc8f033f9df23ff47fc553057b7dffedc0f7095f7554901ab8cb4b0e7e3e1e"
+    "contentHash": null
   },
   {
     "id": "cfb75e9069e23ee6",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022k/2022/2022-11-24/1_00141.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:47+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:18+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:47+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:18+00:00",
     "coveredYears": [
       2022
     ],
@@ -130868,7 +130870,7 @@
     "active": true,
     "etag": "\"64a36df8-1643c\"",
     "lastModified": "Tue, 04 Jul 2023 00:55:20 GMT",
-    "contentHash": "0d90c29c4298b7a648ceb66d9d85e5b3424ec29edd10ca9924bdaf4c174c1265"
+    "contentHash": null
   },
   {
     "id": "f18e6dd6873fb8db",
@@ -130935,9 +130937,9 @@
     "municipalityCode": "012092",
     "url": "https://www.city.yubari.lg.jp/site/nyusatsu/10905.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T16:07:48+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T16:07:48+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:19+00:00",
     "coveredYears": [
       2026
     ],
@@ -130947,8 +130949,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 30 Oct 2026 16:00:28 GMT",
-    "contentHash": "61b358de919e743b0f12283ec534b4ca6cc9891b97557b87fa9bfe9c1887531d"
+    "lastModified": "Sat, 19 Dec 2026 22:00:27 GMT",
+    "contentHash": "62265800eedb0a3e916381aa4169b73171c3172e888e745f53928d4d5d8cb9dc"
   },
   {
     "id": "876f9e1de6983f45",
@@ -131030,9 +131032,9 @@
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021g/2022-03-30/2_00001.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:06+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:25+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:06+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:25+00:00",
     "coveredYears": [
       2022
     ],
@@ -131043,16 +131045,16 @@
     "active": true,
     "etag": "\"6260dd02-601e\"",
     "lastModified": "Thu, 21 Apr 2022 04:26:42 GMT",
-    "contentHash": "17e3c4ee685eeb738f66dcaad3edbdf394cdea96eca236709b1f0133f96a5b21"
+    "contentHash": null
   },
   {
     "id": "a505291d6647f99f",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021g/2022-03-24/2_00186.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:07+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:07+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:26+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131064,16 +131066,16 @@
     "active": true,
     "etag": "\"6260dd02-1396b\"",
     "lastModified": "Thu, 21 Apr 2022 04:26:42 GMT",
-    "contentHash": "9d1e6323393204efff5cd7499e85bd436f43667c9e22aebba3c6ce33d28277c9"
+    "contentHash": null
   },
   {
     "id": "0e4c422553fd1725",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021g/2022-01-27/2_00171.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:07+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:07+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:26+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131085,16 +131087,16 @@
     "active": true,
     "etag": "\"6260dd02-145dc\"",
     "lastModified": "Thu, 21 Apr 2022 04:26:42 GMT",
-    "contentHash": "a7d3e2950aabffcabe7186d43e26a08f04477e15eed328c6cd9e08450b6c6f5d"
+    "contentHash": null
   },
   {
     "id": "73ca8a5b89ab3ead",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021g/2022-01-27/2_00170.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:08+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:08+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:27+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131106,16 +131108,16 @@
     "active": true,
     "etag": "\"6260dd02-14c8f\"",
     "lastModified": "Thu, 21 Apr 2022 04:26:42 GMT",
-    "contentHash": "3bfa1951302fb45194b75603f24d6e42db813adefd5fbd9f06b0c60936260e18"
+    "contentHash": null
   },
   {
     "id": "768e1d607bc92fba",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021g/2022-01-27/2_00154.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:09+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:09+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:28+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131127,7 +131129,7 @@
     "active": true,
     "etag": "\"6260dd02-131e8\"",
     "lastModified": "Thu, 21 Apr 2022 04:26:42 GMT",
-    "contentHash": "88392aa7afb4767195977c077269d1a639c494621496afa376ca0b9308b5af51"
+    "contentHash": null
   },
   {
     "id": "eef4f80a7fe8ae16",
@@ -131209,9 +131211,9 @@
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021k/2022-03-24/1_00188.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:10+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:10+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:29+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131223,16 +131225,16 @@
     "active": true,
     "etag": "\"62412168-13cd2\"",
     "lastModified": "Mon, 28 Mar 2022 02:46:00 GMT",
-    "contentHash": "8c2b07b05b2a6d6f5cefb03360370188a0eb356c5b979678901fbc8a48b022ee"
+    "contentHash": null
   },
   {
     "id": "5f284382960abe08",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021k/2022-03-24/1_00002.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:10+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:10+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:29+00:00",
     "coveredYears": [
       2022
     ],
@@ -131243,16 +131245,16 @@
     "active": true,
     "etag": "\"62412168-13d92\"",
     "lastModified": "Mon, 28 Mar 2022 02:46:00 GMT",
-    "contentHash": "deb399dbd44e0cb58c0b465349c974b9338ab05b15ae9a5440f06be7a9e8afe3"
+    "contentHash": null
   },
   {
     "id": "ed6e528eb75d827c",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021k/2022-02-24/1_00184.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:11+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:11+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:30+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131264,16 +131266,16 @@
     "active": true,
     "etag": "\"62412167-136a1\"",
     "lastModified": "Mon, 28 Mar 2022 02:45:59 GMT",
-    "contentHash": "c4a644e07249f1cc7f0ca98a2c3bc0511f301b7749426061d5aa5cbfeeaa9a53"
+    "contentHash": null
   },
   {
     "id": "089f020ae605adfd",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021k/2022-02-24/1_00183.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:12+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:12+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:31+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131285,16 +131287,16 @@
     "active": true,
     "etag": "\"62412167-15168\"",
     "lastModified": "Mon, 28 Mar 2022 02:45:59 GMT",
-    "contentHash": "96d7d3968062cdc627b4e9a120a776524330851652e59387d969ea9914bd8c42"
+    "contentHash": null
   },
   {
     "id": "d9317ad1d84d446e",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2021k/2022-02-24/1_00151.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:13+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:13+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:31+00:00",
     "coveredYears": [
       2021,
       2022
@@ -131306,16 +131308,16 @@
     "active": true,
     "etag": "\"62412167-134d6\"",
     "lastModified": "Mon, 28 Mar 2022 02:45:59 GMT",
-    "contentHash": "e3270395227219b0761f4865cf7bfd649a9d59379cd0c0d2f221478dbbe48e1f"
+    "contentHash": null
   },
   {
     "id": "c7d47968fa208d30",
     "municipalityCode": "012092",
     "url": "https://www.city.yubari.lg.jp/uploaded/life/10905_25644_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T21:01:15+00:00",
+    "lastSuccessAt": "2026-12-19T22:22:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T21:01:15+00:00",
+    "nextCrawlAt": "2026-12-22T22:22:32+00:00",
     "coveredYears": [
       2026
     ],
@@ -131325,7 +131327,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 30 Oct 2026 21:00:27 GMT",
+    "lastModified": "Sat, 19 Dec 2026 22:00:28 GMT",
     "contentHash": "825dbea242ab3213d457cd6f6ee61f22360bf724b5d1c886e828b16fbb20e713"
   },
   {
@@ -141517,7 +141519,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "大牟田市立小学校給食調理業務プロポーザル審査結果（PDF：285.1キロバイト）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"c279745d7a88dd1:0\"",
