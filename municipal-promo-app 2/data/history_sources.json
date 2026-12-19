@@ -19938,7 +19938,7 @@
     ],
     "sourceType": "result",
     "title": "「鹿島アントラーズクラブハウス整備実現可能性調査業務委託」に係る公募型プロポーザルの審査結果について",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -19971,7 +19971,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -42551,7 +42551,7 @@
     ],
     "sourceType": "result",
     "title": "委託等の入札結果等",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b1b943b-b5dc\"",
@@ -42571,7 +42571,7 @@
     ],
     "sourceType": "result",
     "title": "工事の入札結果等",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b223692-b568\"",
@@ -51212,9 +51212,9 @@
     "municipalityCode": "372056",
     "url": "https://www.city.kanonji.kagawa.jp/soshiki/10/68892.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:33+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:33+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:23+00:00",
     "coveredYears": [
       2027
     ],
@@ -51224,17 +51224,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 30 Oct 2026 02:01:11 GMT",
-    "contentHash": "2f320790c56db5411c6b6764371ac94f21c29d06245a1762ef65182e5d04c78c"
+    "lastModified": "Sat, 19 Dec 2026 13:01:14 GMT",
+    "contentHash": "b40a1d8b8eaf8b6d77b417c2bc57fa07ccbcce7df5f0afd0f573d60581d3d75a"
   },
   {
     "id": "dde31ec7020a43a5",
     "municipalityCode": "372056",
     "url": "https://www.city.kanonji.kagawa.jp/soshiki/21/38689.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:34+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:34+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:23+00:00",
     "coveredYears": [
       2022
     ],
@@ -51244,17 +51244,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 30 Oct 2026 02:00:26 GMT",
-    "contentHash": "f4db889da6a0ef7abfd82a72c49b139cb0c45a281c740940c70df2441f5a2c76"
+    "lastModified": "Sat, 19 Dec 2026 13:00:27 GMT",
+    "contentHash": "9494fae906e48f9f64263eab995e2c378a3b561d01f6214c807c8bed1198bb89"
   },
   {
     "id": "dff6c8db40fd548a",
     "municipalityCode": "372056",
     "url": "https://www.city.kanonji.kagawa.jp/soshiki/5/1265.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:15+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:15+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:30+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "建設工事等の入札結果　建設工事（総務部総務課）",
@@ -51262,17 +51262,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 30 Oct 2026 08:01:15 GMT",
-    "contentHash": "f4e8cefdd0cc615f48cf9d5967eedc4c77f03320cc499220bc44388afb801232"
+    "lastModified": "Sat, 19 Dec 2026 13:01:22 GMT",
+    "contentHash": "fb5d2fbb6566d20781a3cf15db07969ce64d79377bd01acbe9b6dfb304c8649b"
   },
   {
     "id": "fe4d616341cdfeed",
     "municipalityCode": "372056",
     "url": "https://www.city.kanonji.kagawa.jp/soshiki/5/1266.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:15+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:15+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:30+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "建設工事等の入札結果　測量・建設コンサル等（総務部総務課）",
@@ -51280,8 +51280,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Fri, 30 Oct 2026 08:01:15 GMT",
-    "contentHash": "add25a3cecd95664f33d2e5c320022e17d1c0129c83ac6d3918aad5ebe1d7006"
+    "lastModified": "Sat, 19 Dec 2026 13:01:19 GMT",
+    "contentHash": "2d9b64b0848007dd3e9faceb03ba70bbe03e7c4ece469137c2d511412e0495d9"
   },
   {
     "id": "18b07e28b5001a6d",
@@ -51843,9 +51843,9 @@
     "municipalityCode": "382141",
     "url": "https://www.city.seiyo.ehime.jp/shisei/nyusatsu_keiyaku/nyusatsukeltuka/14699.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:16+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:16+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:32+00:00",
     "coveredYears": [
       2023,
       2024
@@ -51855,9 +51855,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"6ae40234-f8bd\"",
-    "lastModified": "Fri, 30 Oct 2026 02:34:28 GMT",
-    "contentHash": "13388de3d303ebd98515dbf22735de1e33d47f1cdc008647c34f0e5961515581"
+    "etag": "\"6b2235a9-f8c1\"",
+    "lastModified": "Wed, 16 Dec 2026 06:54:33 GMT",
+    "contentHash": "dc36af9de1b9849260b5392297e7ec66409a52ca5b788f95431590b49e24fb7f"
   },
   {
     "id": "54fb36622b725d2a",
@@ -51934,7 +51934,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"6ae40243-8209\"",
@@ -114851,7 +114851,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"9bc2c-522d-662ef002e3d00\"",
@@ -115295,9 +115295,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/fs/2/2/5/2/8/3/_/R1.6.6kaisatsu.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:21+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:21+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:14+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札結果(令和元年6月6日開札) (PDF 672KB)",
@@ -115313,9 +115313,9 @@
     "municipalityCode": "064289",
     "url": "https://www.town.shonai.lg.jp/kanko/events/furawashow/norin0220241121180518685.files/R7aki_kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:25+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:25+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:17+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "庄内町秋のフラワーショー審査結果（PDF：207KB）",
@@ -115331,9 +115331,9 @@
     "municipalityCode": "064289",
     "url": "https://www.town.shonai.lg.jp/kanko/events/furawashow/norin0220250717172150736.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:26+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:26+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:17+00:00",
     "coveredYears": [
       2025
     ],
@@ -115342,18 +115342,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"118724-718b-65d134940a8c0\"",
-    "lastModified": "Mon, 05 Oct 2026 08:01:15 GMT",
-    "contentHash": "cc332dd7132247c625c32f4f76a2a3084a2cb9d146e8b585efd28a322afcfa88"
+    "etag": "\"1186c7-7444-661ca44091d40\"",
+    "lastModified": "Fri, 04 Dec 2026 08:00:13 GMT",
+    "contentHash": "999cf07680527219aad07b0869d89a3e97e2f2362c593212d4b0014b7998d5a1"
   },
   {
     "id": "e1becb81c28ff693",
     "municipalityCode": "064289",
     "url": "https://www.town.shonai.lg.jp/kanko/events/furawashow/norin0220260731131459623.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:27+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:18+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:27+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:18+00:00",
     "coveredYears": [
       2026
     ],
@@ -115362,18 +115362,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"118408-75aa-65d134940a8c0\"",
-    "lastModified": "Mon, 05 Oct 2026 08:01:15 GMT",
-    "contentHash": "2c638e3eaf35083630cdb40f333f0d03ece12c28490bc0696a8084f1fd0c8e7e"
+    "etag": "\"1186fc-7863-661ca44091d40\"",
+    "lastModified": "Fri, 04 Dec 2026 08:00:13 GMT",
+    "contentHash": "26eb2b374698150b5aae68d22bdbecaa7d518aa40d5e265168d73ee7ccb8cbbd"
   },
   {
     "id": "d5c830d1cf8420c0",
     "municipalityCode": "064289",
     "url": "https://www.town.shonai.lg.jp/business/nyusatsu/kekka/2018-1207-1515-15.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:29+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:29+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:19+00:00",
     "coveredYears": [
       2018
     ],
@@ -115382,27 +115382,27 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9bbc3-bd7b-65cac617d5d00\"",
-    "lastModified": "Wed, 30 Sep 2026 05:15:00 GMT",
-    "contentHash": null
+    "etag": "\"9bbd4-c1d6-6613d726e6240\"",
+    "lastModified": "Fri, 27 Nov 2026 08:00:01 GMT",
+    "contentHash": "fb4414e3144466c52be9f07bddf34f157fe9d5b382eb1a99f73c49f315c60c16"
   },
   {
     "id": "9d8d8b30c6395829",
     "municipalityCode": "064289",
     "url": "https://www.town.shonai.lg.jp/business/nyusatsu/kekka/Preliminary_report.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:30+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:30+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:19+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果速報",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9bd01-50e1-65eb302d60000\"",
-    "lastModified": "Mon, 26 Oct 2026 00:00:00 GMT",
-    "contentHash": "b56b2056e5719a01faa7c5c2ce4adfdcfdc79ce80056ea07d87d944dcc50c77f"
+    "etag": "\"9bba1-52ec-6623bd6680e00\"",
+    "lastModified": "Wed, 09 Dec 2026 23:30:00 GMT",
+    "contentHash": "1fa639f1eeb2280dd7530556b5b217306d5ed743c78f7545abf136516601c5ab"
   },
   {
     "id": "ae1532f580ab87d6",
@@ -115589,9 +115589,9 @@
     "municipalityCode": "282081",
     "url": "https://www.city.aioi.lg.jp/uploaded/attachment/25726.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T02:11:32+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T02:11:32+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:21+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果 [PDFファイル／63KB]",
@@ -115607,9 +115607,9 @@
     "municipalityCode": "282073",
     "url": "https://www.city.itami.lg.jp/SOSIKI/SOMU/KEIYAKU/KEIYAKU/ITAKU_NYUSATU_KEKKA/1559807285001.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:17+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:17+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:34+00:00",
     "coveredYears": [
       2026
     ],
@@ -115618,18 +115618,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6ae2caff-e4bb\"",
-    "lastModified": "Thu, 29 Oct 2026 04:26:39 GMT",
-    "contentHash": "0bca691263e75a3528fd16966e0cbdb5517ba4999089ab53d2705b5836b2cb67"
+    "etag": "W/\"6b1ba121-e944\"",
+    "lastModified": "Fri, 11 Dec 2026 07:07:13 GMT",
+    "contentHash": "1d618b0e344018f5d5724b36d7cf7f7558a381fbb912bd5450c8aae8cbef180b"
   },
   {
     "id": "7ff6aec2b3e0c6ac",
     "municipalityCode": "282073",
     "url": "https://www.city.itami.lg.jp/SOSIKI/SOMU/KEIYAKU/KEIYAKU/ITAKU_NYUSATU_KEKKA/1590985789596.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:18+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:18+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:34+00:00",
     "coveredYears": [
       2025
     ],
@@ -115638,9 +115638,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6abcdb2c-f3b6\"",
-    "lastModified": "Wed, 30 Sep 2026 09:49:32 GMT",
-    "contentHash": "871aafde4f300afde6f680a8b4cd37a75200c015acb3a383159dcda5770c466e"
+    "etag": "W/\"6b1ba14a-f3b6\"",
+    "lastModified": "Fri, 11 Dec 2026 07:07:54 GMT",
+    "contentHash": "63d4ea73b2a998e33a69eb71090829e7acb3bbd0a509cbeece966af3815cfc44"
   },
   {
     "id": "ff36b0a14879ac86",
@@ -115662,9 +115662,9 @@
     "municipalityCode": "282073",
     "url": "https://www.city.itami.lg.jp/SOSIKI/SOMU/KEIYAKU/KEIYAKU/KOZI_NYUSATU_KEKKA/1557815195380.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:19+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:19+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:35+00:00",
     "coveredYears": [
       2026
     ],
@@ -115673,18 +115673,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6ae2cae0-12c9b\"",
-    "lastModified": "Thu, 29 Oct 2026 04:26:08 GMT",
-    "contentHash": "989f649f77c8985b476fa6b02c952535811daa3f14f51d2c39ddf965576868b4"
+    "etag": "W/\"6b223689-14063\"",
+    "lastModified": "Wed, 16 Dec 2026 06:58:17 GMT",
+    "contentHash": "31be4f9be6799a0c858c963cff31b4b2f6a4b98289d48abcd795ca5b64594e46"
   },
   {
     "id": "0cd05ca0437ca72a",
     "municipalityCode": "282073",
     "url": "https://www.city.itami.lg.jp/SOSIKI/SOMU/KEIYAKU/KEIYAKU/KOZI_NYUSATU_KEKKA/23623.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:19+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:19+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:36+00:00",
     "coveredYears": [
       2025,
       2026
@@ -115694,18 +115694,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6abcdc42-131e5\"",
-    "lastModified": "Wed, 30 Sep 2026 09:54:10 GMT",
-    "contentHash": "71a72e93b51a6628410257382c4c6b35ab81266fcc0edc697edeb2d9b3f8751f"
+    "etag": "W/\"6b1ba244-131e5\"",
+    "lastModified": "Fri, 11 Dec 2026 07:12:04 GMT",
+    "contentHash": "ceed17baed8aead558003f4e056951c0d8eb04329202622f5742cef574758477"
   },
   {
     "id": "36ba2a617ac48196",
     "municipalityCode": "064289",
     "url": "https://www.town.shonai.lg.jp/kanko/events/furawashow/norin0220250717172150736.files/R7natu-kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:20+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:20+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:36+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "庄内町夏のフラワーショー審査結果（PDF：207KB）",
@@ -129969,9 +129969,9 @@
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2020g/KekkaAList2020g.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:07+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:07+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:26+00:00",
     "coveredYears": [
       2020,
       2021
@@ -129981,18 +129981,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ae4531b-8d3e\"",
-    "lastModified": "Fri, 30 Oct 2026 08:19:39 GMT",
-    "contentHash": "1c32c1f55252fa3d91e570905a923a464a6225dc2ba019e7f676866de99dcbc4"
+    "etag": "\"6b268465-8d3e\"",
+    "lastModified": "Sat, 19 Dec 2026 13:19:33 GMT",
+    "contentHash": "6d9cd5e2617e2a347c4e6ef1ddb6fea9f7289a1f38ecbfb14fc3c0b435c76b6a"
   },
   {
     "id": "cc305cdbd5e45bda",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2020k/KekkaAList2020k.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:08+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:08+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:26+00:00",
     "coveredYears": [
       2020,
       2021
@@ -130002,18 +130002,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ae4531b-7de5\"",
-    "lastModified": "Fri, 30 Oct 2026 08:19:39 GMT",
-    "contentHash": "95589ad4fad7659bcad329550c00e6a7c2638006b79536aa075267b5056ece07"
+    "etag": "\"6b268465-7de5\"",
+    "lastModified": "Sat, 19 Dec 2026 13:19:33 GMT",
+    "contentHash": "1bc8e985acc6f2609cd6f96a9b23fd65459975fe010b487a259fa2937e39aaea"
   },
   {
     "id": "3ec6313f7138ce57",
     "municipalityCode": "363871",
     "url": "https://www.town.minami.lg.jp/docs/2706644.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:08+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:08+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:27+00:00",
     "coveredYears": [
       2020,
       2021,
@@ -130024,18 +130024,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ae4539f-7502\"",
-    "lastModified": "Fri, 30 Oct 2026 08:21:51 GMT",
-    "contentHash": "0d9e7d1f7efe70f99ea4575f580c00785468eab87530fbaa4c8f62797bc30bcd"
+    "etag": "\"6b2684f9-770c\"",
+    "lastModified": "Sat, 19 Dec 2026 13:22:01 GMT",
+    "contentHash": "955ca098c86114dfb6480e549dffe2d14da2f8ec6eef068c6a3563908d41f49c"
   },
   {
     "id": "e116f607cca4e9e7",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022g/2022/KekkaAList2022g.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:09+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:09+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:28+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130045,18 +130045,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ae4531b-6bfd\"",
-    "lastModified": "Fri, 30 Oct 2026 08:19:39 GMT",
-    "contentHash": "e10b6a174b11d5ad23c5506ee953d7cd7dff52aedb7e860d22fe8987d5d24c60"
+    "etag": "\"6b268465-6bfd\"",
+    "lastModified": "Sat, 19 Dec 2026 13:19:33 GMT",
+    "contentHash": "450a014d5e8162fbe1df3e1c7dab416fc7f9402a209e132c524b407fe69eb7b7"
   },
   {
     "id": "cf9c551efcc646b1",
     "municipalityCode": "363871",
     "url": "http://www.town.minami.lg.jp/KekkaAList2022k/2022/KekkaAList2022k.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:10+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:10+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:29+00:00",
     "coveredYears": [
       2022,
       2023
@@ -130066,18 +130066,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6ae4531b-80b8\"",
-    "lastModified": "Fri, 30 Oct 2026 08:19:39 GMT",
-    "contentHash": "bd1ef156a5dee6df007d6b84d6c39f377f93ede7a854405c911bfe298ad71d7b"
+    "etag": "\"6b268465-80b8\"",
+    "lastModified": "Sat, 19 Dec 2026 13:19:33 GMT",
+    "contentHash": "2810351ad11513d06efe378bd971d20ac879681a7c42f785de3063b432b7d7f7"
   },
   {
     "id": "9d6059fce06d31c3",
     "municipalityCode": "064289",
     "url": "https://www.town.shonai.lg.jp/business/nyusatsu/kekka/Preliminary_report.files/20261022.pdf",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-10-30T08:53:13+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:13+00:00",
+    "lastFailureAt": "2026-12-19T13:30:29+00:00",
+    "nextCrawlAt": "2026-12-20T01:30:29+00:00",
     "coveredYears": [
       2026
     ],
@@ -130088,16 +130088,17 @@
     "active": true,
     "etag": "\"9be70-11122-65e696832ca40\"",
     "lastModified": "Thu, 22 Oct 2026 08:11:13 GMT",
-    "contentHash": "9b49c2235fc7570e04ac0e1f77c9e219eef98f25531a64b5a0d5370c22ed6b43"
+    "contentHash": "9b49c2235fc7570e04ac0e1f77c9e219eef98f25531a64b5a0d5370c22ed6b43",
+    "lastError": "404 Client Error: Not Found for url: https://www.town.shonai.lg.jp/business/nyusatsu/kekka/Preliminary_report.files/20261022.pdf"
   },
   {
     "id": "b04448c89960c4de",
     "municipalityCode": "100005",
     "url": "https://www.pref.gunma.jp/site/nyuusatsu/780206.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-30T08:53:13+00:00",
+    "lastSuccessAt": "2026-12-19T13:30:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-02T08:53:13+00:00",
+    "nextCrawlAt": "2026-12-22T13:30:29+00:00",
     "coveredYears": [
       2026
     ],
@@ -130106,9 +130107,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"13880363\"",
-    "lastModified": "Fri, 30 Oct 2026 00:01:41 GMT",
-    "contentHash": "154017a56024e9551eaa53aa1b701d786d6dc9cc52ebe79a9fee08d303a611b2"
+    "etag": "\"0f86fc69\"",
+    "lastModified": "Thu, 17 Dec 2026 17:08:19 GMT",
+    "contentHash": "052d9eccb139a0a3e7d1cf7df5cbf3279c67ef055d906efb4f8690261e24624a"
   },
   {
     "id": "5ac2348207bc5464",
@@ -140920,7 +140921,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "（プロポーザル選定結果）渋川市東部学校給食共同調理場調理配送等業務委託事業者選定に係る公募型プロポーザルの実施について（参加資格条件の現地説明会申込みは7/24締切）【募集終了】",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -143776,72 +143777,132 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202611.files/20261130.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-19T13:30:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-22T13:30:08+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月30日執行分(PDF:536KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Mon, 30 Nov 2026 04:45:26 GMT",
+    "contentHash": "cb5c2fba106c611092f681c9919ac48f295c4b0a74eb4ef6f0fc5aa82a8773c2"
   },
   {
     "id": "79d16c68b8bf8cc7",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202611.files/20261127.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-19T13:30:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-22T13:30:08+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月27日執行分(PDF:305KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Fri, 27 Nov 2026 07:38:20 GMT",
+    "contentHash": "e0f3a3668c11d40db764e2b7040a6be788a5d56c61f1b206f0a4e7c68e453cd9"
   },
   {
     "id": "0df7412b39c57f37",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202611.files/20261126.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-19T13:30:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-22T13:30:09+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月26日執行分(PDF:602KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Thu, 26 Nov 2026 07:46:35 GMT",
+    "contentHash": "dff12ba2c109bc0a73d886cf7f9f6ceaca833f226fd44b7be0c60ec4a5527a8f"
   },
   {
     "id": "587c3e3c003ae5ab",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202611.files/20261124.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-19T13:30:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-22T13:30:10+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月24日執行分(PDF:498KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 24 Nov 2026 02:23:26 GMT",
+    "contentHash": "d526e7add20329bfad9431d915b3e32c53100532d1dfb621532b7380d6d6cc7c"
   },
   {
     "id": "f9ba453e8175ac96",
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202611.files/20261120.pdf",
     "failureCount": 0,
+    "lastSuccessAt": "2026-12-19T13:30:10+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-22T13:30:10+00:00",
+    "coveredYears": [
+      2026
+    ],
+    "sourceType": "result_pdf",
+    "title": "令和8年11月20日執行分(PDF:601KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true,
+    "etag": null,
+    "lastModified": "Fri, 20 Nov 2026 04:53:00 GMT",
+    "contentHash": "369e1d7e24b191f361d3602cc2f1fb3f0b3b6c6c3af27835f74948ef4e2a510f"
+  },
+  {
+    "id": "43d03b33a0eb98f9",
+    "municipalityCode": "082236",
+    "url": "https://www.city.itako.lg.jp/ji/nyu-kei/nyu-kei-propo/page007302.html",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-12-19T13:30:12+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-22T13:30:12+00:00",
+    "coveredYears": [
+      2027
+    ],
+    "sourceType": "result",
+    "title": "放課後学童クラブ運営業務委託公募型プロポーザル審査結果について",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": null,
+    "lastModified": null,
+    "contentHash": "1f558731082dfce85db703467177ab62a48508437fb57fc78cb1b1837ff2a1ce"
+  },
+  {
+    "id": "6d668174510ba1d4",
+    "municipalityCode": "064289",
+    "url": "https://www.town.shonai.lg.jp/business/nyusatsu/kekka/Preliminary_report.files/20261209.pdf",
+    "failureCount": 0,
     "lastSuccessAt": null,
     "lastFailureAt": null,
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result_pdf",
-    "title": "令和8年11月20日執行分(PDF:601KB)",
+    "title": "令和8年12月9日入札結果（PDF：56KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true
