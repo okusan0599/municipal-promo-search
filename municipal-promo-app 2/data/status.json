@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2026-12-19T00:40:43+00:00",
-  "updated_at": "2026-12-19T00:48:34+00:00",
+  "started_at": "2026-12-19T06:25:24+00:00",
+  "updated_at": "2026-12-19T06:33:21+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 118,
     "status": {
       "state": "completed",
-      "started_at": "2026-12-19T00:40:44+00:00",
-      "updated_at": "2026-12-19T00:40:49+00:00",
+      "started_at": "2026-12-19T06:25:25+00:00",
+      "updated_at": "2026-12-19T06:25:31+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -24,28 +24,28 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 84,
-    "failed": 16,
+    "succeeded": 79,
+    "failed": 21,
     "sourcesAdded": 0,
-    "historySourcesAdded": 32
+    "historySourcesAdded": 14
   },
   "direct": {
     "processed": 50,
-    "succeeded": 45,
-    "failed": 5,
-    "projects": 99,
-    "unchanged": 19,
-    "historySourcesAdded": 105
+    "succeeded": 48,
+    "failed": 2,
+    "projects": 154,
+    "unchanged": 12,
+    "historySourcesAdded": 126
   },
   "history": {
     "processed": 30,
-    "succeeded": 30,
-    "failed": 0,
-    "awards": 21,
-    "documents": 94,
-    "unchanged": 2
+    "succeeded": 28,
+    "failed": 2,
+    "awards": 0,
+    "documents": 10,
+    "unchanged": 18
   },
-  "statusNormalized": 27,
+  "statusNormalized": 0,
   "historyLinkedProjects": 0,
   "coverage": {
     "municipalities": 1788,
@@ -55,7 +55,7 @@
     "sources": 6993,
     "projects": 6217,
     "projectsWithDeadline": 2126,
-    "historySources": 8337,
+    "historySources": 8343,
     "historyMunicipalities": 546,
     "historyAwards": 1939,
     "historyLinkedProjects": 603
@@ -68,7 +68,7 @@
     "sources": 6993,
     "projects": 6217,
     "projectsWithDeadline": 2126,
-    "historySources": 8337,
+    "historySources": 8343,
     "historyMunicipalities": 546,
     "historyAwards": 1939,
     "historyLinkedProjects": 603,
