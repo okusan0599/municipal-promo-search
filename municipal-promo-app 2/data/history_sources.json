@@ -26090,7 +26090,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -26108,7 +26108,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -26781,7 +26781,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "W/\"7f2d-661d960bda879\"",
@@ -52560,9 +52560,9 @@
     "municipalityCode": "124095",
     "url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000002/2452/nyuusatukekka(23).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:03+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:03+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:41+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "町道4BL-0027号線 道路改良工事（その1） (ファイル名：nyuusatukekka(23).pdf サイズ：33.29KB)",
@@ -52578,9 +52578,9 @@
     "municipalityCode": "124095",
     "url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000002/2452/nyuusatukekka(15).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:03+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:03+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:42+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "地籍調査業務委託（新井田1調査区）(ファイル名：nyuusatukekka(15).pdf サイズ：28.52KB)",
@@ -52596,9 +52596,9 @@
     "municipalityCode": "124095",
     "url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000002/2452/nyuusatukekka(16).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:04+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:04+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:42+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "町道01-009号線（駅前1号線2期）道路新設工事（その4） (ファイル名：nyuusatukekka(16).pdf サイズ：32.52KB)",
@@ -52614,9 +52614,9 @@
     "municipalityCode": "124095",
     "url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000002/2452/nyuusatukekka(17).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:04+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:04+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:43+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "町道01-009号線（駅前1号線2期）道路新設工事（その5） (ファイル名：nyuusatukekka(17).pdf サイズ：32.41KB)",
@@ -52632,9 +52632,9 @@
     "municipalityCode": "124095",
     "url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000003/3420/2019.11.05-1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:05+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:05+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:43+00:00",
     "coveredYears": [
       2019
     ],
@@ -52652,9 +52652,9 @@
     "municipalityCode": "124095",
     "url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000003/3420/2019.11.05-3.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:06+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:06+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:44+00:00",
     "coveredYears": [
       2019
     ],
@@ -52672,9 +52672,9 @@
     "municipalityCode": "124095",
     "url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000004/4386/2021.05.12-3.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:08+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:08+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:44+00:00",
     "coveredYears": [
       2021
     ],
@@ -52692,9 +52692,9 @@
     "municipalityCode": "124109",
     "url": "https://www.town.yokoshibahikari.chiba.jp/site/nyusatu-keiyaku/1243.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:08+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:08+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:45+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果について",
@@ -52702,17 +52702,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sat, 31 Oct 2026 00:00:44 GMT",
-    "contentHash": "557b23b4eb112c3fbfa31940d4bb310be97b5adc6556cca00f0e9b8084b1d23d"
+    "lastModified": "Sun, 20 Dec 2026 06:00:47 GMT",
+    "contentHash": "740b4be5d427b91f9837783d5593b92755043f3bd7d259e05fe4c7d5b7e58656"
   },
   {
     "id": "ea4749c5af6f5275",
     "municipalityCode": "124109",
     "url": "https://www.town.yokoshibahikari.chiba.jp/site/nyusatu-keiyaku/list29.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:09+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:09+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:48+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
@@ -52720,8 +52720,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sat, 31 Oct 2026 00:00:51 GMT",
-    "contentHash": "c6a3eac79b990253da605bb4f13b757ee3531d22d2e7097de10ead63f49499f2"
+    "lastModified": "Sun, 20 Dec 2026 06:00:55 GMT",
+    "contentHash": "e2f25d3885b5bb6094e1449543d2a3e30687bbe1a4f3bdc2ac3a0481eb5469e5"
   },
   {
     "id": "760da42ebf7a17ec",
@@ -52788,9 +52788,9 @@
     "municipalityCode": "132021",
     "url": "https://www.city.tachikawa.lg.jp/_res/projects/default_project/_page_/001/027/908/75posterreult.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:09+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:09+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:48+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果一覧表 （PDF 428.3 KB）",
@@ -52806,27 +52806,27 @@
     "municipalityCode": "132217",
     "url": "https://www.city.kiyose.lg.jp/sigotosangyou/keiyakunyuusatu/nyuusatukekka/1012714.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:10+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:10+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:49+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果の公表",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"7b3f-65f179e2bf0f5\"",
-    "lastModified": "Sat, 31 Oct 2026 00:01:42 GMT",
-    "contentHash": "263e1ea13310fa3360180661e79cce842e6d0a9c5f4ea3b7620176b20344fd6c"
+    "etag": "W/\"7b70-6630a7c2b393b\"",
+    "lastModified": "Sun, 20 Dec 2026 06:02:24 GMT",
+    "contentHash": "4cca7e718068f81b1e86a6f790c18c1023e65b818cf2fe0d6ecae9de8d071d35"
   },
   {
     "id": "88e9977cae89bce8",
     "municipalityCode": "141003",
     "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/sekkei/toshi/r8negishitochiriyou.files/keiyakukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:11+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:11+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:50+00:00",
     "coveredYears": [
       2026
     ],
@@ -52844,9 +52844,9 @@
     "municipalityCode": "141003",
     "url": "https://www.city.yokohama.lg.jp/business/nyusatsu/kakukukyoku/2026/sekkei/toshi/r8negishitochiriyou.files/01_jisshiyouryou.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:12+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:12+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:51+00:00",
     "coveredYears": [
       2026
     ],
@@ -52983,10 +52983,10 @@
     "id": "bc2442359b94ba3c",
     "municipalityCode": "393860",
     "url": "https://www.town.ino.kochi.jp/chosei/gikai/4640/",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-10-31T00:59:13+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:13+00:00",
+    "lastFailureAt": "2026-12-20T06:42:15+00:00",
+    "nextCrawlAt": "2026-12-20T18:42:15+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "議会の審査結果など【会議の結果・会期日程】【一般質問通告書】",
@@ -52995,16 +52995,17 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "812502819a0c4aa2a42c47606af36f029d9c2cca09d4055212845d66f00712a2"
+    "contentHash": "812502819a0c4aa2a42c47606af36f029d9c2cca09d4055212845d66f00712a2",
+    "lastError": "HTTPSConnectionPool(host='www.town.ino.kochi.jp', port=443): Max retries exceeded with url: /chosei/gikai/4640/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.town.ino.kochi.jp', port=443) at 0x7efc9ae66030>, 'Connection to www.town.ino.kochi.jp timed out. (connect timeout=12)'))"
   },
   {
     "id": "d61e5175c152430f",
     "municipalityCode": "393860",
     "url": "https://www.town.ino.kochi.jp/chosei/kohokocho/15740/",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-10-31T00:59:14+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:14+00:00",
+    "lastFailureAt": "2026-12-20T06:42:27+00:00",
+    "nextCrawlAt": "2026-12-20T18:42:27+00:00",
     "coveredYears": [
       2026
     ],
@@ -53015,16 +53016,17 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "359ca8470c39823c68f6411a162af29117ac71300d1352fcc30dfc0befdcb36b"
+    "contentHash": "359ca8470c39823c68f6411a162af29117ac71300d1352fcc30dfc0befdcb36b",
+    "lastError": "HTTPSConnectionPool(host='www.town.ino.kochi.jp', port=443): Max retries exceeded with url: /chosei/kohokocho/15740/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.town.ino.kochi.jp', port=443) at 0x7efc9ae8a9c0>, 'Connection to www.town.ino.kochi.jp timed out. (connect timeout=12)'))"
   },
   {
     "id": "751b43755e880a40",
     "municipalityCode": "393860",
     "url": "https://www.town.ino.kochi.jp/shigoto/siteikannri/14156/",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-10-31T00:59:14+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:14+00:00",
+    "lastFailureAt": "2026-12-20T06:42:39+00:00",
+    "nextCrawlAt": "2026-12-20T18:42:39+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "指定管理者の選定結果",
@@ -53033,7 +53035,8 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "996de7bef94725b2e53661368e3c92d1615b19412793dddda731752a31a86950"
+    "contentHash": "996de7bef94725b2e53661368e3c92d1615b19412793dddda731752a31a86950",
+    "lastError": "HTTPSConnectionPool(host='www.town.ino.kochi.jp', port=443): Max retries exceeded with url: /shigoto/siteikannri/14156/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.town.ino.kochi.jp', port=443) at 0x7efc9b6797c0>, 'Connection to www.town.ino.kochi.jp timed out. (connect timeout=12)'))"
   },
   {
     "id": "cd82c4945e295895",
@@ -53085,9 +53088,9 @@
     "municipalityCode": "393878",
     "url": "https://www.town.niyodogawa.lg.jp/life/life_dtl.php?hdnKey=3362",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:15+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:15+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:40+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "公共工事等の入札結果について",
@@ -53096,16 +53099,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "2648bf8d7f67ef325f7f427f4b79fa850dfee43a2df440ba65864bc21731ed90"
+    "contentHash": "a0d7c8b10161d88e61cf82b2b5ae50a1ca80492fcb423cf4c37639da90cb4be5"
   },
   {
     "id": "ee770f99b34c16ac",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=11973",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:16+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:16+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:41+00:00",
     "coveredYears": [
       2025
     ],
@@ -53116,16 +53119,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "f855bbea8b489efeb06a25d4122204d0eb3acfb9583d8c2f19110c46575a1685"
+    "contentHash": "7d47e9b640383199d1b1b7c731945915496936b34f9dc3073ec12aceae0ebf7e"
   },
   {
     "id": "2dc219762b76a0b7",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12050",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:17+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:17+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:41+00:00",
     "coveredYears": [
       2025
     ],
@@ -53136,16 +53139,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "d8c310380a20d39cd84de8c15907c008da791ff5e7d4cc647d90a3a1f61733c9"
+    "contentHash": "c23be6377222ad5866edcfed3458741a77895502484ee82c9d489bd22f168aeb"
   },
   {
     "id": "0b7910f24d88f5a5",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12068",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:18+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:18+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:42+00:00",
     "coveredYears": [
       2025
     ],
@@ -53156,116 +53159,116 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "dc4ec588ce40c308d4b2806e213e6eab22b3b9d53348344a1aec5034f3ce354e"
+    "contentHash": "e4254077e7aed3012dec571004040bb37f0762f3f549f5138221ff3701a01259"
   },
   {
     "id": "e263c81bd37e92fb",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12106",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:19+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:19+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:43+00:00",
     "coveredYears": [
       2025
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和７年１２月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "39f5e1c9ead73979f08f8a021ae4f580a7b6eb3d78b83669bf30e3be4f172a27"
+    "contentHash": "c893dccfd6677e4d0e1f3bcc112406fd6f15056e14bf1ff943b74f8090dff817"
   },
   {
     "id": "04c70a22ae27023e",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12170",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:20+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:20+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:43+00:00",
     "coveredYears": [
       2026
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年１月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "bf65008e755deb4d1007a7f573d2348e0fa06f3d1aefefcdd9f07c566b1314d2"
+    "contentHash": "189ab23e2468ab7f2dda2be0a39afc1eeef6116f0b774f46e6e5431508f4dc31"
   },
   {
     "id": "7dc5faa122184b9d",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12205",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:20+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:20+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:44+00:00",
     "coveredYears": [
       2026
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年２月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "21f37ad9e5c6441b0a174e5e5db14c1197219e3dbbdb4cbb4813eb0d89852a44"
+    "contentHash": "4430221446a6fb3e15359f8a147f3d5640ada4853cfa3301626368ccd9567457"
   },
   {
     "id": "c149424f8caa25df",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12281",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:21+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:21+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:44+00:00",
     "coveredYears": [
       2026
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年３月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "a62ec038ef89fedd9d62af92e906e8920c7530b0819336d54045749678dea51e"
+    "contentHash": "0f4628afc2989e465b3959c3dd697fa1bd75cb0f5702e660b49786c5be2f0c90"
   },
   {
     "id": "cbdb128cd28de894",
     "municipalityCode": "394122",
     "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12307",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:21+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:21+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:45+00:00",
     "coveredYears": [
       2026
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年４月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "60c3f69f4afcfeec8a2fc10beea6b7d116ce5e53536192a2dc04204e3391afef"
+    "contentHash": "cab17a70aded8ca605f8a31122669a59e76c82f47238f417a75bec207e3bdd74"
   },
   {
     "id": "55611f6a56119a9f",
     "municipalityCode": "400009",
     "url": "https://www.pref.fukuoka.lg.jp/life/8/63/277/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:23+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:23+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:46+00:00",
     "coveredYears": [
       2026
     ],
@@ -53274,9 +53277,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"1eccf-65f1d7e5b5f06\"",
-    "lastModified": "Sat, 31 Oct 2026 07:02:18 GMT",
-    "contentHash": "2b294387add30f128175696f1f9d1838a9aea14e1d950bce9d93a204354f1d5d"
+    "etag": "\"20a14-6630ae6d80694\"",
+    "lastModified": "Sun, 20 Dec 2026 06:32:14 GMT",
+    "contentHash": "5c019176c91edaa2d3c9ed0c3642037e477f7fe06d09187c9442dce820279884"
   },
   {
     "id": "b7f94eef4ec878ed",
@@ -53313,9 +53316,9 @@
     "municipalityCode": "400009",
     "url": "https://www.pref.fukuoka.lg.jp/bid-info/syuunoukeiki26-rakusatsu.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:24+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:24+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:46+00:00",
     "coveredYears": [
       2026
     ],
@@ -53324,18 +53327,18 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"ead9-65f121d420674\"",
-    "lastModified": "Fri, 30 Oct 2026 17:27:45 GMT",
-    "contentHash": "84e3f4731b69a88a2e689e1636161a8e7eeec4c42e54bc6d7b9a7d20602bf461"
+    "etag": "\"f060-662ffe9f94244\"",
+    "lastModified": "Sat, 19 Dec 2026 17:25:41 GMT",
+    "contentHash": "19f12f18b08d06e5086924428651100feeb0bf3daada9bf00de4eead31294fb1"
   },
   {
     "id": "72fcb1f64a76bcd9",
     "municipalityCode": "400009",
     "url": "https://www.pref.fukuoka.lg.jp/contents/nyuusatukekka-4.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:25+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:25+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:47+00:00",
     "coveredYears": [
       2026
     ],
@@ -53344,18 +53347,18 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"10d42-65f121b56bf3a\"",
-    "lastModified": "Fri, 30 Oct 2026 17:27:12 GMT",
-    "contentHash": "beac0c4b3f3de9bd8f2a697d33f3cb3b8d6ed2ee286c6aecbb5f57dec141c548"
+    "etag": "\"12368-662ffee26d0d6\"",
+    "lastModified": "Sat, 19 Dec 2026 17:26:51 GMT",
+    "contentHash": "532fe5f0204caaecaaadb0c408bc289424aae30e7661788d1f178b4eade6ebfc"
   },
   {
     "id": "78986d813ee6125e",
     "municipalityCode": "400009",
     "url": "https://www.pref.fukuoka.lg.jp/bid-info/jitensya20262.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T07:12:25+00:00",
+    "lastSuccessAt": "2026-12-20T06:42:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T07:12:25+00:00",
+    "nextCrawlAt": "2026-12-23T06:42:48+00:00",
     "coveredYears": [
       2022
     ],
@@ -53364,9 +53367,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"f728-65f121a001318\"",
-    "lastModified": "Fri, 30 Oct 2026 17:26:50 GMT",
-    "contentHash": "83edfcc987fdabe13a89fa17fd605df64aac17af542f71159d1ee1c11c325df8"
+    "etag": "\"fcaf-662ffe7682148\"",
+    "lastModified": "Sat, 19 Dec 2026 17:24:58 GMT",
+    "contentHash": "604fc2eaa3b421ca9e05c020440562e4f0465be778f1e383bfc8af196cd95b40"
   },
   {
     "id": "4b2dc452fe7014eb",
@@ -113986,7 +113989,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（契約検査課発注の建設工事等）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"9ae6-662e55fbdec79\"",
@@ -114004,7 +114007,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（水道部発注の建設工事等）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"af0d-662e55fbea412\"",
@@ -114022,7 +114025,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（契約検査課発注の物品）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"a65a-662e55fc25d35\"",
@@ -114040,7 +114043,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（教育委員会発注の物品）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"a737-662e55fc3c87e\"",
@@ -114058,7 +114061,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（市長部局（契約検査課以外）発注の物品）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"8e4d-662e55fc2f58e\"",
@@ -116547,9 +116550,9 @@
     "municipalityCode": "432083",
     "url": "https://www.city.yamaga.kumamoto.jp/kiji0033173/3_3173_up_v7ocpz6i.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-10-31T00:59:08+00:00",
+    "lastSuccessAt": "2026-12-20T06:41:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-03T00:59:08+00:00",
+    "nextCrawlAt": "2026-12-23T06:41:47+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果（PDF：16.6キロバイト）",
@@ -116901,7 +116904,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年５月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,

@@ -20170,7 +20170,7 @@
     "dataQuality": "official_result",
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
-    "lastChecked": "2026-10-31T07:12:24+00:00"
+    "lastChecked": "2026-12-20T06:42:46+00:00"
   },
   {
     "dedupeKey": "b5230ceed69c1afe4998482dca2f521f4874191b71ebe72051ef3efac43cf6fe",
@@ -20193,7 +20193,7 @@
     "dentsuCategoryLabels": [
       "コンサル・戦略策定"
     ],
-    "lastChecked": "2026-10-31T07:12:25+00:00"
+    "lastChecked": "2026-12-20T06:42:47+00:00"
   },
   {
     "dedupeKey": "b4c7d1fdddb278369c6f32d3e71815010a06d374fe6878af0af24473dee06ccb",
@@ -36556,5 +36556,24 @@
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
     "lastChecked": "2026-12-19T18:40:51+00:00"
+  },
+  {
+    "dedupeKey": "cc6b02880d4e8e20065c757a6641a40e0fa4e836ffa4f3ce1a1f1af00cf52a8b",
+    "id": "award-9170e68b37622d143267c95a",
+    "municipalityCode": "400009",
+    "area": "九州",
+    "region": "福岡県",
+    "municipality": "福岡県",
+    "organization": "福岡県",
+    "title": "入札結果",
+    "vendor": "の公示(福岡県立学校に配置する自動体外式除細動器(AED)賃貸借業務) 2026年10月9日更新 落札者の公示について(ペレット対応可能3Dプリンターシステム(8備出18)) 2026年10月9日更新 落札者の公示について(普通自動車1台(8備車68)) 2026年10月9日更新 落札者の公示について(溶",
+    "awardDate": "2026-12-18",
+    "year": 2026,
+    "sourceUrl": "https://www.pref.fukuoka.lg.jp/life/8/63/277/",
+    "sourceSystem": "municipality_result",
+    "dataQuality": "official_result",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "lastChecked": "2026-12-20T06:42:46+00:00"
   }
 ]

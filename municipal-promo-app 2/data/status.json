@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2026-12-20T01:09:45+00:00",
-  "updated_at": "2026-12-20T01:17:47+00:00",
+  "started_at": "2026-12-20T06:32:55+00:00",
+  "updated_at": "2026-12-20T06:42:48+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 118,
     "status": {
       "state": "completed",
-      "started_at": "2026-12-20T01:09:45+00:00",
-      "updated_at": "2026-12-20T01:09:50+00:00",
+      "started_at": "2026-12-20T06:32:55+00:00",
+      "updated_at": "2026-12-20T06:33:00+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -24,40 +24,40 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 79,
-    "failed": 21,
+    "succeeded": 80,
+    "failed": 20,
     "sourcesAdded": 0,
-    "historySourcesAdded": 13
+    "historySourcesAdded": 22
   },
   "direct": {
     "processed": 50,
-    "succeeded": 43,
-    "failed": 7,
-    "projects": 195,
-    "unchanged": 4,
-    "historySourcesAdded": 154
+    "succeeded": 49,
+    "failed": 1,
+    "projects": 150,
+    "unchanged": 6,
+    "historySourcesAdded": 152
   },
   "history": {
     "processed": 30,
-    "succeeded": 30,
-    "failed": 0,
-    "awards": 0,
-    "documents": 0,
-    "unchanged": 14
+    "succeeded": 27,
+    "failed": 3,
+    "awards": 3,
+    "documents": 42,
+    "unchanged": 11
   },
   "statusNormalized": 0,
-  "historyLinkedProjects": 2,
+  "historyLinkedProjects": 1,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
     "municipalityCoverageRate": 99.9,
     "municipalitiesWithSources": 1526,
     "sources": 6993,
-    "projects": 6230,
+    "projects": 6231,
     "projectsWithDeadline": 2131,
     "historySources": 8347,
     "historyMunicipalities": 546,
-    "historyAwards": 1941,
+    "historyAwards": 1942,
     "historyLinkedProjects": 604
   },
   "sourceStats": {
@@ -66,13 +66,13 @@
     "municipalityCoverageRate": 99.9,
     "municipalitiesWithSources": 1526,
     "sources": 6993,
-    "projects": 6230,
+    "projects": 6231,
     "projectsWithDeadline": 2131,
     "historySources": 8347,
     "historyMunicipalities": 546,
-    "historyAwards": 1941,
+    "historyAwards": 1942,
     "historyLinkedProjects": 604,
-    "officialDirectProjects": 4320,
+    "officialDirectProjects": 4321,
     "kkjPrimaryProjects": 1910
   },
   "errors": [],
