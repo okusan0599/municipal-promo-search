@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2026-12-20T18:33:50+00:00",
-  "updated_at": "2026-12-20T18:44:11+00:00",
+  "started_at": "2026-12-20T22:31:38+00:00",
+  "updated_at": "2026-12-20T22:38:57+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 118,
     "status": {
       "state": "completed",
-      "started_at": "2026-12-20T18:33:50+00:00",
-      "updated_at": "2026-12-20T18:33:55+00:00",
+      "started_at": "2026-12-20T22:31:38+00:00",
+      "updated_at": "2026-12-20T22:31:43+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -24,26 +24,26 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 88,
-    "failed": 12,
+    "succeeded": 79,
+    "failed": 21,
     "sourcesAdded": 0,
-    "historySourcesAdded": 32
+    "historySourcesAdded": 19
   },
   "direct": {
     "processed": 50,
-    "succeeded": 45,
-    "failed": 5,
-    "projects": 221,
-    "unchanged": 6,
-    "historySourcesAdded": 96
+    "succeeded": 48,
+    "failed": 2,
+    "projects": 112,
+    "unchanged": 18,
+    "historySourcesAdded": 95
   },
   "history": {
     "processed": 30,
-    "succeeded": 29,
-    "failed": 1,
-    "awards": 2,
-    "documents": 27,
-    "unchanged": 7
+    "succeeded": 30,
+    "failed": 0,
+    "awards": 0,
+    "documents": 5,
+    "unchanged": 12
   },
   "statusNormalized": 0,
   "historyLinkedProjects": 0,
