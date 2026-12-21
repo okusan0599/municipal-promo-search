@@ -2985,7 +2985,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"71b11fe14769dd1:0\"",
@@ -29388,7 +29388,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（物品購入・業務委託）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b0f89cb-d4b8\"",
@@ -51258,7 +51258,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "建設工事等の入札結果　建設工事（総務部総務課）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -51276,7 +51276,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "建設工事等の入札結果　測量・建設コンサル等（総務部総務課）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -51852,7 +51852,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果(令和5年度分)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2235a9-f8c1\"",
@@ -51873,7 +51873,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果(令和6年度分)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2235aa-fca6\"",
@@ -51894,7 +51894,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果(令和7年度分)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2235b0-e13a\"",
@@ -51914,7 +51914,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果(令和8年度分)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2235b6-8f6f\"",
@@ -51934,7 +51934,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b22354e-820d\"",
@@ -56821,9 +56821,9 @@
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/104010/familysportschallenge2025-result.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:52+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:52+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -56832,9 +56832,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"809c-65edb3facaa0d\"",
-    "lastModified": "Wed, 28 Oct 2026 00:00:19 GMT",
-    "contentHash": "ccf0a1220f0baeaca6bc7e83257e31dad4a58423f05eb2c34e17eaeb9861f6aa"
+    "etag": "W/\"883e-66326888baa2d\"",
+    "lastModified": "Mon, 21 Dec 2026 15:30:11 GMT",
+    "contentHash": "25f7b35cc088544f1952eaf846020d0fced75ff73de6aa46749fbcd73ef8c05e"
   },
   {
     "id": "0c8855c0a0b1736b",
@@ -56862,9 +56862,9 @@
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/250251/fukushi/sekatsu/konkyupuropokekka.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:53+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:53+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:02+00:00",
     "coveredYears": [
       2024
     ],
@@ -56873,18 +56873,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"89c2-65edb3f7f9af4\"",
-    "lastModified": "Wed, 28 Oct 2026 00:00:16 GMT",
-    "contentHash": "2aa6ea2b2cc5ef03c608eff10283e9ae55a67e93011ca4d0827dc5de39f4ce19"
+    "etag": "W/\"8e72-6632688d73db2\"",
+    "lastModified": "Mon, 21 Dec 2026 15:30:15 GMT",
+    "contentHash": "988cd1c1e49cc84532e8dc5d5d9432b036fa10de706c5f3d1ed5bfd3f713ef92"
   },
   {
     "id": "3c43a92644c43959",
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/011506/r6kotofurusatonouzeipropo.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:53+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:53+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:03+00:00",
     "coveredYears": [
       2027
     ],
@@ -56893,72 +56893,72 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"8ff4-65edb3f69d8ac\"",
-    "lastModified": "Wed, 28 Oct 2026 00:00:15 GMT",
-    "contentHash": "9073819139f8080a5725e17bc10a72ae3a4e6eaa623b0e28fc469a314e3e6caf"
+    "etag": "W/\"9796-663268848196d\"",
+    "lastModified": "Mon, 21 Dec 2026 15:30:06 GMT",
+    "contentHash": "564701a6ab60000dac0e7928ab9017c1e41787d64c86ababfb62a4be5f12bdc3"
   },
   {
     "id": "232f4602089801ab",
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/011506/r7instapropo.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:56+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:56+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:03+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "【選定結果】Instagramを活用したプロモーション管理運用業務委託に係るプロポーザルの実施について",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"93eb-65edb3f76d4df\"",
-    "lastModified": "Wed, 28 Oct 2026 00:00:15 GMT",
-    "contentHash": "0d861ba5976484c0eb81360fa4e45956a431b2c983cce9540082f61fcad9e104"
+    "etag": "W/\"9b8d-6632688570d86\"",
+    "lastModified": "Mon, 21 Dec 2026 15:30:07 GMT",
+    "contentHash": "f24c3aea9fa7ea74ab430e38149dd5abb29460a5305cccbc4810ccbcb1a4d9c8"
   },
   {
     "id": "77194934d2c00ad6",
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/011506/r7kotopromotionpropo.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:57+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:57+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:07+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "【選定結果】江東区プロモーションメッセージ・動画コンテスト業務委託に係るプロポーザルの実施について",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "W/\"92cc-65edb3f7df515\"",
-    "lastModified": "Wed, 28 Oct 2026 00:00:16 GMT",
-    "contentHash": "273f1cc068fe03118787404c9e7bd7efa936099030ac8c8a99861f3d00374fd5"
+    "etag": "W/\"9a6e-66326885e8792\"",
+    "lastModified": "Mon, 21 Dec 2026 15:30:08 GMT",
+    "contentHash": "0ece2de924f8f997516daddad32fed7608ec958b4f5a3dc10559fc0c655dc782"
   },
   {
     "id": "1cf391e5a3167116",
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/011506/r8promotion_book.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:57+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:57+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:07+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "【選定結果】江東区魅力発信ブック制作業務委託に係るプロポーザルの実施について",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "W/\"88de-65edb3fbe324f\"",
-    "lastModified": "Wed, 28 Oct 2026 00:00:20 GMT",
-    "contentHash": "61e7fbebebf59b134a17011792a8d1e48d32b52232b612ee5045ec1b796f9de3"
+    "etag": "W/\"9080-66326889c192d\"",
+    "lastModified": "Mon, 21 Dec 2026 15:30:12 GMT",
+    "contentHash": "5c98a8384e9dafb681dcb7863bbffeb39d08c72c25cd362ebc581c7ff269980e"
   },
   {
     "id": "04e744341091a1b5",
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/files/00062300/00062337/20260324091145.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:58+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:58+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:08+00:00",
     "coveredYears": [
       2026
     ],
@@ -56967,8 +56967,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"10d93-65eba810b368e\"",
-    "lastModified": "Mon, 26 Oct 2026 08:56:22 GMT",
+    "etag": "\"10d93-661c9e3d7e50e\"",
+    "lastModified": "Fri, 04 Dec 2026 07:33:19 GMT",
     "contentHash": "b9ee7395f5fff595e138911b927fe8ef437c093ab95d8397b84c35bc18979697"
   },
   {
@@ -56976,9 +56976,9 @@
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/rodokoyo/proposal/R8tomajob.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:59+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:59+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:08+00:00",
     "coveredYears": [
       2026
     ],
@@ -56987,18 +56987,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9407-65eba8db22816\"",
-    "lastModified": "Mon, 26 Oct 2026 08:59:54 GMT",
-    "contentHash": "bf0c0a757f77bfeb475980fc62a6fe0c0a3b21e394b1dc96efe3ad6d0d921dff"
+    "etag": "\"9407-661c9ef75a65f\"",
+    "lastModified": "Fri, 04 Dec 2026 07:36:34 GMT",
+    "contentHash": "754c5e45fd139dc4c593907f9affdd4c56e3da65c846ab7beb3ae67292c32066"
   },
   {
     "id": "2608f46f51048b9f",
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/rodokoyo/proposal/chuto08.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:59+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:59+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:09+00:00",
     "coveredYears": [
       2026
     ],
@@ -57007,18 +57007,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"90ef-65eba8db23f86\"",
-    "lastModified": "Mon, 26 Oct 2026 08:59:54 GMT",
-    "contentHash": "66168e663409052789dd4260fab27c5724b287d3635380cbb35ad1704b9b2fb5"
+    "etag": "\"90ef-661c9ef75b217\"",
+    "lastModified": "Fri, 04 Dec 2026 07:36:34 GMT",
+    "contentHash": "f630f353007b442f95200bdf6cd169b4e4cd896f88c05a2dae04057f45aa15a6"
   },
   {
     "id": "90f267ef995b109a",
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/rodokoyo/proposal/internshien.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:44:00+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:44:00+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:09+00:00",
     "coveredYears": [
       2026
     ],
@@ -57027,18 +57027,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9297-65eba8db2436e\"",
-    "lastModified": "Mon, 26 Oct 2026 08:59:54 GMT",
-    "contentHash": "9d8e2bd3c617ad2102d5d0237ed82024da55e4f8d878efd4fc8e20dce32e060b"
+    "etag": "\"9297-661c9ef75b9e7\"",
+    "lastModified": "Fri, 04 Dec 2026 07:36:34 GMT",
+    "contentHash": "f8fb1b8e7694c41b663385d7d9e204770bbd15e86d8701b9a39dfd530a44696b"
   },
   {
     "id": "58ebc5eea8820460",
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/rodokoyo/proposal/r8shokubakaizen.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:44:00+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:44:00+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:10+00:00",
     "coveredYears": [
       2026
     ],
@@ -57047,18 +57047,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9053-65eba8db22046\"",
-    "lastModified": "Mon, 26 Oct 2026 08:59:54 GMT",
-    "contentHash": "e30938e62a50d91dac90ba866998ada6f55e81abc2af67a19edba2e5c9649ac6"
+    "etag": "\"9053-661c9ef759e8f\"",
+    "lastModified": "Fri, 04 Dec 2026 07:36:34 GMT",
+    "contentHash": "e27c6f1c9d01c005a33f3a41362a8abbbe5e546247482b4412dc61e7634d917c"
   },
   {
     "id": "c8d341e23ff8d912",
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/files/00062300/00062337/20260130113953.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:44:02+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:44:02+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:11+00:00",
     "coveredYears": [
       2026
     ],
@@ -57067,8 +57067,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"c9da3-65eba810aa606\"",
-    "lastModified": "Mon, 26 Oct 2026 08:56:22 GMT",
+    "etag": "\"c9da3-661c9e3d7603d\"",
+    "lastModified": "Fri, 04 Dec 2026 07:33:19 GMT",
     "contentHash": "bcb87e7277f1c06ddc400c04f142af0e60e1dead890da040a298f28e07f7afb2"
   },
   {
@@ -57076,17 +57076,17 @@
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/files/00058700/00058713/16_hyoukakijun.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:44:02+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:44:02+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:11+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "受託候補者評価基準（PDF:105kb）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"1a303-65eba7959cfdc\"",
-    "lastModified": "Mon, 26 Oct 2026 08:54:13 GMT",
+    "etag": "\"1a303-6623e03155f73\"",
+    "lastModified": "Thu, 10 Dec 2026 02:05:39 GMT",
     "contentHash": "73e7d1bd76574c3d75f952d5d81f81920ddf1b0fb3b29da93f3a77a75b334867"
   },
   {
@@ -57094,17 +57094,17 @@
     "municipalityCode": "012131",
     "url": "https://www.city.tomakomai.hokkaido.jp/files/00058700/00058713/17_hyoukakijn_hyou.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:44:03+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:44:03+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:12+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "受託候補者評価基準表（PDF:168kb）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"29d44-65eba79592014\"",
-    "lastModified": "Mon, 26 Oct 2026 08:54:13 GMT",
+    "etag": "\"29d44-6623e031553bb\"",
+    "lastModified": "Thu, 10 Dec 2026 02:05:39 GMT",
     "contentHash": "60758e7dd448dde996ea3ece0acf1da9723853354fae9b3ec93dac087286f5c5"
   },
   {
@@ -67180,9 +67180,9 @@
     "municipalityCode": "082261",
     "url": "https://www.city.naka.lg.jp/data/doc/1500517691_doc_234_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:56+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:06+00:00",
     "lastFailureAt": "2026-09-13T16:35:33+00:00",
-    "nextCrawlAt": "2026-11-04T10:43:56+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:06+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "指名競争入札結果（H２８） [PDF形式／999.27KB]",
@@ -67190,8 +67190,8 @@
     "priority": 1,
     "active": true,
     "lastError": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-    "etag": "W/\"f9d15-65db4229017c8\"",
-    "lastModified": "Tue, 13 Oct 2026 07:55:15 GMT",
+    "etag": "W/\"f9d15-65fe5eb9a9570\"",
+    "lastModified": "Tue, 10 Nov 2026 06:09:25 GMT",
     "contentHash": "71995a7070398a76d277374663fa6840b03e51cd2cf5935216e26e720f5f99a0"
   },
   {
@@ -80833,7 +80833,7 @@
     "nextCrawlAt": "2026-11-14T01:24:54+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
-    "title": "江東区契約における暴力団等排除に関する特約条項（PDF：14KB）（別ウィンドウで開きます）",
+    "title": "江東区契約における暴力団等排除に関する特約条項（PDF：13KB）（別ウィンドウで開きます）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
@@ -118410,9 +118410,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/220303nyuusatsukekka2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:40+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:40+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:52+00:00",
     "coveredYears": [
       2021
     ],
@@ -118430,9 +118430,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/220317nyuusatsukekka3.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:41+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:41+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:53+00:00",
     "coveredYears": [
       2021
     ],
@@ -118450,9 +118450,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/310318nyuusatukekka3.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:42+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:42+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:54+00:00",
     "coveredYears": [
       2018
     ],
@@ -118470,9 +118470,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/310320nyuusatukekka1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:42+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:42+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:54+00:00",
     "coveredYears": [
       2018
     ],
@@ -118490,9 +118490,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/r7nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:43+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:43+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:55+00:00",
     "coveredYears": [
       2025
     ],
@@ -118510,9 +118510,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/r6nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:44+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:44+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:55+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "紙入札案件（PDF：754KB）",
@@ -118528,9 +118528,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/r5nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:44+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:44+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:56+00:00",
     "coveredYears": [
       2023
     ],
@@ -118548,9 +118548,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/230327nyuusatsukekka1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:45+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:45+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:57+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "建設工事（PDF：301KB）",
@@ -118566,9 +118566,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/230323nyuusatsukekka2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:45+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:45+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:57+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "業務委託（PDF：248KB）",
@@ -118584,9 +118584,9 @@
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result261001.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:47+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:47+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:58+00:00",
     "coveredYears": [
       2026
     ],
@@ -118604,9 +118604,9 @@
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result260930.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:47+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:47+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:59+00:00",
     "coveredYears": [
       2026
     ],
@@ -118624,9 +118624,9 @@
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result260916.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:48+00:00",
+    "lastSuccessAt": "2026-12-21T19:20:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:48+00:00",
+    "nextCrawlAt": "2026-12-24T19:20:59+00:00",
     "coveredYears": [
       2026
     ],
@@ -118644,9 +118644,9 @@
     "municipalityCode": "030007",
     "url": "https://www.pref.iwate.jp/kensei/nyuusatsu/compe/kekka/1102184.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:50+00:00",
+    "lastSuccessAt": "2026-12-21T19:21:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:50+00:00",
+    "nextCrawlAt": "2026-12-24T19:21:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -118655,9 +118655,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "W/\"22e08-65f3376f7758a\"",
-    "lastModified": "Sun, 01 Nov 2026 09:15:04 GMT",
-    "contentHash": "a8f8f0322e1eefc7c6edccb444c668916fd5660c7accee9751053cc57f858fb1"
+    "etag": "W/\"2364b-66326659dca3e\"",
+    "lastModified": "Mon, 21 Dec 2026 15:20:25 GMT",
+    "contentHash": "16d2e1291e0099bd066f49d4f3123b71d00c855c621963923f97a3188e69d43a"
   },
   {
     "id": "621809b7348c59a9",
@@ -144237,29 +144237,37 @@
     "municipalityCode": "330001",
     "url": "https://www.pref.okayama.jp/uploaded/life/1072389_10396152_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T19:20:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-24T19:20:48+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "入札結果  [PDFファイル／49KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"c171-6632995821632\"",
+    "lastModified": "Mon, 21 Dec 2026 19:08:33 GMT",
+    "contentHash": "07d4d04e4b657e3da4fcf786199118d3881fc5bf96522462b6f66b3fdf32a41c"
   },
   {
     "id": "2a50fc1f24af8755",
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/060305/kuse/sosiki/kuminbu/kuminkakari/sennteikekka.html",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T19:20:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
+    "nextCrawlAt": "2026-12-24T19:20:50+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "【選定結果】江東区総合区民センター駐車場運営事業者について",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "W/\"8667-6632688c24a73\"",
+    "lastModified": "Mon, 21 Dec 2026 15:30:14 GMT",
+    "contentHash": "fed73cd99f5d771669e16530c9f1cb00bd2dac63b5d89cca5ca91c80cf6a6412"
   }
 ]
