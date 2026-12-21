@@ -29531,7 +29531,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約について",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -29540,69 +29540,69 @@
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r5kekka-buppin.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:30+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:18+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:30+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:18+00:00",
     "coveredYears": [
       2023
     ],
     "sourceType": "result",
-    "title": "令和5年度　入札結果（物品入札）",
+    "title": "令和5年度",
     "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "priority": 3,
     "active": true,
-    "etag": "\"8970-65f2d6802a605\"",
-    "lastModified": "Sun, 01 Nov 2026 02:01:23 GMT",
-    "contentHash": "c139a9062f287933a49801158e9f3c7a3c02450f0acb22d9c6a49fcc56551126"
+    "etag": "\"89b0-663211ac756bc\"",
+    "lastModified": "Mon, 21 Dec 2026 09:01:34 GMT",
+    "contentHash": "a1f886aa0e0e7b0e50235d2021c3f560e6278dbc4888c9f23b6b9d32104cad8f"
   },
   {
     "id": "ff087846f7b4ee36",
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r5kekka-kensetu.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:31+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:31+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:19+00:00",
     "coveredYears": [
       2023
     ],
     "sourceType": "result",
-    "title": "令和5年度　入札結果（建設工事等）",
+    "title": "令和5年度",
     "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "priority": 3,
     "active": true,
-    "etag": "\"8bd4-65f2d6817893f\"",
-    "lastModified": "Sun, 01 Nov 2026 02:01:24 GMT",
-    "contentHash": "34b300f19a384b341dfde6229640f69999ca6b43602e1848811f89a150347e1d"
+    "etag": "\"8c14-663211ad8b798\"",
+    "lastModified": "Mon, 21 Dec 2026 09:01:35 GMT",
+    "contentHash": "f4f71ecc7c039a140fcd439abde4d4f896557e0dcb347ef37602f871c3dc7c66"
   },
   {
     "id": "ee8f3f31c80ffdc0",
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r6kekka-buppin.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:32+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:32+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:19+00:00",
     "coveredYears": [
       2024
     ],
     "sourceType": "result",
-    "title": "令和6年度　入札結果（物品入札）",
+    "title": "令和6年度",
     "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "priority": 3,
     "active": true,
-    "etag": "\"880c-65f2d68753b9a\"",
-    "lastModified": "Sun, 01 Nov 2026 02:01:30 GMT",
-    "contentHash": "a75bbfb5ae66e4d9b8b8c9e20fbb48193abad4f94ece6952ed5735beca7823ec"
+    "etag": "\"884c-663211b5d177e\"",
+    "lastModified": "Mon, 21 Dec 2026 09:01:44 GMT",
+    "contentHash": "dbcaa54acb8a65ffe625ff70d0b459e37b5188457e3e1343cf9a6599bc13e2fa"
   },
   {
     "id": "ce6e4a04a3b69cdf",
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r6kekka-kensetu.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:33+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:20+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:33+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:20+00:00",
     "coveredYears": [
       2024
     ],
@@ -29611,18 +29611,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8c1c-65f2d68984f5a\"",
-    "lastModified": "Sun, 01 Nov 2026 02:01:33 GMT",
-    "contentHash": "9eeb370556637bbef0fbcc4aa08fd2a06224c1bed96033116405f8ba908022e5"
+    "etag": "\"8c5c-663211b8781fe\"",
+    "lastModified": "Mon, 21 Dec 2026 09:01:47 GMT",
+    "contentHash": "325629bb5ee4f1e53f0688b8a83e57a49b8749a4313c6a578d316bd2ebd9dd2a"
   },
   {
     "id": "c303fff03451b55c",
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r7kekka-buppin.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:34+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:20+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:34+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:20+00:00",
     "coveredYears": [
       2025
     ],
@@ -29631,9 +29631,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"89f0-65f2d68f9e1d0\"",
-    "lastModified": "Sun, 01 Nov 2026 02:01:39 GMT",
-    "contentHash": "fd4f736d2bb3e22563c2d5071f5970f5ea91f4a40fa878f5edbecaebfdd4a874"
+    "etag": "\"8a30-663211c0f73e1\"",
+    "lastModified": "Mon, 21 Dec 2026 09:01:56 GMT",
+    "contentHash": "370e409dc791dfa33e622eb4ee85fdaab942c1d4cd126f325de0ea8e905d8861"
   },
   {
     "id": "e4aef057d93b10f8",
@@ -48334,7 +48334,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"4cd9-662d9056a96c1\"",
@@ -48354,7 +48354,7 @@
     ],
     "sourceType": "result",
     "title": "令和７年度入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"dabf-662d90a9bffd6\"",
@@ -48372,7 +48372,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"4aaf-662d903571267\"",
@@ -48390,7 +48390,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約締結状況",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -48405,7 +48405,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札・見積合わせ結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -48487,7 +48487,7 @@
     ],
     "sourceType": "result",
     "title": "令和8年度入札結果（建設工事・コンサルタント等業務）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"68af-662d90e417fe9\"",
@@ -48505,7 +48505,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（業務委託・その他）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -50510,7 +50510,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b25a309-687a\"",
@@ -50530,7 +50530,7 @@
     ],
     "sourceType": "result",
     "title": "【入札結果】令和8年度　業務委託",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b1a384a-54fb\"",
@@ -50568,7 +50568,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b2083ac-4dd8\"",
@@ -50588,7 +50588,7 @@
     ],
     "sourceType": "result",
     "title": "【入札結果】令和8年度　建設工事",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b2083a8-6247\"",
@@ -50636,7 +50636,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b25a14a-3032\"",
@@ -50658,7 +50658,7 @@
     ],
     "sourceType": "result",
     "title": "令和7年度 入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b259927-777d\"",
@@ -50678,7 +50678,7 @@
     ],
     "sourceType": "result",
     "title": "令和７年度（仮）防災センター新築工事基本・実施設計業務公募型プロポーザル審査会における審査結果（事業者特定）について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b259936-63d8\"",
@@ -50699,7 +50699,7 @@
     ],
     "sourceType": "result",
     "title": "美波町自動運転実証調査業務公募型プロポーザルの審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b259937-615f\"",
@@ -50720,7 +50720,7 @@
     ],
     "sourceType": "result",
     "title": "令和8年度美波町グローバル人材育成業務　公募型プロポーザル審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2599a0-5e3f\"",
@@ -50741,7 +50741,7 @@
     ],
     "sourceType": "result",
     "title": "令和8年度美波町「デュアルスクール」推進事業コーディネート・サポート強化業務公募型プロポーザル審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2599a1-61aa\"",
@@ -50762,7 +50762,7 @@
     ],
     "sourceType": "result",
     "title": "令和8年度 入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2599f3-7761\"",
@@ -50784,7 +50784,7 @@
     ],
     "sourceType": "result",
     "title": "○入札結果に関すること（建設工事等）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b2596be-3c26\"",
@@ -50842,7 +50842,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果.pdf (PDF 129KB)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"5d199e41-205be\"",
@@ -50860,7 +50860,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "1.【実施要項】(PDF 181KB)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -50875,7 +50875,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "2.【仕様書】(PDF 185KB)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -50890,7 +50890,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "3.【その他】提出書類作成要領(PDF 94KB)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -50905,7 +50905,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "4.評価基準表.pdf (PDF 64.9KB)",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -56524,9 +56524,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/64652.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:37+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:22+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:37+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:22+00:00",
     "coveredYears": [
       2024
     ],
@@ -56536,7 +56536,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:02:25 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:02:30 GMT",
     "contentHash": "35ed98f4ffed4ca1eb664dbd2a98632652e5597a008bc0dc37a5ee72c360d7aa"
   },
   {
@@ -56544,9 +56544,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/65986.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:38+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:38+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:23+00:00",
     "coveredYears": [
       2024
     ],
@@ -56556,7 +56556,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:02:27 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:02:32 GMT",
     "contentHash": "a3f41fbc5c85c7a3b9918fc5e1a8457459ab98dcdbd2d2329cf06f7fad737d7d"
   },
   {
@@ -56564,9 +56564,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/67391.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:40+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:24+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:40+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:24+00:00",
     "coveredYears": [
       2024
     ],
@@ -56576,7 +56576,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:02:29 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:02:34 GMT",
     "contentHash": "2079c1086aeaec970d424dccf6f9a29d3be8c6fc6ec71360937385a7706360ca"
   },
   {
@@ -56584,9 +56584,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/68981.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:41+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:25+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:41+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:25+00:00",
     "coveredYears": [
       2024,
       2025
@@ -56597,7 +56597,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:02:31 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:02:36 GMT",
     "contentHash": "fea7d3856151006ad3782e91b7b5309b8a91eba28e1d6ac71757b071654c8241"
   },
   {
@@ -56605,9 +56605,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/73147.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:42+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:42+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:27+00:00",
     "coveredYears": [
       2025
     ],
@@ -56617,7 +56617,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:03:10 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:03:16 GMT",
     "contentHash": "6a49e6e6da32e77faaf3471539cabc954158c8032afc2c35559332169e7db333"
   },
   {
@@ -56625,9 +56625,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/76337.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:43+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:43+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:28+00:00",
     "coveredYears": [
       2025
     ],
@@ -56637,7 +56637,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:03:15 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:03:20 GMT",
     "contentHash": "889257681357bbdec894fa734350d4e34943473aa3d7527c5f115ba47349fdf8"
   },
   {
@@ -56645,9 +56645,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/77944.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:44+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:44+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:29+00:00",
     "coveredYears": [
       2025
     ],
@@ -56657,7 +56657,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:03:20 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:03:25 GMT",
     "contentHash": "cdf969b432d90b4bf7bb753d0613d67283be31029011c2a4b2eaa0784031f731"
   },
   {
@@ -56665,9 +56665,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/79797.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:46+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:46+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:30+00:00",
     "coveredYears": [
       2025
     ],
@@ -56677,7 +56677,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:03:24 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:03:29 GMT",
     "contentHash": "fe4eaa2a58de485e26920a6a27aae03cdaab1c637b02c24296b147fdcee09f21"
   },
   {
@@ -56685,9 +56685,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/81400.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:47+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:47+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:31+00:00",
     "coveredYears": [
       2025,
       2026
@@ -56698,7 +56698,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:03:29 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:03:34 GMT",
     "contentHash": "3600c58ab4aee03cea44f76b0a5c08db2684364cdd0dbe58bfe264e81a50aabd"
   },
   {
@@ -56706,9 +56706,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/82878.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:48+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:48+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:32+00:00",
     "coveredYears": [
       2026
     ],
@@ -56718,7 +56718,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:03:44 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:03:49 GMT",
     "contentHash": "c85af37f7b2bc3ef76c02fbab9664a7396d5730f267d0bc683f704aee74370b6"
   },
   {
@@ -56726,9 +56726,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/86243.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:50+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:50+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:33+00:00",
     "coveredYears": [
       2026
     ],
@@ -56738,7 +56738,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:03:51 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:03:56 GMT",
     "contentHash": "779a3e678448ceece93d23b4597179ed2ea0a0bc45653169545f42e054f18aef"
   },
   {
@@ -56746,9 +56746,9 @@
     "municipalityCode": "452025",
     "url": "https://www.city.miyakonojo.miyazaki.jp/site/keiyaku/87965.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:51+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:51+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:34+00:00",
     "coveredYears": [
       2026
     ],
@@ -56758,7 +56758,7 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Sun, 01 Nov 2026 02:04:00 GMT",
+    "lastModified": "Mon, 21 Dec 2026 09:04:03 GMT",
     "contentHash": "1f02befefb2594bd4f3346a345904494f7025c40fc2b585e4ead3f6d5228d5c7"
   },
   {
@@ -56781,9 +56781,9 @@
     "municipalityCode": "112381",
     "url": "https://www.city.hasuda.saitama.jp/hokatsu/2026houkatsuitaku.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:52+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:52+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:35+00:00",
     "coveredYears": [
       2026
     ],
@@ -56792,18 +56792,18 @@
     "discoveryMethod": "link_discovery",
     "priority": 1,
     "active": true,
-    "etag": "\"2e43-65eba8e57c66f\"",
-    "lastModified": "Mon, 26 Oct 2026 09:00:05 GMT",
-    "contentHash": "1618ec2bffead812fb98694918b42d709c605086ac67dfdff18dae464c328a08"
+    "etag": "\"2dc5-65fe41d0eaafb\"",
+    "lastModified": "Tue, 10 Nov 2026 04:00:04 GMT",
+    "contentHash": "6ae00f124a3e41ba6b4fe1c964066bb9b89eb887044344883ffef3c8cf9b9830"
   },
   {
     "id": "c750635471dbdbab",
     "municipalityCode": "131083",
     "url": "https://www.city.koto.lg.jp/055202/kurashi/jinken/danjo/sodan/sodan-pro-result.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T02:29:54+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T02:29:54+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:38+00:00",
     "coveredYears": [
       2024
     ],
@@ -56812,9 +56812,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"8659-65edb3f64ac75\"",
-    "lastModified": "Wed, 28 Oct 2026 00:00:14 GMT",
-    "contentHash": "c8e3f6befb2180cd9d857de7126ca49f66f13ea7aae47546317e0f0a4ba1ffef"
+    "etag": "W/\"8d5d-66320aa8758fe\"",
+    "lastModified": "Mon, 21 Dec 2026 08:30:11 GMT",
+    "contentHash": "14a18189f07292ea0532e541d00b689610ace5c684e27312454cd79f94bce1c1"
   },
   {
     "id": "104a59072cc860fe",
@@ -72767,10 +72767,10 @@
     "id": "65198ff4f3301d86",
     "municipalityCode": "322091",
     "url": "https://www.city.unnan.shimane.jp/unnan/sangyou/nyusatsu/nyusatsukekka/agree08.html",
-    "failureCount": 3,
+    "failureCount": 4,
     "lastSuccessAt": null,
-    "lastFailureAt": "2026-11-01T02:29:55+00:00",
-    "nextCrawlAt": "2026-11-04T02:29:55+00:00",
+    "lastFailureAt": "2026-12-21T09:22:39+00:00",
+    "nextCrawlAt": "2026-12-28T09:22:39+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "新「国民宿舎清嵐荘」管理運営基本計画策定支援業務に関する公募型プロポーザル審査結果について",
@@ -73103,7 +73103,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果（人権男女共同参画課）",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -118390,9 +118390,9 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/220303nyuusatsukekka1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-01T10:43:40+00:00",
+    "lastSuccessAt": "2026-12-21T09:22:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-04T10:43:40+00:00",
+    "nextCrawlAt": "2026-12-24T09:22:41+00:00",
     "coveredYears": [
       2021
     ],
@@ -119617,10 +119617,10 @@
     "id": "a72a7d8578f9978a",
     "municipalityCode": "414255",
     "url": "https://www.town.shiroishi.lg.jp/chousei_machi/nyuusatsu/_8893.html",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-05T09:21:05+00:00",
-    "lastFailureAt": "2026-11-03T18:02:53+00:00",
-    "nextCrawlAt": "2026-11-04T06:02:53+00:00",
+    "lastFailureAt": "2026-12-21T09:22:41+00:00",
+    "nextCrawlAt": "2026-12-22T09:22:41+00:00",
     "coveredYears": [
       2026
     ],
@@ -138756,8 +138756,8 @@
     ],
     "sourceType": "result",
     "title": "土成中学校屋内運動場空調機器設置事業優先交渉権者の決定について",
-    "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true,
     "etag": "W/\"6b063646-53da\"",
     "lastModified": "Wed, 25 Nov 2026 01:13:42 GMT",
@@ -139920,8 +139920,8 @@
     ],
     "sourceType": "result",
     "title": "阿波市学校給食センター調理等委託業務の優先交渉権者決定について",
-    "discoveryMethod": "result_archive_link",
-    "priority": 1,
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
     "active": true,
     "etag": "W/\"6b0e80cf-5527\"",
     "lastModified": "Tue, 01 Dec 2026 08:09:51 GMT",
@@ -144079,102 +144079,185 @@
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/kami1111.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T09:22:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-24T09:22:10+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月11日執行紙入札結果（PDF：53KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"d11c-6606e6a479925\"",
+    "lastModified": "Tue, 17 Nov 2026 01:00:06 GMT",
+    "contentHash": "e154ad930b958835e56ae675c7a1ebab6bab88876034d0619995743a1d58cb54"
   },
   {
     "id": "eee8c0310e8dafbd",
     "municipalityCode": "222241",
     "url": "https://www.city.kikugawa.shizuoka.jp/zaisei/documents/kami1208.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T09:22:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-24T09:22:11+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年12月8日執行紙入札結果（PDF：89KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"1622a-6621abcd0b90f\"",
+    "lastModified": "Tue, 08 Dec 2026 08:00:36 GMT",
+    "contentHash": "9473c4fa3d7468c410307acc15d26055b13a7a9fa47f53b4e25f6caf23c0c6b2"
   },
   {
     "id": "b356eaae3cbca1b3",
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result261217.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T09:22:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-24T09:22:12+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年12月17日執行分 (PDFファイル: 175.1KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"6b233f70-2bc58\"",
+    "lastModified": "Thu, 17 Dec 2026 01:48:32 GMT",
+    "contentHash": "cfd5a3c403550bba726a8494f71b139ec44a066f8f27977b8ca230d4e5d86907"
   },
   {
     "id": "bdabf00d66e2a34f",
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result261216.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T09:22:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-24T09:22:13+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年12月16日執行分 (PDFファイル: 90.8KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"6b21efaf-16b23\"",
+    "lastModified": "Wed, 16 Dec 2026 01:55:59 GMT",
+    "contentHash": "39a5e5f05b87b2ac9f2983c97ae26504606666a7feb027053bbdb397605d8a94"
   },
   {
     "id": "6a014e1137527da4",
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result261210.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T09:22:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-24T09:22:13+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年12月10日執行分 (PDFファイル: 99.5KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"6b19f15c-18db6\"",
+    "lastModified": "Thu, 10 Dec 2026 00:25:00 GMT",
+    "contentHash": "fb295d24ad1534ae1fda7674506a3d3481ce93a7c6bda55b03c65243c39b7d9b"
   },
   {
     "id": "5dac2cec1b7c8ff6",
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result261203.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-21T09:22:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2026-12-24T09:22:14+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年12月3日執行分 (PDFファイル: 104.0KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": "\"6b10bcb4-19fbe\"",
+    "lastModified": "Thu, 03 Dec 2026 00:49:56 GMT",
+    "contentHash": "7bc4f5fb89679f3a2c4d156474adbae41d3d470a660ab66858b0132f6b528b55"
   },
   {
     "id": "5548297020b0f06a",
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/material/files/group/6/result261202.pdf",
     "failureCount": 0,
+    "lastSuccessAt": "2026-12-21T09:22:15+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-24T09:22:15+00:00",
+    "coveredYears": [
+      2026
+    ],
+    "sourceType": "result_pdf",
+    "title": "令和8年12月2日執行分 (PDFファイル: 177.8KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true,
+    "etag": "\"6b0f7fe5-2c72e\"",
+    "lastModified": "Wed, 02 Dec 2026 02:18:13 GMT",
+    "contentHash": "a7564b622d916728d646005de289ff3f85ef5f466161f1f819cfed0ed423a204"
+  },
+  {
+    "id": "98613e55f1411d8f",
+    "municipalityCode": "330001",
+    "url": "https://www.pref.okayama.jp/site/321/1072389.html",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-12-21T09:22:17+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-24T09:22:17+00:00",
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "物品調達等に係る一般競争入札（条件付）（岡山県立南部高等技術専門校　くさび緊結式足場一式調達）の入札結果について",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": "\"7536-6631fd8104bba\"",
+    "lastModified": "Mon, 21 Dec 2026 07:31:20 GMT",
+    "contentHash": "fe4c62b0141de0ca95fc80e8786cbd029085c9b1bd81328577550f6c58b246b3"
+  },
+  {
+    "id": "d9ab22a7d62845b4",
+    "municipalityCode": "330001",
+    "url": "https://www.pref.okayama.jp/uploaded/life/1072389_10396152_misc.pdf",
+    "failureCount": 0,
     "lastSuccessAt": null,
     "lastFailureAt": null,
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result_pdf",
-    "title": "令和8年12月2日執行分 (PDFファイル: 177.8KB)",
+    "title": "入札結果  [PDFファイル／49KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "2a50fc1f24af8755",
+    "municipalityCode": "131083",
+    "url": "https://www.city.koto.lg.jp/060305/kuse/sosiki/kuminbu/kuminkakari/sennteikekka.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "【選定結果】江東区総合区民センター駐車場運営事業者について",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true
