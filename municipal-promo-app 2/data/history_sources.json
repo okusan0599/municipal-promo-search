@@ -30916,8 +30916,8 @@
       2025
     ],
     "sourceType": "result",
-    "title": "令和7年11月28日公用車売却に係る入札結果",
-    "discoveryMethod": "procurement_page",
+    "title": "公用車売却に係る一般競争入札結果",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"a786-65299d7c252ed\"",
@@ -30987,9 +30987,9 @@
       2008
     ],
     "sourceType": "result",
-    "title": "令和元年度",
-    "discoveryMethod": "procurement_page",
-    "priority": 3,
+    "title": "令和元年度入札結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true,
     "etag": "\"1f465-65299d7c343bd\"",
     "lastModified": "Mon, 25 May 2026 00:56:03 GMT",
@@ -31008,9 +31008,9 @@
       2020
     ],
     "sourceType": "result",
-    "title": "令和2年度",
-    "discoveryMethod": "procurement_page",
-    "priority": 3,
+    "title": "令和2年度入札結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true,
     "etag": "\"2003e-65299d7c437bb\"",
     "lastModified": "Mon, 25 May 2026 00:56:03 GMT",
@@ -31029,9 +31029,9 @@
       2021
     ],
     "sourceType": "result",
-    "title": "令和3年度",
-    "discoveryMethod": "procurement_page",
-    "priority": 3,
+    "title": "令和3年度入札結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true,
     "etag": "\"1dcec-65299d7c51c3d\"",
     "lastModified": "Mon, 25 May 2026 00:56:03 GMT",
@@ -31065,7 +31065,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（工事）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b0d9dc1-d488\"",
@@ -31105,7 +31105,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果（物品）",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b0d9481-d9ac\"",
@@ -59260,9 +59260,9 @@
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0527_jousui_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:03+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:03+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:02+00:00",
     "coveredYears": [
       2026
     ],
@@ -59280,9 +59280,9 @@
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/5/R08_kekka0610_jousui.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:05+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:05+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:04+00:00",
     "coveredYears": [
       2026
     ],
@@ -59321,9 +59321,9 @@
     "municipalityCode": "042153",
     "url": "https://www.city.osaki.miyagi.jp/material/files/group/61/20230629.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:21+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:21+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:06+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "大崎市農業委員会だより印刷製本業務入札結果 (PDFファイル: 34.2KB)",
@@ -59339,9 +59339,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/10253.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:21+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:21+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:07+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年8月30日プロポーザル結果 [PDFファイル／38KB]",
@@ -59357,9 +59357,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/54c84a0e69b9e8c233c3d9041e83406d1bdc6313.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:22+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:22+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:08+00:00",
     "coveredYears": [
       2021
     ],
@@ -59377,9 +59377,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/a48d9cbdc2542884f8fcfeacbc9b5a4b2adf820a.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:23+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:23+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:10+00:00",
     "coveredYears": [
       2022
     ],
@@ -59397,9 +59397,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/b4226d3efa3dcd1754337122e7cec292d4d9d1f9.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:24+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:24+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:11+00:00",
     "coveredYears": [
       2022
     ],
@@ -59447,9 +59447,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/10340.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:25+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:25+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:12+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年9月12日プロポーザル結果 [PDFファイル／39KB]",
@@ -59465,9 +59465,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/8093482616506d0288ef685d765fc49098ee3fdd.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:25+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:25+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:14+00:00",
     "coveredYears": [
       2023
     ],
@@ -59485,9 +59485,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/74371bf51bfcf014e0d62a7a45761439a92ba3dd.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:26+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:26+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:15+00:00",
     "coveredYears": [
       2023
     ],
@@ -59505,9 +59505,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/d318fffde7d6cb26093a9013c191bac5070ad39d.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:27+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:27+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:16+00:00",
     "coveredYears": [
       2023
     ],
@@ -59525,9 +59525,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/1abee9235e14c3cc6162b45751f1b9c4dcb6c27b.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:28+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:17+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:28+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:17+00:00",
     "coveredYears": [
       2023
     ],
@@ -59545,9 +59545,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/73201f17d496feeb71f95ec9ea69b19756ae4dab.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:29+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:19+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:29+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:19+00:00",
     "coveredYears": [
       2023
     ],
@@ -59565,9 +59565,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0c0e02a5efcf606743c1e91a065df028fb3d80d0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:30+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:20+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:30+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:20+00:00",
     "coveredYears": [
       2026
     ],
@@ -59585,9 +59585,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/797005b99b76b2fd7f5cd489000b89983f0f81d3.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:31+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:31+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:21+00:00",
     "coveredYears": [
       2026
     ],
@@ -59605,9 +59605,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/74b5d2bb89647a7304c5582e894783e8b6eeffe1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:31+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:31+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:23+00:00",
     "coveredYears": [
       2026
     ],
@@ -59625,9 +59625,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/d109851eceaed01b84f5d2a6e6617bdf426046f6.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:32+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:24+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:32+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:24+00:00",
     "coveredYears": [
       2026
     ],
@@ -59645,9 +59645,9 @@
     "municipalityCode": "042161",
     "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/7be95ad8f2808a1e3d6f8b4627fcb106d61f89ea.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:33+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:25+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:33+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:25+00:00",
     "coveredYears": [
       2026
     ],
@@ -59665,9 +59665,9 @@
     "municipalityCode": "172022",
     "url": "https://www.city.nanao.lg.jp/jigyosha/nyusatsu/nyusatsu/kekka/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:34+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:34+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:26+00:00",
     "coveredYears": [
       2008
     ],
@@ -59676,18 +59676,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"4868-65e634fc7c7ba\"",
-    "lastModified": "Thu, 22 Oct 2026 00:54:53 GMT",
-    "contentHash": "63a4b8e2e5347a039a9f7deb129e9f028db930d49b19d12e984cc8484d5769a7"
+    "etag": "\"48e7-6631bfa4029fd\"",
+    "lastModified": "Mon, 21 Dec 2026 02:54:34 GMT",
+    "contentHash": "40ff8089a4162dae2da59f35fa292c4fc96d273f562087d59109193cfe0f2174"
   },
   {
     "id": "65449aebfab4f04c",
     "municipalityCode": "172022",
     "url": "https://www.city.nanao.lg.jp/kanri/jigyosha/nyusatsu/koshinrireki/documents/20201028maikurobasu1_kekka_s.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:35+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:35+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:27+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "経過表（PDF：83KB）",
@@ -59703,9 +59703,9 @@
     "municipalityCode": "172022",
     "url": "https://www.city.nanao.lg.jp/kanri/jigyosha/nyusatsu/koshinrireki/documents/20201028maikurobasu2_kekka_s.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:36+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:36+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:27+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "経過表（PDF：82KB）",
@@ -59721,9 +59721,9 @@
     "municipalityCode": "172022",
     "url": "https://www.city.nanao.lg.jp/kanri/jigyosha/nyusatsu/koshinrireki/documents/syoubouponpujidousya1_kekka_s.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:36+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:36+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:28+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "経過表（PDF：78KB）",
@@ -59739,9 +59739,9 @@
     "municipalityCode": "172022",
     "url": "https://www.city.nanao.lg.jp/kanri/jigyosha/nyusatsu/koshinrireki/documents/syoubouponpujidousya2_kekka_s.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:37+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:37+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:28+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "経過表（PDF：78KB）",
@@ -59757,9 +59757,9 @@
     "municipalityCode": "172022",
     "url": "https://www.city.nanao.lg.jp/kanri/jigyosha/nyusatsu/koshinrireki/documents/syoubouponpujidousya3_kekka_s.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:37+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:37+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:29+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "経過表（PDF：78KB）",
@@ -59775,9 +59775,9 @@
     "municipalityCode": "172031",
     "url": "http://www.city.komatsu.lg.jp/soshiki/1011/nyuusatsu_keiyaku_1/3/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:39+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:39+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:31+00:00",
     "coveredYears": [
       2023
     ],
@@ -59786,18 +59786,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6ae6063b-d174\"",
-    "lastModified": "Sat, 31 Oct 2026 15:16:11 GMT",
-    "contentHash": "04ec4f7ddf467b5cfc5e5be6e1ef02485109a13ab5bb3f757063262800d3dc65"
+    "etag": "W/\"6b2084f9-d178\"",
+    "lastModified": "Tue, 15 Dec 2026 00:08:25 GMT",
+    "contentHash": "ec30fe50e440842c3919dc7bf9557e57b4f29aa3d31a5f5f06c7074be0d07a60"
   },
   {
     "id": "66bef5929a97d1ef",
     "municipalityCode": "172031",
     "url": "https://www.city.komatsu.lg.jp/soshiki/1011/nyuusatsu_keiyaku_1/3/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:40+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:40+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:31+00:00",
     "coveredYears": [
       2023
     ],
@@ -59806,9 +59806,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6ae6063b-d174\"",
-    "lastModified": "Sat, 31 Oct 2026 15:16:11 GMT",
-    "contentHash": "04ec4f7ddf467b5cfc5e5be6e1ef02485109a13ab5bb3f757063262800d3dc65"
+    "etag": "W/\"6b2084f9-d178\"",
+    "lastModified": "Tue, 15 Dec 2026 00:08:25 GMT",
+    "contentHash": "ec30fe50e440842c3919dc7bf9557e57b4f29aa3d31a5f5f06c7074be0d07a60"
   },
   {
     "id": "f44d47d60ec920f1",
@@ -68686,10 +68686,10 @@
     "id": "21ec60e9ec93ab1d",
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/95/08.07-01R8zuiikei.pdf",
-    "failureCount": 2,
+    "failureCount": 3,
     "lastSuccessAt": "2026-09-13T22:37:17+00:00",
-    "lastFailureAt": "2026-11-04T06:45:49+00:00",
-    "nextCrawlAt": "2026-11-05T06:45:49+00:00",
+    "lastFailureAt": "2026-12-22T22:16:00+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:00+00:00",
     "coveredYears": [
       2026
     ],
@@ -68846,10 +68846,10 @@
     "id": "4735e28f0a5195bd",
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/97/20260531.pdf",
-    "failureCount": 2,
+    "failureCount": 3,
     "lastSuccessAt": "2026-09-13T22:37:22+00:00",
-    "lastFailureAt": "2026-11-04T06:45:51+00:00",
-    "nextCrawlAt": "2026-11-05T06:45:51+00:00",
+    "lastFailureAt": "2026-12-22T22:16:01+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -118964,9 +118964,9 @@
     "municipalityCode": "012092",
     "url": "https://www.city.yubari.lg.jp/site/nyusatsu/10750.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:05+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:05+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:06+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "夕張市地域安全克雪方針策定支援業務委託に係る入札及び契約結果について",
@@ -118974,8 +118974,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Mon, 02 Nov 2026 07:00:25 GMT",
-    "contentHash": "ce8e89aefd5ceafde19b6f656645783acc9ec9b5011716c5e77120365964f6ad"
+    "lastModified": "Tue, 22 Dec 2026 22:00:26 GMT",
+    "contentHash": "99eababfb67ce1f75845de804ba536d1b8297c6726ae6f42332917a9b85e3eee"
   },
   {
     "id": "ff22f00a80ff1957",
@@ -132234,9 +132234,9 @@
     "municipalityCode": "143421",
     "url": "https://www.town.ninomiya.kanagawa.jp/cmsfiles/contents/0000000/623/shinnsakekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-02T07:54:03+00:00",
+    "lastSuccessAt": "2026-12-22T22:16:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-05T07:54:03+00:00",
+    "nextCrawlAt": "2026-12-25T22:16:04+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "公募型プロポーザル審査結果 (PDF形式、111.31KB)",
@@ -132245,7 +132245,7 @@
     "active": true,
     "etag": null,
     "lastModified": "Mon, 07 Nov 2022 07:59:22 GMT",
-    "contentHash": "1d699a07e373b84bc9b6def7919f36b355ca77d78a497c42adc1e7fdd7d945ff"
+    "contentHash": null
   },
   {
     "id": "7d1e958e975a7374",
