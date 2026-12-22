@@ -20422,7 +20422,7 @@
     "dataQuality": "official_result",
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
-    "lastChecked": "2026-11-01T17:16:40+00:00"
+    "lastChecked": "2026-12-22T01:44:24+00:00"
   },
   {
     "dedupeKey": "cf60f83ac2f4f7925ad6e5fb9e73504f23072a7af8547c9dc05191a515dcf4a3",
@@ -28552,7 +28552,7 @@
     "dataQuality": "official_result",
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
-    "lastChecked": "2026-11-01T17:16:39+00:00"
+    "lastChecked": "2026-12-22T01:44:24+00:00"
   },
   {
     "dedupeKey": "098bd6e1a2094859b8220e31ee8b38c3bdbbbae894f2ac2393c13cae4390e06b",
@@ -36632,5 +36632,24 @@
     "dentsuCategories": [],
     "dentsuCategoryLabels": [],
     "lastChecked": "2026-12-21T19:20:48+00:00"
+  },
+  {
+    "dedupeKey": "2eb5336a1eabd84dd8e8708f205aa88ccdc33d0f81f88df60ef90a7ca3989953",
+    "id": "award-fa070d1aef3fc1419db42ed7",
+    "municipalityCode": "400009",
+    "area": "九州",
+    "region": "福岡県",
+    "municipality": "福岡県",
+    "organization": "福岡県",
+    "title": "福岡県中小企業等特別高圧受電",
+    "vendor": "支援金受付・審査業務) 本文 落札者の公示について(福岡県中小企業等特別高圧受電契約者支援金受付・審査業務) ページID:0859028 更新日:2026年12月18日更新 印刷ページ表示 公告 落札者について、次のとおり公示します。 令和8年12月18日 知事 服部 誠太郎 1",
+    "awardDate": "2026-12-16",
+    "year": 2026,
+    "sourceUrl": "https://www.pref.fukuoka.lg.jp/bid-info/tokubetukouatsukekka.html",
+    "sourceSystem": "municipality_result",
+    "dataQuality": "official_result",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "lastChecked": "2026-12-22T01:44:15+00:00"
   }
 ]
