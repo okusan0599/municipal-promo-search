@@ -16850,7 +16850,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -19938,7 +19938,7 @@
     ],
     "sourceType": "result",
     "title": "「鹿島アントラーズクラブハウス整備実現可能性調査業務委託」に係る公募型プロポーザルの審査結果について",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -60776,9 +60776,9 @@
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa7nyusatsu/Zaimu01202512171036.files/20251218_04kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T01:50:25+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T01:50:25+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:23+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "平面モノクロ図面スキャニング（PDF）業務委託（PDF：53KB）",
@@ -60794,9 +60794,9 @@
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa7nyusatsu/Zaimu01202512171036.files/20251218_05kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T01:50:26+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:24+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T01:50:26+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:24+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "体育館中央仕切りネット購入（PDF：57KB）",
@@ -60812,9 +60812,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p011950.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T01:50:28+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:25+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T01:50:28+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:25+00:00",
     "coveredYears": [
       2021
     ],
@@ -60823,18 +60823,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8861591ea6add1:0\"",
-    "lastModified": "Mon, 02 Nov 2026 16:52:37 GMT",
-    "contentHash": "5f062ffc3995a107b264d59e8a37b93bdcb398e57970890cb16aa066d103d18b"
+    "etag": "\"1ceb718cfe92dd1:0\"",
+    "lastModified": "Wed, 23 Dec 2026 16:56:26 GMT",
+    "contentHash": "2e920892e1b09b442bc368f44c121abbf987fd3d755df5f09577a74d981c7243"
   },
   {
     "id": "7742af47bfe7b649",
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T01:50:28+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T01:50:28+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:26+00:00",
     "coveredYears": [
       2022
     ],
@@ -60843,18 +60843,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"727c46bdeb6add1:0\"",
-    "lastModified": "Mon, 02 Nov 2026 17:01:01 GMT",
-    "contentHash": "9d3ff837ee54162e4d7eb07019c78a6bac72d1b86243a96943bc588984e82214"
+    "etag": "\"36b619c2ff92dd1:0\"",
+    "lastModified": "Wed, 23 Dec 2026 17:05:06 GMT",
+    "contentHash": "b4886d361a18e060f8a75b435ed5845a87cf187a053ce192d505de3c784907fc"
   },
   {
     "id": "b21fba508e7249b4",
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:35+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:26+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:35+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:26+00:00",
     "coveredYears": [
       2023
     ],
@@ -60863,18 +60863,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"79c0c19ed6add1:0\"",
-    "lastModified": "Mon, 02 Nov 2026 17:10:45 GMT",
-    "contentHash": "8d82d871ece0152e3930654ecc71a2413b800395267b3d3c908b7f089ff09455"
+    "etag": "\"73561525193dd1:0\"",
+    "lastModified": "Wed, 23 Dec 2026 17:15:01 GMT",
+    "contentHash": "149cddca2f143731aa440aebb8b2ac095ecc2fff61dfa544494b30df813c413e"
   },
   {
     "id": "bee680429dff6dca",
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p014161.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:36+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:36+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:27+00:00",
     "coveredYears": [
       2024
     ],
@@ -60883,18 +60883,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"ee7e9123ef6add1:0\"",
-    "lastModified": "Mon, 02 Nov 2026 17:25:21 GMT",
-    "contentHash": "6def64a388a57940395f08a1ff6d87c107901672770fdfb95ef937339625c58c"
+    "etag": "\"d2e2d633393dd1:0\"",
+    "lastModified": "Wed, 23 Dec 2026 17:29:45 GMT",
+    "contentHash": "f588c7159dea48fd164b2bd369a1fb49a20b5103499dba05a69963e0eb7e6bbd"
   },
   {
     "id": "08cd82cd659daaf6",
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p015022.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:39+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:39+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:27+00:00",
     "coveredYears": [
       2025
     ],
@@ -60903,9 +60903,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"c58b7645f16add1:0\"",
-    "lastModified": "Mon, 02 Nov 2026 17:40:37 GMT",
-    "contentHash": "84bae08ed4287d721fb49ad0f65e5398ec63859342c03a171b1da37c36ed2fbc"
+    "etag": "\"40d2385d593dd1:0\"",
+    "lastModified": "Wed, 23 Dec 2026 17:45:13 GMT",
+    "contentHash": "622f4aa05ad910cf0ba5ab2a852bf04dd24724736be08bf23b84d84e136ab203"
   },
   {
     "id": "c369b18c65260129",
@@ -61032,9 +61032,9 @@
     "municipalityCode": "072109",
     "url": "https://www.city.nihonmatsu.lg.jp/shigoto_sangyo/nyu_keiyaku/nyu_kekka/n_kekka_buppin_r7/page012986.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:40+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:40+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:28+00:00",
     "coveredYears": [
       2025
     ],
@@ -61052,9 +61052,9 @@
     "municipalityCode": "072109",
     "url": "https://www.city.nihonmatsu.lg.jp/shigoto_sangyo/nyu_keiyaku/nyu_kekka/n_kekka_buppin_r7/page013049.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:41+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:41+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:29+00:00",
     "coveredYears": [
       2025
     ],
@@ -61072,9 +61072,9 @@
     "municipalityCode": "072109",
     "url": "https://www.city.nihonmatsu.lg.jp/shigoto_sangyo/nyu_keiyaku/nyu_kekka/n_kekka_buppin_r7/page013123.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:41+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:41+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:30+00:00",
     "coveredYears": [
       2025
     ],
@@ -61092,9 +61092,9 @@
     "municipalityCode": "072109",
     "url": "https://www.city.nihonmatsu.lg.jp/shigoto_sangyo/nyu_keiyaku/nyu_kekka/n_kekka_buppin_r8/page013968.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:42+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:42+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:31+00:00",
     "coveredYears": [
       2026
     ],
@@ -61105,16 +61105,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "f79ce965a6867b645f0d7c980881605d9b5109a87b3b88f26cd29f29698ec2ac"
+    "contentHash": "c306dfd05a090f4c8e215fda0b7a800ba431a0aa43cd1fc8f10633fbf3407626"
   },
   {
     "id": "818d19ce69a4406e",
     "municipalityCode": "072109",
     "url": "https://www.city.nihonmatsu.lg.jp/shigoto_sangyo/nyu_keiyaku/nyu_kekka/n_kekka_buppin_r8/page014070.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:45+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:45+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:33+00:00",
     "coveredYears": [
       2026
     ],
@@ -61125,16 +61125,16 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "5e2428415e3d14dbee2ba697dd9f1dcb6e9eb36b48428e7ebd492ffa1d8cab5b"
+    "contentHash": "5fcfdbabb5cd5f4c77e3cc09e2a9d7183d24798dbd837f7684acf3bb7920d1eb"
   },
   {
     "id": "add8592eb120f6f8",
     "municipalityCode": "072109",
     "url": "https://www.city.nihonmatsu.lg.jp/shigoto_sangyo/nyu_keiyaku/nyu_kekka/n_kekka_ekimu_r7/page012936.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:46+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:46+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:34+00:00",
     "coveredYears": [
       2025
     ],
@@ -61152,9 +61152,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1730159149_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:47+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:47+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:35+00:00",
     "coveredYears": [
       2024
     ],
@@ -61172,9 +61172,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1730159153_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:48+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:48+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:36+00:00",
     "coveredYears": [
       2024
     ],
@@ -61192,9 +61192,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1731645178_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:48+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:48+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:36+00:00",
     "coveredYears": [
       2024
     ],
@@ -61212,9 +61212,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1731645182_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:49+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:49+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:37+00:00",
     "coveredYears": [
       2024
     ],
@@ -61232,9 +61232,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1734574578_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:50+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:50+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:38+00:00",
     "coveredYears": [
       2024
     ],
@@ -61252,9 +61252,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1749455411_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:50+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:50+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:39+00:00",
     "coveredYears": [
       2025
     ],
@@ -61272,9 +61272,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1754529860_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:51+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:51+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:39+00:00",
     "coveredYears": [
       2025
     ],
@@ -61292,9 +61292,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1754529868_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:51+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:51+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:40+00:00",
     "coveredYears": [
       2025
     ],
@@ -61312,9 +61312,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1754529864_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:52+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:52+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:41+00:00",
     "coveredYears": [
       2025
     ],
@@ -61332,9 +61332,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1756873172_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:52+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:52+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:42+00:00",
     "coveredYears": [
       2025
     ],
@@ -61352,9 +61352,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1776733912_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:53+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:53+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:43+00:00",
     "coveredYears": [
       2025
     ],
@@ -61363,8 +61363,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"163e0-65e2ea2df13e3\"",
-    "lastModified": "Mon, 19 Oct 2026 10:04:14 GMT",
+    "etag": "\"163e0-66123d9654017\"",
+    "lastModified": "Thu, 26 Nov 2026 01:27:39 GMT",
     "contentHash": "6bafa9c53c5148c1dc82c82dbd7e6ab25cf488b7d2f8090de6edf5abbffd41e6"
   },
   {
@@ -61372,9 +61372,9 @@
     "municipalityCode": "074641",
     "url": "https://www.vill.izumizaki.fukushima.jp/data/doc/1785389871_doc_10_0.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:54+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:54+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:43+00:00",
     "coveredYears": [
       2026
     ],
@@ -61383,8 +61383,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"4de18-65e2ea2df13e3\"",
-    "lastModified": "Mon, 19 Oct 2026 10:04:14 GMT",
+    "etag": "\"4de18-66123d9654017\"",
+    "lastModified": "Thu, 26 Nov 2026 01:27:39 GMT",
     "contentHash": "6b6d4564dd405d8f3bdedba05fcea4f2871e9e7903f42ec599dc3008dd5a9ec7"
   },
   {
@@ -119068,9 +119068,9 @@
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250305132.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:43+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:43+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:32+00:00",
     "coveredYears": [
       2025
     ],
@@ -119080,17 +119080,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Mon, 02 Nov 2026 15:00:03 GMT",
-    "contentHash": "c52e350eda1b4ee9b046e708a76f5893ed13ee57984399044761a4a0536d81dc"
+    "lastModified": "Wed, 23 Dec 2026 15:00:04 GMT",
+    "contentHash": "9b50b04d9d8729f63510bbf98af101256e4751f9e9d409a36b2b54b3ece3ab30"
   },
   {
     "id": "f796ddcf5502775e",
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250318162.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:44+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:44+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:32+00:00",
     "coveredYears": [
       2025
     ],
@@ -119100,17 +119100,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Mon, 02 Nov 2026 15:00:04 GMT",
-    "contentHash": "6fe3a8144ffb6ea18a193885a5e8e4ff945e665907c1d01f8ac45a26078d1c36"
+    "lastModified": "Wed, 23 Dec 2026 15:00:04 GMT",
+    "contentHash": "4004516441c9c328ee304cacc1fdd01b2634082b1f8cf7e1b56cf676e15d40bc"
   },
   {
     "id": "c7175776a0118981",
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250327091.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:44+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:44+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:33+00:00",
     "coveredYears": [
       2025
     ],
@@ -119120,17 +119120,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Mon, 02 Nov 2026 15:00:03 GMT",
-    "contentHash": "502cca9c8e5fd368dc137bc127c15e1b06d8ec528f24b77a0fda27aa73504708"
+    "lastModified": "Wed, 23 Dec 2026 15:00:04 GMT",
+    "contentHash": "e26be386ca44eb5ecadad2bc02bceac14928fd98c4869d7f6e5a70ee7e1241b5"
   },
   {
     "id": "d5535f168bb04612",
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa5/Zaimu0120230725144.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-03T09:48:45+00:00",
+    "lastSuccessAt": "2026-12-23T18:05:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-06T09:48:45+00:00",
+    "nextCrawlAt": "2026-12-26T18:05:33+00:00",
     "coveredYears": [
       2023
     ],
@@ -119140,8 +119140,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Mon, 02 Nov 2026 15:00:02 GMT",
-    "contentHash": "7090ee5dd0c69dc23f9cbdbe6321e55b3e63271fba9f119bc2088507473e8524"
+    "lastModified": "Wed, 23 Dec 2026 15:00:03 GMT",
+    "contentHash": "c3b157d7a8e40d56672e42e561ff7df3cadfeed4fe4704c445c56f77dc26de8e"
   },
   {
     "id": "0c8d98ff3681a271",
@@ -144492,12 +144492,107 @@
     "municipalityCode": "182079",
     "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250129162.html",
     "failureCount": 0,
+    "lastSuccessAt": "2026-12-23T18:05:23+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2026-12-26T18:05:23+00:00",
+    "coveredYears": [
+      2025
+    ],
+    "sourceType": "result",
+    "title": "入札結果（令和7年1月30日執行）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true,
+    "etag": null,
+    "lastModified": "Wed, 23 Dec 2026 15:00:05 GMT",
+    "contentHash": "cf99065181e9e134cb6996b9592cf9de3e9631b3a71f6e954c60743ca946f70b"
+  },
+  {
+    "id": "24c19ad8a54b9a87",
+    "municipalityCode": "132101",
+    "url": "https://www.city.koganei.lg.jp/kosodatekyoiku/gakkou-kyouiku/kyushoku/daisannsyoupuropo.files/R8siyousyobessiyousiki260918.pdf",
+    "failureCount": 0,
     "lastSuccessAt": null,
     "lastFailureAt": null,
     "nextCrawlAt": null,
     "coveredYears": [],
-    "sourceType": "result",
-    "title": "入札結果（令和7年1月30日執行）",
+    "sourceType": "result_pdf",
+    "title": "仕様書別紙（共通）（PDF：2,874KB）",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
+  },
+  {
+    "id": "2ab0c948102d3008",
+    "municipalityCode": "132101",
+    "url": "https://www.city.koganei.lg.jp/kosodatekyoiku/gakkou-kyouiku/kyushoku/daisannsyoupuropo.files/sannsyousitugisyo261023.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "質疑及び回答（PDF：92KB）",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
+  },
+  {
+    "id": "9216e6e75857d636",
+    "municipalityCode": "182079",
+    "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250129162.files/20250130_01kekka.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "吉谷整理5号線道路改良付帯舗装工事(24-102026)（PDF：54KB）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "b308e484f4b6348f",
+    "municipalityCode": "182079",
+    "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250129162.files/20250130_02kekka.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "指定福祉避難所資機材購入（折りたたみベッド等）（PDF：54KB）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "f3fcfde077e067cd",
+    "municipalityCode": "182079",
+    "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250129162.files/20250130_03kekka.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和7年度 トレイ等中間選別業務委託（PDF：55KB）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "001e6fa30edea6cc",
+    "municipalityCode": "182079",
+    "url": "https://www.city.sabae.fukui.jp/about_city/bid/nyusatsukekka/reiwa6nyusatsu/Zaimu0120250129162.files/20250130_04kekka.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "鯖江中学校物品運搬処分業務委託（PDF：59KB）",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true
