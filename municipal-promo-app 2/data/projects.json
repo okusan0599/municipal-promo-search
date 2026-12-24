@@ -12239,7 +12239,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/rodokoyo/proposal/zeroc06.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/kanko/kosho/rodokoyo/proposal/zeroc06.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -12352,7 +12352,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/koho/tomakomai/shiseiyoran/siseiyouran.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/koho/tomakomai/shiseiyoran/siseiyouran.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -12448,7 +12448,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shiseihoshin/senryaku/workation_r5propo.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/shisei/shiseihoshin/senryaku/workation_r5propo.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -12547,17 +12547,23 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/kyoiku/sports/sotaityosa.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/kyoiku/sports/sotaityosa.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
     ],
-    "dentsuFitScore": 7,
+    "dentsuFitScore": 40,
     "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
+    "dentsuCategories": [
+      "branding_identity"
+    ],
+    "dentsuCategoryLabels": [
+      "ブランディング・VI/CI"
+    ],
     "dentsuSignals": [
+      "ネーミング",
       "広報",
+      "広告",
       "観光",
       "プロポーザル",
       "除外:備品購入"
@@ -12666,7 +12672,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070400/00070419/kekka.pdf",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070400/00070419/kekka.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -12745,7 +12751,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/kenko/iryo/bositetyoappli.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/kenko/iryo/bositetyoappli.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -12859,7 +12865,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/kenko/iryo/iryoseisakukento.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/kenko/iryo/iryoseisakukento.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -12966,7 +12972,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070500/00070599/hearing_hyokakijun.pdf",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070500/00070599/hearing_hyokakijun.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13016,7 +13022,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070400/00070419/01_yoryo.pdf",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070400/00070419/01_yoryo.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13057,12 +13063,12 @@
     "municipality": "苫小牧市",
     "organization": "苫小牧市",
     "title": "患者さんへの説明動画",
-    "summary": "患者さんへの説明動画 外来診療について(外来診療日程・休診情報等) 【重要なお知らせ】長期収載品(後発医薬品のある先発医薬品)の選定療養の導入について 選定療養費変更のお知らせ 受診の予約方法 予防接種について 麻しん(はしか)に関するお知らせ 新型コロナウイルス感染症について はじめて受診される方 再来の方 お薬の処方について 事故・労災・健診窓口 1階フロアマップ ストーマ外来 おなかのヘルニア(脱腸)外来開設のお知らせ 入院案内 入院の手続 病室のご案内 入院に必要な物 入院中の診療・看護について 入院中の生活について 面会について 入院中のお願いについて 個人情報について 院内の施設 入院費用について 入院費用の請求・お支払いについて 各種相談等 緩和ケアのご案内について 病棟配置 1階フロアマップ 患者の責任と権利 診療科・部門 診療科 内科 呼吸器内科 消化器内科 循環器内科 脳神経内科 小児科・新生児科 外科・消化器外科 整形外科 形成外科 脳神経外科 皮膚科 泌尿器科 産婦人科 眼科 耳鼻咽喉科 歯科・歯科口腔外科 放射線科 病理診断科 麻酔科 部門 NICU・GCU 一般財団法人 第62回日本消化器病学会市民公開講座の開催について 化学療法 薬剤部 治験 臨床検査科 臨床工学科 放射線技術科 リハビリテーション科 栄養管理科 感染制御室 医療安全対策室 院内がん登録 ボランティア・その他 看護部・看護相談室 患者サポートセンター(地域連携) がん相談支援センター 委員会 医療倫理委員会 NST PCT委員会 医師一覧表 onlineQQ ~こどもの救急ホームページ~ を紹介します。 NCDデータベース事業 採用 職員募集 正規職員 任期付職員 会計年度任用職員 研修医募集 令和9年度採用 研修医マッチング試験 初期臨床研修医 病院見学 臨床研修修了後の進路 学資金(奨学金) 薬剤師学資金 助産師・看護師学資金 職員インタビュー 給与モデルケース 病院の概要 ご意見箱 ご意見について ご意見・回答 苫小牧市スポーツ都市宣言60周年記念 苫小牧市民公開講座の開催について 院長のあいさつ 苫小牧市と北海道大学病院との連携協定 地域医療支援病院の承認について 病院理念・基本方針 個人情報保護方針 院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダビンチ」 医療情報システム 【他の医療機関の皆様へ】針刺し損傷時の対応について 紹介受診重点医療機関について 施設基準等院内掲示 病院概要データ 経営分析比較表 経営強化プラン 苫小牧市立病院経営指標 これまでの改革プラン 病院へのアクセス 敷地内禁煙 医療費後払いサービスについて 苫小牧市立病院公式 facebook ページ 胆振・北渡島檜山地域災害拠点病院 災害等相互支援に関する協定書調印 公衆インターネット-Wi-Fi 北海道がん診療連携指定病院の指定 院内広報誌~みんなの市立病院~(11月号発行) 売店移動のお知らせ メインメニューここまで ここから本文です。 苫小牧市立病院 外来案内 患者さんへの説明動画 患者さんへの説明動画 検査説明 超音波検査(エコー)による穿刺吸引細胞診検査 https://youtu.be/1B0rtSQ8s5k 苫小牧市立病院 電話:0144-33-3131 本文ここまで ここからサブメニュー 外来案内 心不全の早期発見に向けた地域連携について 肥満症治療(患者さん向け) 肥満症治療(医療機関向け) 患者さんへの説明動画 外来診療について(外来診療日程・休診情報等) 【重要なお知らせ】長期収載品(後発医薬品のある先発医薬品)の選定療養の導入について 選定療養費変更のお知らせ 受診の予約方法 予防接種について 麻しん(はしか)に関するお知らせ 新型コロナウイルス感染症について はじめて受診される方 再来の方 お薬の処方について 事故・労災・健診窓口 1階フロアマップ ストーマ外来 おなかのヘルニア(脱腸)外来開設のお知らせ サブメニューここまで ここからフッターメニュー フッターメニューの文章は、読み上",
+    "summary": "患者さんへの説明動画 外来診療について(外来診療日程・休診情報等) 【重要なお知らせ】長期収載品(後発医薬品のある先発医薬品)の選定療養の導入について 選定療養費変更のお知らせ 受診の予約方法 予防接種について 麻しん(はしか)に関するお知らせ 新型コロナウイルス感染症について はじめて受診される方 再来の方 お薬の処方について 事故・労災・健診窓口 1階フロアマップ ストーマ外来 おなかのヘルニア(脱腸)外来開設のお知らせ 入院案内 入院の手続 病室のご案内 入院に必要な物 入院中の診療・看護について 入院中の生活について 面会について 入院中のお願いについて 個人情報について 院内の施設 入院費用について 入院費用の請求・お支払いについて 各種相談等 緩和ケアのご案内について 病棟配置 1階フロアマップ 患者の責任と権利 診療科・部門 診療科 内科 呼吸器内科 消化器内科 循環器内科 脳神経内科 小児科・新生児科 外科・消化器外科 整形外科 形成外科 脳神経外科 皮膚科 泌尿器科 産婦人科 眼科 耳鼻咽喉科 歯科・歯科口腔外科 放射線科 病理診断科 麻酔科 部門 NICU・GCU 一般財団法人 第62回日本消化器病学会市民公開講座の開催について 化学療法 薬剤部 治験 臨床検査科 臨床工学科 放射線技術科 リハビリテーション科 栄養管理科 感染制御室 医療安全対策室 院内がん登録 ボランティア・その他 看護部・看護相談室 患者サポートセンター(地域連携) がん相談支援センター 委員会 医療倫理委員会 NST PCT委員会 医師一覧表 onlineQQ ~こどもの救急ホームページ~ を紹介します。 NCDデータベース事業 職員インタビュー 採用 職員募集 正規職員 任期付職員 会計年度任用職員 研修医募集 令和9年度採用 研修医マッチング試験 初期臨床研修医 病院見学 臨床研修修了後の進路 学資金(奨学金) 薬剤師学資金 助産師・看護師学資金 職員インタビュー 給与モデルケース 病院の概要 ご意見箱 ご意見について ご意見・回答 苫小牧市立病院経営強化プラン改定版(案)について市民からの意見募集 苫小牧市スポーツ都市宣言60周年記念 苫小牧市民公開講座の開催について 院長のあいさつ 苫小牧市と北海道大学病院との連携協定 地域医療支援病院の承認について 病院理念・基本方針 個人情報保護方針 ペイシェント・ハラスメントに対する方針 院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダビンチ」 医療情報システム 【他の医療機関の皆様へ】針刺し損傷時の対応について 紹介受診重点医療機関について 施設基準等院内掲示 病院概要データ 経営分析比較表 経営強化プラン 苫小牧市立病院経営指標 これまでの改革プラン 病院へのアクセス 敷地内禁煙 医療費後払いサービスについて 苫小牧市立病院公式 facebook ページ 胆振・北渡島檜山地域災害拠点病院 災害等相互支援に関する協定書調印 公衆インターネット-Wi-Fi 北海道がん診療連携指定病院の指定 院内広報誌~みんなの市立病院~(11月号発行) 売店移動のお知らせ メインメニューここまで ここから本文です。 苫小牧市立病院 外来案内 患者さんへの説明動画 患者さんへの説明動画 検査説明 超音波検査(エコー)による穿刺吸引細胞診検査 https://youtu.be/1B0rtSQ8s5k 苫小牧市立病院 電話:0144-33-3131 本文ここまで ここからサブメニュー 外来案内 心不全の早期発見に向けた地域連携について 肥満症治療(患者さん向け) 肥満症治療(医療機関向け) 患者さんへの説明動画 外来診療について(外来診療日程・休診情報等) 【重要なお知らせ】長期収載品(後発医薬品のある先発医薬品)の選定療養の導入について 選定療養費変更のお知らせ 受診の予約方法 予防接種について 麻しん(はしか)に関するお知らせ 新型コロナウイルス感染症について はじめて受診される方 再来の方 お薬の処方について 事故・労災・健診窓口 1階フロアマップ ストーマ外来",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gairaiannai/kennsa.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gairaiannai/kennsa.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "動画制作"
@@ -13214,17 +13220,17 @@
     "municipality": "苫小牧市",
     "organization": "苫小牧市",
     "title": "院内における録音、写真撮影・動画撮影等について",
-    "summary": "院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダビンチ」 医療情報システム 【他の医療機関の皆様へ】針刺し損傷時の対応について 紹介受診重点医療機関について 施設基準等院内掲示 病院概要データ 経営分析比較表 経営強化プラン 苫小牧市立病院経営指標 これまでの改革プラン 病院へのアクセス 敷地内禁煙 医療費後払いサービスについて 苫小牧市立病院公式 facebook ページ 胆振・北渡島檜山地域災害拠点病院 災害等相互支援に関する協定書調印 公衆インターネット-Wi-Fi 北海道がん診療連携指定病院の指定 院内広報誌~みんなの市立病院~(11月号発行) 売店移動のお知らせ メインメニューここまで ここから本文です。 苫小牧市立病院 病院の概要 院内における録音、写真撮影・動画撮影等について 院内における録音、写真撮影・動画撮影等について 録音、写真撮影・動画撮影等について 当院では、患者さんや職員のプライバシー及び個人情報を保護するため、無断での録音を禁止しております。 また、写真撮影・動画撮影・SNSを含むインターネットへの投稿は一切禁止しています。 録音等の許可例 病状説明等の際、患者さん・ご家族の方から録音のご希望があり、主治医がこれを許可した場合(この場合は、当院でも録音して音声データを保管することがあります。) 本文ここまで ここからサブメニュー 病院の概要 苫小牧市立病院経営強化プラン改定版(案)について市民からの意見募集 苫小牧市スポーツ都市宣言60周年記念 苫小牧市民公開講座の開催について 院長のあいさつ 苫小牧市と北海道大学病院との連携協定 地域医療支援病院の承認について 病院理念・基本方針 個人情報保護方針 院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダビンチ」 医療情報システム 【他の医療機関の皆様へ】針刺し損傷時の対応について 紹介受診重点医療機関について 施設基準等院内掲示 病院概要データ 経営分析比較表 経営強化プラン 苫小牧市立病院経営指標 これまでの改革プラン 病院へのアクセス 敷地内禁煙 医療費後払いサービスについて 苫小牧市立病院公式 facebook ページ 胆振・北渡島檜山地域災害拠点病院 災害等相互支援に関する協定書調印 公衆インターネット-Wi-Fi 北海道がん診療連携指定病院の指定 院内広報誌~みんなの市立病院~(11月号発行) 売店移動のお知らせ ご意見箱 サブメニューここまで ここからフッターメニュー フッターメニューの文章は、読み上げされません 苫小牧市ホームページへ 〒053-8567 北海道苫小牧市清水町1丁目5番20号 電話 0144-33-3131 FAX 0144-34-7511 Copyright © Tomakomai City All Rights Reserved. フッターメニューここまで",
+    "summary": "院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダビンチ」 医療情報システム 【他の医療機関の皆様へ】針刺し損傷時の対応について 紹介受診重点医療機関について 施設基準等院内掲示 病院概要データ 経営分析比較表 経営強化プラン 苫小牧市立病院経営指標 これまでの改革プラン 病院へのアクセス 敷地内禁煙 医療費後払いサービスについて 苫小牧市立病院公式 facebook ページ 胆振・北渡島檜山地域災害拠点病院 災害等相互支援に関する協定書調印 公衆インターネット-Wi-Fi 北海道がん診療連携指定病院の指定 院内広報誌~みんなの市立病院~(11月号発行) 売店移動のお知らせ メインメニューここまで ここから本文です。 苫小牧市立病院 病院の概要 院内における録音、写真撮影・動画撮影等について 院内における録音、写真撮影・動画撮影等について 録音、写真撮影・動画撮影等について 当院では、患者さんや職員のプライバシー及び個人情報を保護するため、無断での録音を禁止しております。 また、写真撮影・動画撮影・SNSを含むインターネットへの投稿は一切禁止しています。 録音等の許可例 病状説明等の際、患者さん・ご家族の方から録音のご希望があり、主治医がこれを許可した場合(この場合は、当院でも録音して音声データを保管することがあります。) 本文ここまで ここからサブメニュー 病院の概要 苫小牧市立病院医事業務に関する公募型プロポーザルの実施について 苫小牧市立病院経営強化プラン改定版(案)について市民からの意見募集 苫小牧市スポーツ都市宣言60周年記念 苫小牧市民公開講座の開催について 院長のあいさつ 苫小牧市と北海道大学病院との連携協定 地域医療支援病院の承認について 病院理念・基本方針 個人情報保護方針 ペイシェント・ハラスメントに対する方針 院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダビンチ」 医療情報システム 【他の医療機関の皆様へ】針刺し損傷時の対応について 紹介受診重点医療機関について 施設基準等院内掲示 病院概要データ 経営分析比較表 経営強化プラン 苫小牧市立病院経営指標 これまでの改革プラン 病院へのアクセス 敷地内禁煙 医療費後払いサービスについて 苫小牧市立病院公式 facebook ページ 胆振・北渡島檜山地域災害拠点病院 災害等相互支援に関する協定書調印 公衆インターネット-Wi-Fi 北海道がん診療連携指定病院の指定 院内広報誌~みんなの市立病院~(11月号発行) 売店移動のお知らせ ご意見箱 サブメニューここまで ここからフッターメニュー フッターメニューの文章は、読み上げされません 苫小牧市ホームページへ 〒053-8567 北海道苫小牧市清水町1丁目5番20号 電話 0144-33-3131 FAX 0144-34-7511 Copyright © Tomakomai City All Rights Reserved. フッターメニューここまで",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gaiyo/satuei.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gaiyo/satuei.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "動画制作"
     ],
-    "dentsuFitScore": 56,
+    "dentsuFitScore": 68,
     "dentsuFitLevel": "medium",
     "dentsuCategories": [
       "content_media"
@@ -13235,7 +13241,8 @@
     "dentsuSignals": [
       "動画",
       "撮影",
-      "広報"
+      "広報",
+      "プロポーザル"
     ],
     "classificationVersion": 2,
     "attachments": [],
@@ -13268,12 +13275,12 @@
     "municipality": "苫小牧市",
     "organization": "苫小牧市",
     "title": "北海道苫小牧市",
-    "summary": "令和9年苫小牧市消防出初式について (2026年12月18日 消防本部総務課) 2027年度版「苫小牧市子育てガイドブック」の発行について (2026年12月18日 こども未来部幼保施設課) 苫小牧市高齢者保健福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)について (2026年12月18日 健康福祉部保健医療介護推進室介護福祉課) 年末年始のごみ自己搬入における混雑について (2026年12月18日 環境衛生部ゼロごみ推進室廃棄物処理課) 第3次苫小牧市食育推進計画(素案)について市民からの意見を募集しています (2026年12月18日 健康福祉部保健医療介護推進室健康づくり課) 北洋大学と苫小牧市西部の魅力を紹介するPR動画が完成しました! (2026年12月18日 総合政策部政策推進室政策推進課) (仮称)苫小牧市こども計画(素案)について市民からの意見を募集しています (2026年12月18日 こども未来部こども政策課) 苫小牧市犯罪被害者等支援条例(素案)について (2026年12月18日 市民生活部地域活動支援室) 第1期苫小牧市障がい福祉プラン(素案)について (2026年12月18日 健康福祉部障がい福祉課) 第4期苫小牧市地域福祉計画(素案)について市民からの意見を募集しています (2026年12月18日 健康福祉部総合福祉課) 苫小牧市高齢者保健福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)について (2026年12月18日 健康福祉部保健医療介護推進室介護福祉課) 第3次苫小牧市食育推進計画(素案)について市民からの意見を募集しています (2026年12月18日 健康福祉部保健医療介護推進室健康づくり課) (仮称)苫小牧市こども計画(素案)について市民からの意見を募集しています (2026年12月18日 こども未来部こども政策課) 苫小牧市犯罪被害者等支援条例(素案)について (2026年12月18日 市民生活部地域活動支援室) 第1期苫小牧市障がい福祉プラン(素案)について (2026年12月18日 健康福祉部障がい福祉課) 第4期苫小牧市地域福祉計画(素案)について市民からの意見を募集しています (2026年12月18日 健康福祉部総合福祉課) 第12次苫小牧市交通安全計画(案)について (2026年12月18日 市民生活部地域活動支援室) 「干支コレクションアワード 2027 羊」に参加中です! (2026年12月17日 苫小牧市美術博物館) 苫小牧市男女平等参画審議会委員の募集について (2026年12月16日 総合政策部協働男女平等参画室) 消費生活サポーター養成講座の受講者を募集します (2026年12月16日 市民生活部地域活動支援室) 広報とまこまい 令和9年1月号 広報とまこまいを見る 便利な情報 電子申請・申請書ダウンロード 暮らしのガイド 例規集 職員採用情報 オープンデータ リンク集 苫小牧市の人口と世帯数 人口:162,826人 男性:80,102人 女性:82,724人 世帯:91,822世帯 (外国人を含む) 令和8年11月末現在 統計情報 組織・公共施設など 各課のページなど フロアガイド 公共施設 市議会 まちづくり 市民参加 市民の声、あなたの街でミーティングなど 市長公約の取組状況 まちのできごと 苫小牧アートフェスティバル、美術博物館祭、苫小牧音楽祭 2026年7月25日 苫小牧アートフェスティバル、美術博物館祭、苫小牧音楽祭が開催されました。 誰でも気軽に... 全文を読む 過去のまちのできごと一覧を見る",
+    "summary": "苫小牧~新千歳空港間 急行バスの期間限定運行について (2026年12月24日 総合政策部未来創造戦略室) 「こども性暴力防止法」に関する対応について(2026年12月25日施行) (2026年12月24日 総務部行政経営室) パスポートの申請等について (2026年12月24日 市民生活部窓口サービス課) マイナンバーカードを利用した引越しワンストップサービスのお知らせ (2026年12月24日 市民生活部窓口サービス課) 苫小牧市国民健康保険 第3期データヘルス計画 第4期特定健康診査等実施計画 中間評価(案)について市民からの意見を募集しています (2026年12月24日 市民生活部保険年金課) 苫小牧市第5次環境基本計画(素案)、苫小牧市第2期ゼロカーボン推進計画(素案)について市民から意見を募集しています (2026年12月23日 環境衛生部ゼロカーボン推進室) 【重要】不正アクセスによるメールアドレス漏洩のおそれについて(続報) (2026年12月22日 市民生活部窓口サービス課) 苫小牧市津波避難計画の改定(素案)について (2026年12月22日 市民生活部危機管理室) 令和9年苫小牧市消防出初式について (2026年12月18日 消防本部総務課) 2027年度版「苫小牧市子育てガイドブック」の発行について (2026年12月18日 こども未来部幼保施設課) 苫小牧市国民健康保険 第3期データヘルス計画 第4期特定健康診査等実施計画 中間評価(案)について市民からの意見を募集しています (2026年12月24日 市民生活部保険年金課) 苫小牧市第5次環境基本計画(素案)、苫小牧市第2期ゼロカーボン推進計画(素案)について市民から意見を募集しています (2026年12月23日 環境衛生部ゼロカーボン推進室) 苫小牧市津波避難計画の改定(素案)について (2026年12月22日 市民生活部危機管理室) 歯科衛生士(任期付職員)の募集について (2026年12月21日 苫小牧市立病院) 令和8年度苫小牧市沼ノ端クリーンセンターごみピット放水銃一斉開放弁取替修理の事後審査型一般競争入札 (2026年12月18日 環境衛生部ゼロごみ推進室廃棄物処理課) 苫小牧市高齢者保健福祉計画・第10期介護保険事業計画・認知症施策推進計画(素案)について (2026年12月18日 健康福祉部保健医療介護推進室介護福祉課) 第3次苫小牧市食育推進計画(素案)について市民からの意見を募集しています (2026年12月18日 健康福祉部保健医療介護推進室健康づくり課) (仮称)苫小牧市こども計画(素案)について市民からの意見を募集しています (2026年12月18日 こども未来部こども政策課) 苫小牧市犯罪被害者等支援条例(素案)について (2026年12月18日 市民生活部地域活動支援室) 第1期苫小牧市障がい福祉プラン(素案)について (2026年12月18日 健康福祉部障がい福祉課) 広報とまこまい 令和9年1月号 広報とまこまいを見る 便利な情報 電子申請・申請書ダウンロード 暮らしのガイド 例規集 職員採用情報 オープンデータ リンク集 苫小牧市の人口と世帯数 人口:162,826人 男性:80,102人 女性:82,724人 世帯:91,822世帯 (外国人を含む) 令和8年11月末現在 統計情報 組織・公共施設など 各課のページなど フロアガイド 公共施設 市議会 まちづくり 市民参加 市民の声、あなたの街でミーティングなど 市長公約の取組状況 まちのできごと 苫小牧アートフェスティバル、美術博物館祭、苫小牧音楽祭 2026年7月25日 苫小牧アートフェスティバル、美術博物館祭、苫小牧音楽祭が開催されました。 誰でも気軽に... 全文を読む 過去のまちのできごと一覧を見る",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13284,7 +13291,7 @@
     "dentsuCategoryLabels": [],
     "dentsuSignals": [
       "広報",
-      "動画",
+      "戦略",
       "除外:廃棄物"
     ],
     "classificationVersion": 2,
@@ -13417,7 +13424,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/shisei/ict/DXldr2026_propo.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/shisei/ict/DXldr2026_propo.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13512,7 +13519,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070400/00070419/04_hyoka.pdf",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/files/00070400/00070419/04_hyoka.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13570,7 +13577,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/koho/",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/shisei/koho/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13619,7 +13626,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-017.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-017.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13680,7 +13687,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020835/ippannkyousou_yousiki_02-r.doc",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020835/ippannkyousou_yousiki_02-r.doc",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13729,7 +13736,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-016.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-016.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13778,7 +13785,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-018.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-018.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13827,7 +13834,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-019.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-019.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13876,7 +13883,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-020.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-020.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13925,7 +13932,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-021.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-021.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -13974,7 +13981,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-022.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020300/00020399/r08-074-022.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14023,7 +14030,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0023.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0023.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14072,7 +14079,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0024.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0024.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14121,7 +14128,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0025.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0025.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14170,7 +14177,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0026.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020500/00020561/r08-081-0026.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14219,7 +14226,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14268,7 +14275,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R071006.html",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R071006.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14350,7 +14357,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R071020.html",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R071020.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14441,7 +14448,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020600/00020638/r08-087-0027.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020600/00020638/r08-087-0027.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14490,7 +14497,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R080420.html",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R080420.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14585,7 +14592,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R080518.html",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/R080518.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14765,7 +14772,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020835/r08-107-0028.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020835/r08-107-0028.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14814,7 +14821,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14912,12 +14919,12 @@
     "municipality": "稚内市",
     "organization": "稚内市",
     "title": "北海道稚内市",
-    "summary": "一時停止 キーワード検索 ページID検索 検索の仕方 注目のキーワード 議会 ふるさと納税 入札 yafuu 広報 福祉灯油 人口 ファイターズ 介護 助成金 組織から探す サイトマップから探す ここから本文です。 よく利用される情報 手続き・便利な情報 くらしの情報 手続きオンライン申請 住民票等のコンビニ交付 申請書ダウンロード 市立病院外来診療 ごみ・リサイクル 事業者の方 もしものときは 緊急時連絡先 市立稚内病院 避難所・避難場所・津波避難ビル 防災情報メールサービス 施設案内 交通案内 妊娠・出産 子育て 就学・学校 就職・退職 高齢・障がい・介護 引っ越し・住まい おくやみ マイナンバー 暮らしの便利帳 よくあるご質問 ピックアップ 一時停止 お知らせ 更新情報 お知らせ 入札情報 イベント情報 2026年12月18日 初開催!【第1回全国人間犬ぞり大会】参加者募集中!! 2026年12月18日 道路占用許可申請について 2026年12月16日 令和8年度入札結果 2026年12月15日 令和8年度第2回わっかない歩こう会を開催します! 2026年12月14日 冬期通行止め 2026年12月14日 令和8年度 認知症サポーター養成講座のお知らせ 2026年12月14日 指定管理者の募集に関する情報 2026年12月14日 稚内市職員を募集します 2026年12月11日 社会資本総合整備計画の公表 2026年12月11日 マイナンバー休日窓口をご利用ください! 更新情報一覧 案内 市税等がPC・スマホでも納められます 案内 住民票・印鑑証明書はコンビニ交付が便利です! 案内 転出届は便利なオンライン申請をご利用ください! 案内 令和8(2026)年度 ごみ収集カレンダーを掲載しました 案内 【注意喚起】デジタル庁を装った詐欺メールにご注意ください! 案内 公園内道路の通行止めについて 案内 昔の広報紙「稚内(わっかない)」を探しています! 案内 【動画】ごみと資源物の出し方について 案内 ひきこもり専用相談窓口を開設しています お知らせ一覧 2026年12月16日 令和8年度入札結果 2026年11月30日 令和8年11月30日告示 業務委託条件付一般競争入札 2026年11月24日 令和9・10年度工事・設計及び令和9年度(中間年)物品・業務委託競争入札参加資格審査申請について 2026年11月9日 過去の工事入札公告 2026年11月9日 令和8年11月9日告示 建設工事条件付一般競争入札 2026年11月9日 令和8年11月9日告示 業務委託条件付一般競争入札 2026年10月5日 令和8年10月5日告示 建設工事条件付一般競争入札 2026年10月5日 令和8年10月5日告示 業務委託条件付一般競争入札 2026年9月14日 令和8年9月14日告示 建設工事条件付一般競争入札 2026年8月24日 令和8年8月24日告示 建設工事条件付一般競争入札 12月22日 1歳児健康相談 12月22日 乳児健康相談 1月24日 マイナンバーカード休日窓口 1月30日 氷上スタッドレス体験走行会2027 2月14日 マイナンバーカード休日窓口 フォトトピックス 2026年12月16日 国際交流員のフオンさん、ヌラさんが南小学校に訪問しました。 2026年12月8日 国際交流員のフオンさん、ヌラさんが養護学校に訪問しました。 2026年12月6日 自慢の歌を披露 名士カラオケ歌謡祭 2026年12月5日 インドネシアの味を市民に 地域食堂ふらっとで多文化体験 2026年12月5日 今までありがとう 私たちの母校 一時停止 フォトトピックス一覧 最北のまち 稚内 稚内市は宗谷海峡をはさんで東はオホーツク海、西は日本海に面し、 利尻礼文サロベツ国立公園をはじめとする豊かな自然が広がります。 稚内市の概要 市長の部屋 稚内市議会 職員採用情報 稚内市の組織 庁舎案内 稚内市の計画・統計 稚内市の条例・規則 パブリックコメント 市へのご意見 人口と世帯数 (2026年11月末現在) 人口 28,828人 男性 14,272人 女性 14,556人 世帯数 16,574 行ってみたい 最北端の地 北緯45度31分22秒、宗谷岬は日本のてっ",
+    "summary": "一時停止 キーワード検索 ページID検索 検索の仕方 注目のキーワード 議会 ふるさと納税 入札 yafuu 広報 助成金 福祉灯油 ファイターズ 介護 人口 組織から探す サイトマップから探す ここから本文です。 よく利用される情報 手続き・便利な情報 くらしの情報 手続きオンライン申請 住民票等のコンビニ交付 申請書ダウンロード 市立病院外来診療 ごみ・リサイクル 事業者の方 もしものときは 緊急時連絡先 市立稚内病院 避難所・避難場所・津波避難ビル 防災情報メールサービス 施設案内 交通案内 妊娠・出産 子育て 就学・学校 就職・退職 高齢・障がい・介護 引っ越し・住まい おくやみ マイナンバー 暮らしの便利帳 よくあるご質問 ピックアップ 一時停止 お知らせ 更新情報 お知らせ 入札情報 イベント情報 2026年12月24日 水道凍結にご注意ください! 2026年12月24日 「働くみんなの交流会」 参加者を募集します。 2026年12月24日 令和8年度入札結果 2026年12月23日 社会資本総合整備計画の公表 2026年12月22日 北海道産牛乳乳製品の消費拡大のお願い 2026年12月22日 稚内高校科学部員と水族館飼育員を講師に招き、「生分解性プラスチック」についてや、魚の体について学ぶ教室を開催しました! 2026年12月18日 初開催!【第1回全国人間犬ぞり大会】参加者募集中!! 2026年12月18日 道路占用許可申請について 2026年12月18日 灯油に関する支援制度のお知らせ 2026年12月15日 令和8年度第2回わっかない歩こう会を開催します! 更新情報一覧 案内 市税等がPC・スマホでも納められます 案内 住民票・印鑑証明書はコンビニ交付が便利です! 案内 転出届は便利なオンライン申請をご利用ください! 案内 令和8(2026)年度 ごみ収集カレンダーを掲載しました 案内 【注意喚起】デジタル庁を装った詐欺メールにご注意ください! 案内 公園内道路の通行止めについて 案内 昔の広報紙「稚内(わっかない)」を探しています! 案内 【動画】ごみと資源物の出し方について 案内 ひきこもり専用相談窓口を開設しています お知らせ一覧 2026年12月24日 令和8年度入札結果 2026年11月30日 令和8年11月30日告示 業務委託条件付一般競争入札 2026年11月24日 令和9・10年度工事・設計及び令和9年度(中間年)物品・業務委託競争入札参加資格審査申請について 2026年11月9日 過去の工事入札公告 2026年11月9日 令和8年11月9日告示 建設工事条件付一般競争入札 2026年11月9日 令和8年11月9日告示 業務委託条件付一般競争入札 2026年10月5日 令和8年10月5日告示 建設工事条件付一般競争入札 2026年10月5日 令和8年10月5日告示 業務委託条件付一般競争入札 2026年9月14日 令和8年9月14日告示 建設工事条件付一般競争入札 2026年8月24日 令和8年8月24日告示 建設工事条件付一般競争入札 1月1日 初日の出inてっぺん 1月7日 消防合同出初式 1月8日 1歳6か月児健診 1月8日 3歳児健診 1月10日 二十歳の集い フォトトピックス 2026年12月22日 ひかり幼稚園にサンタさんがプレゼントを届けに来ました! 2026年12月16日 国際交流員のフオンさん、ヌラさんが南小学校に訪問しました。 2026年12月8日 国際交流員のフオンさん、ヌラさんが養護学校に訪問しました。 2026年12月6日 自慢の歌を披露 名士カラオケ歌謡祭 2026年12月5日 インドネシアの味を市民に 地域食堂ふらっとで多文化体験 一時停止 フォトトピックス一覧 最北のまち 稚内 稚内市は宗谷海峡をはさんで東はオホーツク海、西は日本海に面し、 利尻礼文サロベツ国立公園をはじめとする豊かな自然が広がります。 稚内市の概要 市長の部屋 稚内市議会 職員採用情報 稚内市の組織 庁舎案内 稚内市の計画・統計 稚内市の条例・規則 パブリックコメント 市へのご意見 人口と世帯数 (2026年11月末現在) 人口 28,828人 男性 14,272人 女性 14,556人 世帯数 ",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -14947,7 +14954,8 @@
       2025,
       2024,
       2023
-    ]
+    ],
+    "presentationDate": "2026-12-16"
   },
   {
     "dedupeKey": "d4c8eb429a22600a48e54b7c514560f98304a4bd82092417522d73130acf6fca",
@@ -15228,6 +15236,10 @@
       {
         "sourceSystem": "municipality_direct",
         "url": "https://www.city.wakkanai.hokkaido.jp/files/00020100/00020175/r08-gyoumukekka-0630.pdf"
+      },
+      {
+        "sourceSystem": "municipality_direct",
+        "url": "https://www.city.wakkanai.hokkaido.jp/files/00020100/00020175/r08-gyoumukekka-0421.pdf"
       }
     ],
     "id": "direct-38488f6d393285d24f5297f3",
@@ -15242,7 +15254,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020100/00020175/r08-gyoumukekka-0630.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020100/00020175/r08-gyoumukekka-0630.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15254,7 +15266,7 @@
     "dentsuSignals": [],
     "classificationVersion": 2,
     "attachments": [],
-    "sourceCount": 7,
+    "sourceCount": 8,
     "pastAwards": [],
     "vendorHistory": [],
     "historyStatus": "new_estimated",
@@ -15301,7 +15313,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20221003151852.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20221003151852.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15360,7 +15372,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20221003152016.docx",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20221003152016.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15419,7 +15431,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20221003152038.docx",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20221003152038.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15478,7 +15490,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20260227165522.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/20260227165522.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15537,7 +15549,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/ippannkyousou_yousiki_01_tenpu-r.doc",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/ippannkyousou_yousiki_01_tenpu-r.doc",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15596,7 +15608,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/r08-106-all.pdf",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/files/00020800/00020842/r08-106-all.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15909,7 +15921,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/0/_/_________________________________.pdf",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/0/_/_________________________________.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -15949,12 +15961,12 @@
     "municipality": "赤平市",
     "organization": "赤平市",
     "title": "北海道赤平市",
-    "summary": "ピックアップ 子育て支援 特設サイトへ ふるさと納税 移住定住支援 特設サイトへ 赤平市職員募集 募集職種一覧 大規模に土地を購入したときは? 検診(健診)のお知らせ お知らせ Information 新着情報 注目情報 イベント 入札情報 2026年12月17日 令和9・10年度競争入札参加資格審査申請の受付について 2026年12月15日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 2026年12月14日 赤平市議会 第4回定例会閉会のお知らせ 2026年12月11日 赤平市の降雪・積雪情報について RSS 記事一覧 2026年12月15日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 2026年12月14日 赤平市議会 第4回定例会閉会のお知らせ 2026年12月1日 市長交際費 2026年11月30日 年末年始の水道凍結トラブルについて RSS 注目情報一覧 2026年6月25日 第55回あかびら火まつりの開催について 2026年4月6日 「あかびらまちづくりフォトコンテスト2026」を開催いたします! 2026年4月2日 【入場無料】あかびら春らんまんフェスタ2026の開催について 2025年5月19日 認知症講演会開催のお知らせ 2025年5月7日 まちに赤黒を増やしましょう! 2025年3月31日 JRヘルシーウォーキング2025の開催について RSS イベント情報一覧 2026年12月17日 令和9・10年度競争入札参加資格審査申請の受付について 2026年10月8日 令和8年度赤平市入札に係る落札業者の公表について 2026年9月11日 【上下水道】令和8年度上下水道施設工事等に関する入札結果情報 2026年8月21日 一般競争入札(旧茂尻小学校校長住宅・旧豊里小学校校長住宅)の入札(中止)公告について 2026年7月7日 交通安全施設整備工事(市道のセンターライン引き工事)の入札(中止)公告について 2026年4月7日 赤平市財務・人事給与関連システム整備業務に係る公募型プロポーザルの実施について RSS 入札情報一覧 いざという時のために For Emergency 防災マップ 災害時の情報発信 緊急時連絡先一覧 安全・防災 生活情報 Life Information 健康生活カレンダー 休日当番医療機関 ごみ分別辞典 ライフイベントから探す Search 妊娠・出産 子育て・教育 就職・離職 健康・医療 引越し・住まい 結婚・離婚 福祉・介護 ご不幸 赤平市について イベントカレンダー 赤平市の魅力 広報あかびら 市長の部屋 赤平市議会 申請書ダウンロード 人口と世帯数 2026年11月30日現在 総数: 7,925人 男: 3,598人 女: 4,327人 世帯数: 5,006世帯 人口と世帯数一覧へ 施設紹介 あかびら市立病院 交流センターみらい 東公民館 赤平市炭鉱遺産ガイダンス施設 施設一覧へ 関連リンク Link 広告 広告掲載について",
+    "summary": "ピックアップ 子育て支援 特設サイトへ ふるさと納税 移住定住支援 特設サイトへ 赤平市職員募集 募集職種一覧 大規模に土地を購入したときは? 検診(健診)のお知らせ お知らせ Information 新着情報 注目情報 イベント 入札情報 2026年12月24日 水道施設の耐震性能、耐震性の向上に関する取組みについて 2026年12月21日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月21日 赤平市の降雪・積雪情報について 2026年12月17日 令和9・10年度競争入札参加資格審査申請の受付について 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 RSS 記事一覧 2026年12月21日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 2026年12月14日 赤平市議会 第4回定例会閉会のお知らせ 2026年12月1日 市長交際費 2026年11月30日 年末年始の水道凍結トラブルについて RSS 注目情報一覧 2026年6月25日 第55回あかびら火まつりの開催について 2026年4月6日 「あかびらまちづくりフォトコンテスト2026」を開催いたします! 2026年4月2日 【入場無料】あかびら春らんまんフェスタ2026の開催について 2025年5月19日 認知症講演会開催のお知らせ 2025年5月7日 まちに赤黒を増やしましょう! 2025年3月31日 JRヘルシーウォーキング2025の開催について RSS イベント情報一覧 2026年12月17日 令和9・10年度競争入札参加資格審査申請の受付について 2026年10月8日 令和8年度赤平市入札に係る落札業者の公表について 2026年9月11日 【上下水道】令和8年度上下水道施設工事等に関する入札結果情報 2026年8月21日 一般競争入札(旧茂尻小学校校長住宅・旧豊里小学校校長住宅)の入札(中止)公告について 2026年7月7日 交通安全施設整備工事(市道のセンターライン引き工事)の入札(中止)公告について 2026年4月7日 赤平市財務・人事給与関連システム整備業務に係る公募型プロポーザルの実施について RSS 入札情報一覧 いざという時のために For Emergency 防災マップ 災害時の情報発信 緊急時連絡先一覧 安全・防災 生活情報 Life Information 健康生活カレンダー 休日当番医療機関 ごみ分別辞典 ライフイベントから探す Search 妊娠・出産 子育て・教育 就職・離職 健康・医療 引越し・住まい 結婚・離婚 福祉・介護 ご不幸 赤平市について イベントカレンダー 赤平市の魅力 広報あかびら 市長の部屋 赤平市議会 申請書ダウンロード 人口と世帯数 2026年11月30日現在 総数: 7,925人 男: 3,598人 女: 4,327人 世帯数: 5,006世帯 人口と世帯数一覧へ 施設紹介 あかびら市立病院 交流センターみらい 東公民館 赤平市炭鉱遺産ガイダンス施設 施設一覧へ 関連リンク Link 広告 広告掲載について",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
@@ -16002,12 +16014,12 @@
     "municipality": "赤平市",
     "organization": "赤平市",
     "title": "注目情報 -  北海道赤平市",
-    "summary": "トップ › 注目情報 2026年12月15日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 2026年12月14日 赤平市議会 第4回定例会閉会のお知らせ 2026年12月1日 市長交際費 2026年11月30日 年末年始の水道凍結トラブルについて 2026年11月1日 保育所入所について 2026年11月1日 赤平市議会 かわら版 2026年10月30日 ヒグマの目撃情報 2026年10月22日 【交通規制】通行止め(道道赤平歌志内線)のお知らせ 2026年10月16日 赤平市議会 議会報告と意見交換会 2026年10月1日 【募集停止中】令和8年度の赤平市地域おこし協力隊インターンの募集について 2026年9月11日 【感染症】ヘルパンギーナ警報が発令されています! 2026年9月11日 【上下水道】令和8年度上下水道施設工事等に関する入札結果情報 2026年8月10日 議場開放事業 2026年7月17日 【感染症】水痘(みずぼうそう)警報が発令されています 2026年7月3日 令和8年度赤平市農業再生協議会水田収益力強化ビジョンの公表について 2026年6月25日 第55回あかびら火まつりの開催について 2026年6月8日 赤平市指定ごみ袋の購入に関するお願い 2026年6月4日 ヒグマにご注意下さい",
+    "summary": "トップ › 注目情報 2026年12月21日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 2026年12月14日 赤平市議会 第4回定例会閉会のお知らせ 2026年12月1日 市長交際費 2026年11月30日 年末年始の水道凍結トラブルについて 2026年11月1日 保育所入所について 2026年11月1日 赤平市議会 かわら版 2026年10月30日 ヒグマの目撃情報 2026年10月22日 【交通規制】通行止め(道道赤平歌志内線)のお知らせ 2026年10月16日 赤平市議会 議会報告と意見交換会 2026年10月1日 【募集停止中】令和8年度の赤平市地域おこし協力隊インターンの募集について 2026年9月11日 【感染症】ヘルパンギーナ警報が発令されています! 2026年9月11日 【上下水道】令和8年度上下水道施設工事等に関する入札結果情報 2026年8月10日 議場開放事業 2026年7月17日 【感染症】水痘(みずぼうそう)警報が発令されています 2026年7月3日 令和8年度赤平市農業再生協議会水田収益力強化ビジョンの公表について 2026年6月25日 第55回あかびら火まつりの開催について 2026年6月8日 赤平市指定ごみ袋の購入に関するお願い 2026年6月4日 ヒグマにご注意下さい",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/attention/",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/attention/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -16045,12 +16057,12 @@
     "municipality": "赤平市",
     "organization": "赤平市",
     "title": "記事 -  北海道赤平市",
-    "summary": "トップ › 記事 2026年12月17日 令和9・10年度競争入札参加資格審査申請の受付について 2026年12月15日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 2026年12月14日 赤平市議会 第4回定例会閉会のお知らせ 2026年12月11日 赤平市の降雪・積雪情報について 2026年12月7日 あかびらガンバレ応援基金(寄附状況) 2026年12月4日 高度無線環境整備推進事業の事後評価(再評価)の公表について 2026年12月3日 子育て支援センター 2026年12月3日 赤平市議会 令和8年度議長交際費 2026年12月3日 【人口】令和8年度年齢別人口 2026年12月1日 市長交際費 2026年12月1日 広報あかびら 2026年12月1日 休日当番医療機関 2026年12月1日 健康生活カレンダー 2026年12月1日 水道事業の現状と今後の見通しについて 2026年12月1日 広報あかびら令和8年12月号 2026年12月1日 令和9年赤平市二十歳を祝う会の開催について 2026年12月1日 市営住宅入居者の募集と申込について 2026年12月1日 赤平市パートナーシップ・ファミリーシップ宣誓制度について",
+    "summary": "トップ › 記事 2026年12月24日 水道施設の耐震性能、耐震性の向上に関する取組みについて 2026年12月21日 令和8年度赤平市会計年度任用職員募集のお知らせ 2026年12月21日 赤平市の降雪・積雪情報について 2026年12月17日 令和9・10年度競争入札参加資格審査申請の受付について 2026年12月14日 オールあかびら!たすけ愛商品券について(2月開始!) 2026年12月14日 赤平市議会 議決結果及び賛否の公表 2026年12月14日 赤平市議会 第4回定例会閉会のお知らせ 2026年12月7日 あかびらガンバレ応援基金(寄附状況) 2026年12月4日 高度無線環境整備推進事業の事後評価(再評価)の公表について 2026年12月3日 子育て支援センター 2026年12月3日 赤平市議会 令和8年度議長交際費 2026年12月3日 【人口】令和8年度年齢別人口 2026年12月1日 市長交際費 2026年12月1日 広報あかびら 2026年12月1日 休日当番医療機関 2026年12月1日 健康生活カレンダー 2026年12月1日 水道事業の現状と今後の見通しについて 2026年12月1日 広報あかびら令和8年12月号 2026年12月1日 令和9年赤平市二十歳を祝う会の開催について 2026年12月1日 市営住宅入居者の募集と申込について",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/docs/",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/docs/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -16095,7 +16107,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/1/_/_______________________.pdf",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/1/_/_______________________.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -16138,7 +16150,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/2/_/________________________.pdf",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/2/_/________________________.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告",
@@ -16200,7 +16212,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/4/_/__1____________.doc",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/4/_/__1____________.doc",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -16243,7 +16255,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/5/_/__2______.docx",
     "officialSourceUrl": "https://www.city.akabira.hokkaido.jp/fs/1/1/7/5/9/5/_/__2______.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -32790,12 +32802,12 @@
     "municipality": "深浦町",
     "organization": "深浦町",
     "title": "深浦町議会 | 深浦町",
-    "summary": "新着情報 2026.12.08 令和8年12月深浦町議会第148回定例会 ( 議会事務局 ) 2026.12.08 定例会・臨時会 ( 議会事務局 ) 2026.12.08 ふかうら議会だより 第87号 ( 議会事務局 ) 2026.12.03 令和8年9月深浦町議会第146回定例会 ( 議会事務局 ) 2026.11.06 第147回臨時会(令和8年10月29日) ( 議会事務局 ) 2026.11.06 令和8年10月深浦町議会第147回臨時会 ( 議会事務局 ) 2026.10.08 ふかうら議会だより 第78号 ( 議会事務局 ) 2026.10.08 ふかうら議会だより 第77号 ( 議会事務局 ) 2026.10.08 ふかうら議会だより 第76号 ( 議会事務局 ) 2026.10.08 ふかうら議会だより 第75号 ( 議会事務局 ) 一覧へ 議会の概要 定例会・臨時会 議会広報 議会動画配信 傍聴と請願・陳情 分野から探す 議会の概要 定例会・臨時会 議会広報 議会動画配信 傍聴と請願・陳情 注目コンテンツ 町長の部屋 深浦町議会 ふるさと納税 移住・定住 例規集 アクセス",
+    "summary": "新着情報 2026.12.23 請願・陳情 ( 議会事務局 ) 2026.12.23 令和8年12月第148回定例会(令和8年12月7日)一般質問 八木議員 ( 議会事務局 ) 2026.12.23 令和8年12月第148回定例会(令和8年12月7日)一般質問 今議員 ( 議会事務局 ) 2026.12.23 令和8年12月第148回定例会(令和8年12月7日)一般質問 大髙議員 ( 議会事務局 ) 2026.12.23 令和8年12月第148回定例会(令和8年12月4日)開会・提案理由の説明 ( 議会事務局 ) 2026.12.23 令和8年12月第148回定例会(令和8年12月8日)採決・閉会 ( 議会事務局 ) 2026.12.08 令和8年12月深浦町議会第148回定例会 ( 議会事務局 ) 2026.12.08 定例会・臨時会 ( 議会事務局 ) 2026.12.08 ふかうら議会だより 第87号 ( 議会事務局 ) 2026.12.03 令和8年9月深浦町議会第146回定例会 ( 議会事務局 ) 一覧へ 議会の概要 定例会・臨時会 議会広報 議会動画配信 傍聴と請願・陳情 分野から探す 議会の概要 定例会・臨時会 議会広報 議会動画配信 傍聴と請願・陳情 注目コンテンツ 町長の部屋 深浦町議会 ふるさと納税 移住・定住 例規集 アクセス",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.fukaura.lg.jp/category/bunya/gikai/",
     "officialSourceUrl": "https://www.town.fukaura.lg.jp/category/bunya/gikai/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -32845,7 +32857,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.fukaura.lg.jp/category/bunya/kaigo_fukushi/",
     "officialSourceUrl": "https://www.town.fukaura.lg.jp/category/bunya/kaigo_fukushi/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -32894,7 +32906,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.fukaura.lg.jp/category/event/",
     "officialSourceUrl": "https://www.town.fukaura.lg.jp/category/event/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "イベント"
@@ -32947,7 +32959,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.fukaura.lg.jp/doc/2019082100100/",
     "officialSourceUrl": "https://www.town.fukaura.lg.jp/doc/2019082100100/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
@@ -82583,7 +82595,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/jisshiyouryou.pdf",
     "officialSourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/jisshiyouryou.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -82628,7 +82640,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/shiyou.pdf",
     "officialSourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/shiyou.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -82671,7 +82683,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/youshiki4.docx",
     "officialSourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/youshiki4.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -82716,7 +82728,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/youshiki5.docx",
     "officialSourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/youshiki5.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -82761,7 +82773,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/kaitou.pdf",
     "officialSourceUrl": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/067/367/kaitou.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -82980,7 +82992,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.zushi.kanagawa.jp/jigyosha/nyusatsu/1004803/index.html",
     "officialSourceUrl": "https://www.city.zushi.kanagawa.jp/jigyosha/nyusatsu/1004803/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -83031,7 +83043,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.zama.kanagawa.jp/sangyo/keiyaku/proposal/index.html",
     "officialSourceUrl": "https://www.city.zama.kanagawa.jp/sangyo/keiyaku/proposal/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
@@ -83568,7 +83580,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/slide/index.html",
     "officialSourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/slide/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -83618,7 +83630,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/index.html",
     "officialSourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -83663,13 +83675,13 @@
     "municipality": "新潟市",
     "organization": "新潟市",
     "title": "令和8年政府調達（WTO）契約に係る一般競争入札公告",
-    "summary": "令和8年政府調達(WTO)契約に係る一般競争入札公告 最終更新日:2026年10月16日 ここでは、政府調達(WTO)契約に係る一般競争入札公告を掲出しています。 掲出対象業務は、物品の購入・修理・リース・レンタル、製造の請負、業務委託です(建設工事・建設コンサルタント及び水道局・市民病院の案件は除く)。 なお、新潟市が発注する物品等又は特定役務に係る政府調達(WTO)契約案件の入札に参加を希望される方で、新潟市の競争入札参加資格者名簿に登録がない場合は、政府調達(WTO)契約に係る入札参加資格審査申請を行い、競争入札参加資格者名簿へ登載される必要があります。該当する方は、下記リンク先より申請手続をお願いします。 政府調達(WTO)契約に係る入札参加資格審査申請の受付 政府調達(WTO)契約に係る一般競争入札公告 電子入札システムによる入札参加申請及び入札書の提出については、物品電子入札システムポータルサイトをご確認ください。 物品電子入札システムポータルサイト 公告一覧 公告年月日 公告番号 件名 質疑回答 落札公告 令和8年10月16日 新潟市契約公告第71号(PDF:188KB) 消防ポンプ付救助工作車(工作車II型級)(PDF:3,430KB) 様式集(ファイル:245KB) 令和8年10月16日 新潟市契約公告第70号(PDF:188KB) 消防ポンプ自動車(CD-I型)(下所P)(PDF:3,352KB) 様式集(ファイル:245KB) 令和8年10月9日 新潟市契約公告第69号(PDF:226KB) 新潟市清掃手数料・ごみ指定袋管理システム再構築業務(PDF:1,546KB) 様式集(ファイル:245KB) 令和8年10月9日 新潟市契約公告第68号(PDF:152KB) 窓口用ノートパソコン(PDF:1,538KB) 様式集(ファイル:272KB) 令和8年9月25日 新潟市契約公告第67号(PDF:175KB) 新潟市申告支援システム用ソフトウェア賃貸借(PDF:524KB) 様式集(ファイル:118KB) 令和8年10月15日(PDF:123KB) 令和8年9月16日 新潟市契約公告第65号(PDF:172KB) 新潟市中央卸売市場電話交換設備更新業務(PDF:3,523KB) 様式集(ファイル:119KB) 令和8年10月2日(PDF:84KB) 令和8年9月9日 新潟市契約公告第63号(PDF:150KB) 新潟市次期教育ネットワーク基盤構築業務(PDF:1,967KB) 様式集(ファイル:132KB) 令和8年10月13日(PDF:72KB) 令和8年8月27日 新潟市契約公告第60号(PDF:107KB) Microsoft 365 関連各種ライセンス(PDF:865KB) 様式集(ファイル:80KB) 令和8年9月16日(PDF:191KB) 令和8年8月21日 - 第三者保有モデルによる太陽光発電事業に基づく市有施設への電力受給(新潟市舞平清掃センターほか3施設) - 新潟市契約公告第58号(PDF:94KB) 令和8年8月14日 - 新潟市市民税オンラインシステム令和9年当初賦課に向けた追加機能改修業務 - 新潟市契約公告第57号(PDF:89KB) 令和8年7月24日 新潟市契約公告第55号(PDF:182KB) 新潟県後期高齢者医療広域連合システム窓口端末機器等賃貸借及び保守業務(PDF:512KB) 様式集(ファイル:141KB) 令和8年8月13日(PDF:141KB) 新潟市契約公告第64号(PDF:91KB) 令和8年6月26日 新潟市契約公告第52号(PDF:218KB) 情報系パソコン 499台(PDF:1,198KB) 様式集(ファイル:89KB) 令和8年7月13日(PDF:317KB) 新潟市契約公告第59号(PDF:84KB) 令和8年6月8日 - 新潟市保健所情報システム地方公共団体情報システム標準化対応(令和8年度)業務 - 新潟市契約公告第46号(PDF:88KB) 令和8年6月5日 新潟市契約公告第47号(PDF:191KB) 災害備蓄物資「蓄電池およびソーラーパネル」(PDF:3,656KB) 様式集(ファイル:89KB) - 新潟市契約公告第56号(PDF:85KB",
+    "summary": "令和8年政府調達(WTO)契約に係る一般競争入札公告 最終更新日:2026年12月23日 ここでは、政府調達(WTO)契約に係る一般競争入札公告を掲出しています。 掲出対象業務は、物品の購入・修理・リース・レンタル、製造の請負、業務委託です(建設工事・建設コンサルタント及び水道局・市民病院の案件は除く)。 なお、新潟市が発注する物品等又は特定役務に係る政府調達(WTO)契約案件の入札に参加を希望される方で、新潟市の競争入札参加資格者名簿に登録がない場合は、政府調達(WTO)契約に係る入札参加資格審査申請を行い、競争入札参加資格者名簿へ登載される必要があります。該当する方は、下記リンク先より申請手続をお願いします。 政府調達(WTO)契約に係る入札参加資格審査申請の受付 政府調達(WTO)契約に係る一般競争入札公告 電子入札システムによる入札参加申請及び入札書の提出については、物品電子入札システムポータルサイトをご確認ください。 物品電子入札システムポータルサイト 公告一覧 公告年月日 公告番号 件名 質疑回答 落札公告 令和8年12月23日 新潟市契約公告第82号(PDF:174KB) 新潟市文書管理システムソフトウェア賃貸借及び保守業務(PDF:7,122KB) 様式集(ファイル:98KB) 令和8年12月23日 新潟市契約公告第80号(PDF:175KB) 新潟市財務会計システムソフトウェア賃貸借及び保守業務(PDF:9,407KB) 様式集(ファイル:96KB) 令和8年11月18日 - 新潟市後期高齢者システムパッケージ導入業務 - 新潟市契約公告第75号(PDF:88KB) 令和8年10月16日 新潟市契約公告第71号(PDF:188KB) 消防ポンプ付救助工作車(工作車II型級)(PDF:3,430KB) 様式集(ファイル:245KB) 新潟市契約公告第79号(PDF:85KB) 令和8年10月16日 新潟市契約公告第70号(PDF:188KB) 消防ポンプ自動車(CD-I型)(下所P)(PDF:3,352KB) 様式集(ファイル:245KB) 新潟市契約公告第78号(PDF:85KB) 令和8年10月9日 新潟市契約公告第69号(PDF:226KB) 新潟市清掃手数料・ごみ指定袋管理システム再構築業務(PDF:1,546KB) 様式集(ファイル:245KB) 令和8年11月2日(PDF:56KB) 令和8年10月9日 新潟市契約公告第68号(PDF:152KB) 窓口用ノートパソコン(PDF:1,538KB) 様式集(ファイル:272KB) 令和8年10月19日(PDF:268KB) 新潟市契約公告第76号(PDF:85KB) 令和8年9月25日 新潟市契約公告第67号(PDF:175KB) 新潟市申告支援システム用ソフトウェア賃貸借(PDF:524KB) 様式集(ファイル:118KB) 令和8年10月15日(PDF:123KB) 新潟市契約公告第74号(PDF:88KB) 令和8年9月16日 新潟市契約公告第65号(PDF:172KB) 新潟市中央卸売市場電話交換設備更新業務(PDF:3,523KB) 様式集(ファイル:119KB) 令和8年10月2日(PDF:84KB) 新潟市契約公告第73号(PDF:59KB) 令和8年9月9日 新潟市契約公告第63号(PDF:150KB) 新潟市次期教育ネットワーク基盤構築業務(PDF:1,967KB) 様式集(ファイル:132KB) 令和8年10月13日(PDF:72KB) 新潟市契約公告第77号(PDF:89KB) 令和8年8月27日 新潟市契約公告第60号(PDF:107KB) Microsoft 365 関連各種ライセンス(PDF:865KB) 様式集(ファイル:80KB) 令和8年9月16日(PDF:191KB) 新潟市契約公告第72号(PDF:87KB) 令和8年8月21日 - 第三者保有モデルによる太陽光発電事業に基づく市有施設への電力受給(新潟市舞平清掃センターほか3施設) - 新潟市契約公告第58号(PDF:94KB) 令和8年8月14日 - 新潟市市民税オンラインシステム令和9年当初賦課に向けた追加機能改修業務 - 新潟市契約公告第57号(PDF:89KB) ",
     "presentationDate": "2026-06-11",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.html",
     "officialSourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.html",
-    "lastChecked": "2026-10-17",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -83685,12 +83697,36 @@
     "classificationVersion": 2,
     "attachments": [
       {
+        "name": "新潟市契約公告第82号(PDF:174KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku82.pdf"
+      },
+      {
+        "name": "新潟市文書管理システムソフトウェア賃貸借及び保守業務(PDF:7,122KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-nyuusatusetumei82.pdf"
+      },
+      {
+        "name": "新潟市契約公告第80号(PDF:175KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku80.pdf"
+      },
+      {
+        "name": "新潟市財務会計システムソフトウェア賃貸借及び保守業務(PDF:9,407KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-nyuusatusetumei80.pdf"
+      },
+      {
+        "name": "新潟市契約公告第75号(PDF:88KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku75.pdf"
+      },
+      {
         "name": "新潟市契約公告第71号(PDF:188KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku71.pdf"
       },
       {
         "name": "消防ポンプ付救助工作車（工作車II型級）(PDF:3,430KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-nyuusatusetumei71.pdf"
+      },
+      {
+        "name": "新潟市契約公告第79号(PDF:85KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku79.pdf"
       },
       {
         "name": "新潟市契約公告第70号(PDF:188KB)",
@@ -83701,6 +83737,10 @@
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-nyuusatusetumei70.pdf"
       },
       {
+        "name": "新潟市契約公告第78号(PDF:85KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku78.pdf"
+      },
+      {
         "name": "新潟市契約公告第69号(PDF:226KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku69.pdf"
       },
@@ -83709,12 +83749,24 @@
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-nyuusatusetumei69.pdf"
       },
       {
+        "name": "令和8年11月2日(PDF:56KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-shitsugikaitou69.pdf"
+      },
+      {
         "name": "新潟市契約公告第68号(PDF:152KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku68.pdf"
       },
       {
         "name": "窓口用ノートパソコン(PDF:1,538KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-nyuusatusetumei68.pdf"
+      },
+      {
+        "name": "令和8年10月19日(PDF:268KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-shitsugikaitou68.pdf"
+      },
+      {
+        "name": "新潟市契約公告第76号(PDF:85KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku76.pdf"
       },
       {
         "name": "新潟市契約公告第67号(PDF:175KB)",
@@ -83729,6 +83781,10 @@
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-shitsugikaitou67.pdf"
       },
       {
+        "name": "新潟市契約公告第74号(PDF:88KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku74.pdf"
+      },
+      {
         "name": "新潟市契約公告第65号(PDF:172KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku65.pdf"
       },
@@ -83739,6 +83795,10 @@
       {
         "name": "令和8年10月2日(PDF:84KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-shitsugikaitou65.pdf"
+      },
+      {
+        "name": "新潟市契約公告第73号(PDF:59KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku73.pdf"
       },
       {
         "name": "新潟市契約公告第63号(PDF:150KB)",
@@ -83753,6 +83813,10 @@
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-shitsugikaitou63.pdf"
       },
       {
+        "name": "新潟市契約公告第77号(PDF:89KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku77.pdf"
+      },
+      {
         "name": "新潟市契約公告第60号(PDF:107KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku60.pdf"
       },
@@ -83763,6 +83827,10 @@
       {
         "name": "令和8年9月16日(PDF:191KB)",
         "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-shitsugikaitou60.pdf"
+      },
+      {
+        "name": "新潟市契約公告第72号(PDF:87KB)",
+        "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku72.pdf"
       },
       {
         "name": "新潟市契約公告第58号(PDF:94KB)",
@@ -84164,7 +84232,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/nyusatsu/nyusatsu/index.html",
     "officialSourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/nyusatsu/nyusatsu/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -84211,7 +84279,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.niigata.lg.jp/business/k_boshu/index.html",
     "officialSourceUrl": "https://www.city.niigata.lg.jp/business/k_boshu/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
@@ -84275,7 +84343,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/kyotsu/chingintyosa/index.html",
     "officialSourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/kyotsu/chingintyosa/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -84660,7 +84728,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r8ippankokoku.html",
     "officialSourceUrl": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r8ippankokoku.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -84712,7 +84780,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.ojiya.niigata.jp/form/detail.php?sec_sec1=4&inq=03&lif_id=87536",
     "officialSourceUrl": "https://www.city.ojiya.niigata.jp/form/detail.php?sec_sec1=4&inq=03&lif_id=87536",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -84759,7 +84827,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-saiteikakakuhenkou.html",
     "officialSourceUrl": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-saiteikakakuhenkou.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -84806,7 +84874,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.itoigawa.lg.jp/uploaded/life/27354_51129_misc.pdf",
     "officialSourceUrl": "https://www.city.itoigawa.lg.jp/uploaded/life/27354_51129_misc.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -84849,7 +84917,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.itoigawa.lg.jp/uploaded/life/27354_51139_misc.docx",
     "officialSourceUrl": "https://www.city.itoigawa.lg.jp/uploaded/life/27354_51139_misc.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -84902,7 +84970,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.itoigawa.lg.jp/form/detail.php?sec_sec1=39&lif_id=27614",
     "officialSourceUrl": "https://www.city.itoigawa.lg.jp/form/detail.php?sec_sec1=39&lif_id=27614",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -85293,7 +85361,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/284338.pdf",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/284338.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -85339,7 +85407,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/soshiki/keiyakukensa/puropo-gaidorain.html",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/soshiki/keiyakukensa/puropo-gaidorain.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -85391,7 +85459,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/284339.pdf",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/284339.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -85436,7 +85504,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/284340.docx",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/284340.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -85481,7 +85549,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/288699.pdf",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/uploaded/attachment/288699.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -85528,7 +85596,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/form/detail.php?sec_sec1=138&inq=02&lif_id=255119",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/form/detail.php?sec_sec1=138&inq=02&lif_id=255119",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -85574,7 +85642,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/life/4/",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/life/4/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "観光PR"
@@ -85627,7 +85695,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.joetsu.niigata.jp/site/bousai/",
     "officialSourceUrl": "https://www.city.joetsu.niigata.jp/site/bousai/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -89427,7 +89495,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.suzu.lg.jp/site/nyusatsu-keiyaku/23742.html",
     "officialSourceUrl": "https://www.city.suzu.lg.jp/site/nyusatsu-keiyaku/23742.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -89476,7 +89544,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.suzu.lg.jp/site/nyusatsu-keiyaku/21818.html",
     "officialSourceUrl": "https://www.city.suzu.lg.jp/site/nyusatsu-keiyaku/21818.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -89560,7 +89628,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.suzu.lg.jp/site/nyusatsu-keiyaku/23846.html",
     "officialSourceUrl": "https://www.city.suzu.lg.jp/site/nyusatsu-keiyaku/23846.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -89690,7 +89758,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.suzu.lg.jp/form/detail.php?sec_sec1=2&inq=05&lif_id=1676",
     "officialSourceUrl": "https://www.city.suzu.lg.jp/form/detail.php?sec_sec1=2&inq=05&lif_id=1676",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -164950,12 +165018,12 @@
     "municipality": "壱岐市",
     "organization": "壱岐市",
     "title": "入札公告",
-    "summary": "入札公告 ページID : 5572 業務委託 この記事に関するお問い合わせ先 財政課 契約管財班 〒811-5192 壱岐市郷ノ浦町本村触562番地 郷ノ浦庁舎3階 電話番号:0920-48-1114 ファックス:0920-47-4360 ​​​​​​​ メールフォームによるお問い合わせ",
+    "summary": "入札公告 ページID : 5572 物品 業務委託 8壱建築第5号 麦谷地区老朽危険家屋解体工事 この記事に関するお問い合わせ先 財政課 契約管財班 〒811-5192 壱岐市郷ノ浦町本村触562番地 郷ノ浦庁舎3階 電話番号:0920-48-1114 ファックス:0920-47-4360 ​​​​​​​ メールフォームによるお問い合わせ",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatsukoukoku/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatsukoukoku/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -165004,7 +165072,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/denshi/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/denshi/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -165053,7 +165121,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/koji_hatchu/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/koji_hatchu/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -165100,7 +165168,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatsu_shikaku/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatsu_shikaku/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -165197,7 +165265,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatukanshi1/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatukanshi1/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -165244,7 +165312,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/seido/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/seido/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -165293,7 +165361,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/youshikisyu/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/youshikisyu/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -170023,7 +170091,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.saiki.oita.jp/kiji0039474/index.html",
     "officialSourceUrl": "https://www.city.saiki.oita.jp/kiji0039474/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -170206,7 +170274,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.saiki.oita.jp/list00362.html",
     "officialSourceUrl": "https://www.city.saiki.oita.jp/list00362.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -170254,7 +170322,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.saiki.oita.jp/kiji0035644/index.html",
     "officialSourceUrl": "https://www.city.saiki.oita.jp/kiji0035644/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
@@ -170309,7 +170377,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.saiki.oita.jp/kiji0037612/index.html",
     "officialSourceUrl": "https://www.city.saiki.oita.jp/kiji0037612/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
@@ -176123,7 +176191,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/teiju/koutsukeikakupuropo.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/teiju/koutsukeikakupuropo.html",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -176216,7 +176284,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/sposhin/shisetsu/taiku/documents/syoumeikasiyuujigyou.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/sposhin/shisetsu/taiku/documents/syoumeikasiyuujigyou.html",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -176324,7 +176392,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/kouho/shisejoho/nyusatsu/koubo_proposal_kekka.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/kouho/shisejoho/nyusatsu/koubo_proposal_kekka.html",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告",
@@ -176729,7 +176797,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/korei/shiseizyouhou/tyouzyuhukushi/haisyokusa-bisu.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/korei/shiseizyouhou/tyouzyuhukushi/haisyokusa-bisu.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -177248,7 +177316,7 @@
         "url": "https://www.city.ichikikushikino.lg.jp/densan1/r5_prposal_deai_result.html"
       }
     ],
-    "id": "direct-1e23ac902e84cead24d6c95f",
+    "id": "direct-0fefdf6bbe7b96abcd74864e",
     "municipalityCode": "462195",
     "area": "九州",
     "region": "鹿児島県",
@@ -177258,8 +177326,8 @@
     "summary": "出会い応援プロジェクト実施業務委託に係る公募型プロポーザルの選定結果について 公募型プロポーザル いちき串木野市冠嶽芸術文化村プロジェクト業務委託公募型プロポーザルの選定結果について 冠嶽芸術文化村構想推進に係る関係人口創出事業業務委託公募型プロポーザルの選定結果について いちき串木野市立学校給食センター調理等業務委託公募型プロポーザルの選定結果について いちき串木野市立学校給食センター配送等業務委託公募型プロポーザルの選定結果について 「自治体新電力のハブ機能化によるエネルギー構造高度化等に資する調査・研究」業務のプロポーザルの選定結果について いちき串木野市サテライトオフィス整備(設計・施工)事業公募型プロポーザルの選定結果について 洋上風力発電事業に関する調査研究及び理解促進業務のプロポーザルの募集について MINATOよりあいオフィス運営業務委託に係る公募型プロポーザルの選定結果について いちき串木野市地域福祉計画策定支援業務公募型プロポーザル募集について いちき串木野市洋上風力発電事業に関する調査研究及び理解促進業務委託に係る公募型プロポーザルの選定結果について いちき串木野市Webプロモーション及び動画制作業務委託公募型プロポーザルの募集について いちき串木野市地域福祉計画策定支援業務公募型プロポーザルの選定結果について いちき串木野市Webプロモーション及び動画制作業務委託公募型プロポーザルの選定結果について 長崎鼻公園再生事業 民間活力の導入に向けたサウンディング調査について いちき串木野市避難行動要支援者管理システム更新業務に係る公募型プロポーザルの選定結果について MINATOよりあいオフィス運営業務委託に係る公募型プロポーザルの選定結果について 長崎鼻公園再生事業に伴う民間活力導入に向けたサウンディング調査の結果について 西薩海域における洋上風力発電の普及啓発及び地域共生・協調施策検討業務のプロポーザルの選定結果について 2050年二酸化炭素排出ゼロに向けたロードマップ策定業務委託に係る公募型プロポーザルの選定結果について いちき串木野市「夢中熱中塾」モデル事業の業務委託に係る公募型プロポーザルの選定結果について 出会い応援プロジェクト実施業務委託に係る公募型プロポーザルの選定結果について 令和5年度いちき串木野市地域公共交通計画策定業務委託に関するプロポーザル審査結果について 長崎鼻公園再生事業に伴う事前準備に関する実施要領(案)、要求事項(案)等を公表します MINATOよりあいオフィス運営業務委託に係る公募型プロポーザルの募集について MINATOよりあいオフィス運営業務委託に係る公募型プロポーザルの選定結果について 長崎鼻公園を活かした誘客交流拠点施設整備運営事業に係る公募型プロポーザルに関する質問について回答します 洋上風力発電事業の産業拠点化に向けた調査・研究事業委託業務のプロポーザルの選定結果について いちき串木野市長崎鼻公園を活かした誘客交流拠点施設整備運営事業受託者選定に係る公募型プロポーザルの選定結果について 出会い応援プロジェクト実施業務委託に係る公募型プロポーザルの選定結果について ウェブプロモーション推進業務委託に係る公募型プロポーザルの選定結果について いちき串木野市市政施行20周年記念PR動画制作業務委託に係るプロポーザルの選定結果について いちき串木野市地域公共交通のあり方検討業務委託に関するプロポーザル審査結果について 女性の職業生活における活躍推進事業委託業務のプロポーザルの募集について チャレンジングなまち推進事業委託業務のプロポーザルの募集について 次世代エネルギー導入可能性調査及び普及推進事業委託業務のプロポーザルの募集について JR串木野駅周辺開発全体構想策定業務候補者選考公募型プロポーザルについて チャレンジングなまち推進事業委託業務に関するプロポーザルの選定結果について 女性の職業生活における活躍推進事業委託業務のプロポーザルの選定結果について 出会い応援プロジェクト実施業務のプロポーザルの募集について 公共施設予約システムを導入する業務委託に係る公募型プロポーザル AI相談システムを導入する業務委託に係る公募型プロポーザルの募集について JR串木野駅周辺開発全体構",
     "status": "closed",
     "sourceSystem": "municipality_direct",
-    "sourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r6_proposal_deai_kekka.html",
-    "officialSourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r6_proposal_deai_kekka.html",
+    "sourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r5_prposal_deai_result.html",
+    "officialSourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r5_prposal_deai_result.html",
     "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
@@ -177294,8 +177362,8 @@
     "classificationVersion": 2,
     "attachments": [
       {
-        "name": "公募型プロポーザルの選定結果について（PDF：48KB）",
-        "url": "https://www.city.ichikikushikino.lg.jp/densan1/documents/proposal_kekka_20240627.pdf"
+        "name": "公募型プロポーザルの選定結果について（PDF：107KB）",
+        "url": "https://www.city.ichikikushikino.lg.jp/densan1/documents/r5_proposal_deai_result.pdf"
       }
     ],
     "sourceCount": 2,
@@ -177477,7 +177545,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r4_proposal_furusatoweb.html",
     "officialSourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r4_proposal_furusatoweb.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告",
@@ -177573,7 +177641,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r5_proposal_minatoyoriai.html",
     "officialSourceUrl": "https://www.city.ichikikushikino.lg.jp/densan1/r5_proposal_minatoyoriai.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告",
@@ -180261,7 +180329,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.setouchi.lg.jp/cho/sangyo/kokoku/index.html",
     "officialSourceUrl": "https://www.town.setouchi.lg.jp/cho/sangyo/kokoku/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
@@ -180311,7 +180379,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.setouchi.lg.jp/jinji/cho/chosei/gaiyo/madoguchi/index.html",
     "officialSourceUrl": "https://www.town.setouchi.lg.jp/jinji/cho/chosei/gaiyo/madoguchi/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -180362,7 +180430,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.setouchi.lg.jp/kanzai/cho/auction.html",
     "officialSourceUrl": "https://www.town.setouchi.lg.jp/kanzai/cho/auction.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -180497,7 +180565,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.setouchi.lg.jp/mitsukaranai.html",
     "officialSourceUrl": "https://www.town.setouchi.lg.jp/mitsukaranai.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -205086,12 +205154,12 @@
     "municipality": "瀬戸内町",
     "organization": "瀬戸内町",
     "title": "【令和8年10月1日導入】総合評価方式（特別簡易型）による指名競争入札の試行について",
-    "summary": "【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 入札・契約 ガソリン給油用カード発行業務の企画提案競技の実施について 入札参加資格に係る変更届(工事・測量・建設コンサルタント・物品用) 【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 電子契約サービスを導入しました 令和7・8年度物品調達等にかかる指名競争入札参加資格の申請について 瀬戸内町建設工事等入札参加資格者の指名停止情報 「瀬戸内町すこやか福祉センター内テレワーク部(仮称)」指定管理者の公表について 公有財産一般競争入札の方法 ここから本文です。 ツイート 更新日:2026年9月9日 【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 瀬戸内町では、平成17年に施行された「公共工事の品質確保の促進に関する法律(品確法)」の趣旨を踏まえ、公共工事のより一層の品質確保および地域の担い手育成を図るため、令和8年10月1日から、土木一式工事の一部における指名競争入札において**総合評価方式(特別簡易型)**を導入します。 これに伴い、本制度の運用に関する各種要領およびガイドライン等を策定しましたので、関係事業者の皆様におかれましては内容をご確認いただきますようお願いします。 1.制度導入の概要 導入時期 令和8年10月1日以降に指名通知を行う入札から適用 対象工事 2千5百万円を超える土木一式工事(※原則として「特別簡易型」を適用) 評価方式 入札価格に加え、企業の施工能力、配置予定技術者の能力、および地域貢献度(ボランティア活動実績等)などの「価格以外の要素」を総合的に評価して落札者を決定します。 2.添付資料一覧 制度の詳細については、以下のファイルをご確認ください。 ファイル名 pdfファイル 瀬戸内町入札制度等検討委員会要領 PDF:50KB 瀬戸内町総合評価方式試行要領 PDF:158KB 瀬戸内町における総合評価方式ガイドライン PDF:207KB 瀬戸内町総合評価方式(特別簡易型)における価格以外の技術的な要素にかかる評価項目及び評価基準 PDF:106KB 瀬戸内町低入札価格調査制度実施要領 PDF:163KB 瀬戸内町加点基準 PDF:72KB 別紙:ボランティア活動の定義 PDF:90KB 総合評価落札方式提出様式(瀬戸内町:R8) エクセル:210KB PDF形式のファイルをご覧いただく場合には、Adobe Acrobat Readerが必要です。Adobe Acrobat Readerをお持ちでない方は、バナーのリンク先から無料ダウンロードしてください。 お問い合わせ 瀬戸内町総務企画課財産・契約管理係 鹿児島県大島郡瀬戸内町古仁屋船津23番地 電話番号:0997-72-1111 ファックス:0997-72-1120 より良いウェブサイトにするためにみなさまのご意見をお聞かせください このページの情報は役に立ちましたか? 1:役に立った 2:ふつう 3:役に立たなかった このページの情報は見つけやすかったですか? 1:見つけやすかった 2:ふつう 3:見つけにくかった ページの先頭へ 戻る 道路規制情報 個人情報保護方針 このサイトについて 役場窓口一覧 ウェブアクセシビリティ方針 瀬戸内町役場 〒894-1592 鹿児島県大島郡瀬戸内町古仁屋船津23 電話番号:0997-72-1111 ファックス:0997-72-1120 Copyright © 鹿児島県大島郡 瀬戸内町. All Rights Reserved.",
+    "summary": "【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 入札・契約 県有財産一般競争入札(令和8年度第2回)について ガソリン給油用カード発行業務の企画提案競技の実施について 入札参加資格に係る変更届(工事・測量・建設コンサルタント・物品用) 【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 電子契約サービスを導入しました 令和7・8年度物品調達等にかかる指名競争入札参加資格の申請について 瀬戸内町建設工事等入札参加資格者の指名停止情報 「瀬戸内町すこやか福祉センター内テレワーク部(仮称)」指定管理者の公表について 公有財産一般競争入札の方法 ここから本文です。 ツイート 更新日:2026年9月9日 【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 瀬戸内町では、平成17年に施行された「公共工事の品質確保の促進に関する法律(品確法)」の趣旨を踏まえ、公共工事のより一層の品質確保および地域の担い手育成を図るため、令和8年10月1日から、土木一式工事の一部における指名競争入札において**総合評価方式(特別簡易型)**を導入します。 これに伴い、本制度の運用に関する各種要領およびガイドライン等を策定しましたので、関係事業者の皆様におかれましては内容をご確認いただきますようお願いします。 1.制度導入の概要 導入時期 令和8年10月1日以降に指名通知を行う入札から適用 対象工事 2千5百万円を超える土木一式工事(※原則として「特別簡易型」を適用) 評価方式 入札価格に加え、企業の施工能力、配置予定技術者の能力、および地域貢献度(ボランティア活動実績等)などの「価格以外の要素」を総合的に評価して落札者を決定します。 2.添付資料一覧 制度の詳細については、以下のファイルをご確認ください。 ファイル名 pdfファイル 瀬戸内町入札制度等検討委員会要領 PDF:50KB 瀬戸内町総合評価方式試行要領 PDF:158KB 瀬戸内町における総合評価方式ガイドライン PDF:207KB 瀬戸内町総合評価方式(特別簡易型)における価格以外の技術的な要素にかかる評価項目及び評価基準 PDF:106KB 瀬戸内町低入札価格調査制度実施要領 PDF:163KB 瀬戸内町加点基準 PDF:72KB 別紙:ボランティア活動の定義 PDF:90KB 総合評価落札方式提出様式(瀬戸内町:R8) エクセル:210KB PDF形式のファイルをご覧いただく場合には、Adobe Acrobat Readerが必要です。Adobe Acrobat Readerをお持ちでない方は、バナーのリンク先から無料ダウンロードしてください。 お問い合わせ 瀬戸内町総務企画課財産・契約管理係 鹿児島県大島郡瀬戸内町古仁屋船津23番地 電話番号:0997-72-1111 ファックス:0997-72-1120 より良いウェブサイトにするためにみなさまのご意見をお聞かせください このページの情報は役に立ちましたか? 1:役に立った 2:ふつう 3:役に立たなかった このページの情報は見つけやすかったですか? 1:見つけやすかった 2:ふつう 3:見つけにくかった ページの先頭へ 戻る 道路規制情報 個人情報保護方針 このサイトについて 役場窓口一覧 ウェブアクセシビリティ方針 瀬戸内町役場 〒894-1592 鹿児島県大島郡瀬戸内町古仁屋船津23 電話番号:0997-72-1111 ファックス:0997-72-1120 Copyright © 鹿児島県大島郡 瀬戸内町. All Rights Reserved.",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.setouchi.lg.jp/kanzai/shimeikyousounyuusatsu_sougouhyouka.html",
     "officialSourceUrl": "https://www.town.setouchi.lg.jp/kanzai/shimeikyousounyuusatsu_sougouhyouka.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -220966,7 +221034,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/09/06_gijo_digital_proposal.docx",
     "officialSourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/09/06_gijo_digital_proposal.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -221011,7 +221079,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/09/gijo_digital_guide.pdf",
     "officialSourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/09/gijo_digital_guide.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -221054,7 +221122,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/09/09_gijo_digital_maintenance_estimate.docx",
     "officialSourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/09/09_gijo_digital_maintenance_estimate.docx",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -242698,12 +242766,12 @@
     "municipality": "深浦町",
     "organization": "深浦町",
     "title": "防災・防犯 | 深浦町",
-    "summary": "新着情報 2026.10.09 AED(自動体外式除細動器)を更新しました。(2025年11月21日現在) ( 総務課 ) 2026.06.22 令和7年度購入分の物資の備蓄状況を公表します ( 総務課 ) 2026.06.02 「土砂災害から身を守るために」~6月は土砂災害防止月間です~ ( 総務課 ) 2026.05.15 令和8年度深浦町防災訓練の実施のお知らせ ( 総務課 ) 2026.04.21 北海道・三陸沖後発地震注意情報が発表されています。 ( 総務課 ) 2026.04.03 西つがる国土強靭化計画 ( 総務課 ) 2026.02.20 深浦町防災行政情報伝達システム @InfoCanal(アットインフォカナル) ( 総務課 ) 2026.02.03 災害救助法に基づく住家の屋根雪下ろしについて ( 福祉課 ) 2026.02.02 罹災証明書・罹災届出証明書について ( 総務課 ) 2026.01.16 深浦町内に「空き家」を所有している方へ ( 総務課 ) 一覧へ 緊急避難場所 AED設置場所 診療案内 救急・消防 防災・災害 防災計画・災害対策 分野から探す 緊急避難場所 AED設置場所 診療案内 救急・消防 防災・災害 防災計画・災害対策 注目コンテンツ 町長の部屋 深浦町議会 ふるさと納税 移住・定住 例規集 アクセス",
+    "summary": "新着情報 2026.12.21 「北海道・三陸沖後発地震注意情報」が発表されています。 ( 総務課 ) 2026.10.09 AED(自動体外式除細動器)を更新しました。(2025年11月21日現在) ( 総務課 ) 2026.06.22 令和7年度購入分の物資の備蓄状況を公表します ( 総務課 ) 2026.06.02 「土砂災害から身を守るために」~6月は土砂災害防止月間です~ ( 総務課 ) 2026.05.15 令和8年度深浦町防災訓練の実施のお知らせ ( 総務課 ) 2026.04.21 北海道・三陸沖後発地震注意情報が発表されています。 ( 総務課 ) 2026.04.03 西つがる国土強靭化計画 ( 総務課 ) 2026.02.20 深浦町防災行政情報伝達システム @InfoCanal(アットインフォカナル) ( 総務課 ) 2026.02.03 災害救助法に基づく住家の屋根雪下ろしについて ( 福祉課 ) 2026.02.02 罹災証明書・罹災届出証明書について ( 総務課 ) 一覧へ 緊急避難場所 AED設置場所 診療案内 救急・消防 防災・災害 防災計画・災害対策 分野から探す 緊急避難場所 AED設置場所 診療案内 救急・消防 防災・災害 防災計画・災害対策 注目コンテンツ 町長の部屋 深浦町議会 ふるさと納税 移住・定住 例規集 アクセス",
     "status": "unknown",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.fukaura.lg.jp/category/bunya/bousai/",
     "officialSourceUrl": "https://www.town.fukaura.lg.jp/category/bunya/bousai/",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -242806,7 +242874,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatsukoukoku_1/index.html",
     "officialSourceUrl": "https://www.city.iki.nagasaki.jp/soshiki/zaiseika/nyusatsu_keiyaku/nyusatsukoukoku_1/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -270193,7 +270261,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/hp/reikisyu_zissiyoukou.pdf",
     "officialSourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/hp/reikisyu_zissiyoukou.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -270238,7 +270306,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/hp/reikisyu_hyoukakizyunn.pdf",
     "officialSourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/hp/reikisyu_hyoukakizyunn.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -270287,7 +270355,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/reikisyu_siyousyo.pdf",
     "officialSourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/reikisyu_siyousyo.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -270332,7 +270400,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/826/hp/system_youryou.pdf",
     "officialSourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/826/hp/system_youryou.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -275404,13 +275472,13 @@
     "municipality": "瀬戸内町",
     "organization": "瀬戸内町",
     "title": "ガソリン給油用カード発行業務の企画提案競技の実施について",
-    "summary": "ガソリン給油用カード発行業務の企画提案競技の実施について 入札・契約 ガソリン給油用カード発行業務の企画提案競技の実施について 入札参加資格に係る変更届(工事・測量・建設コンサルタント・物品用) 【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 電子契約サービスを導入しました 令和7・8年度物品調達等にかかる指名競争入札参加資格の申請について 瀬戸内町建設工事等入札参加資格者の指名停止情報 「瀬戸内町すこやか福祉センター内テレワーク部(仮称)」指定管理者の公表について 公有財産一般競争入札の方法 ここから本文です。 ツイート 更新日:2026年11月13日 ガソリン給油用カード発行業務の企画提案競技の実施について 瀬戸内町の公用車のガソリン等の調達にあたり、調達事務の効率化を図ることを目的とする「ガソリン給油用カード」の発行業務に関し、専門的知識やノウハウに基づく優れた企画を募集します。 この企画提案競技における「ガソリン給油用カード」とは、表面または裏面に課名が表示され、ガソリン等の調達の事務処理に用いる情報が電磁的に記録され、容易に変更できないものであり、読取機により、電磁的記録の内容を確認できるプラスティック製のカードとします。 企画提案競技の概要 1.業務名 ガソリン給油用カード発行業務 2.業務内容 公用車のガソリン等給油時に使用するクレジットカードの発行に係る業務 そのほか、業務仕様書のとおり 3.スケジュール No. 日付 内容 1 令和8年10月14日(水曜日) 質問事項および企画提案参加申請書の受付開始 2 令和8年10月20日(火曜日) 質問事項の受付期限 3 令和8年10月23日(金曜日) 質問事項の回答 4 令和8年10月23日(金曜日) 令和7・8年度物品調達にかかる指名競争入札参加資格の提出 5 令和8年10月28日(水曜日)午後5時まで 企画提案参加申請書の提出期限 6 令和8年11月6日(金曜日)午後5時まで 企画提案書の提出期限 7 令和8年11月10日(火曜日)頃 選定委員会による選考(書類審査) 8 令和8年11月13日(金曜日) 選考結果発表 9 令和8年11月13日(金曜日)以降 契約締結 募集要項等 本募集における募集要項等については、以下のとおりです。 様式名 ファイル ガソリン給油用カード発行業務企画提案募集要項 PDF:363KB 募集要項【様式第1号】質問票 ワード:18KB 募集要項【様式第2号】企画提案参加申請書 ワード:14KB 募集要項【様式第3号】会社概要 ワード:36KB 募集要項【様式第4号】類似業務の契約実績表 ワード:35KB 募集要項【様式第5号】業務実施体制表 ワード:36KB 募集要項【様式第6号】評価要綱 ワード:21KB ガソリン給油用カード発行業務仕様書 PDF:45KB 審査基準書 PDF:87KB 質問事項への回答 本企画提案募集における質問と回答については、次のとおりです。 ガソリン給油用カード発行業務に係る企画提案競技の質問に対する回答(PDF:84KB) 審査結果 審査の結果、以下の業者を委託契約候補者として選定しました。 株式会社鹿児島カード ガソリン給油用カード発行業務企画提案競技の審査結果について(PDF:80KB) PDF形式のファイルをご覧いただく場合には、Adobe Acrobat Readerが必要です。Adobe Acrobat Readerをお持ちでない方は、バナーのリンク先から無料ダウンロードしてください。 お問い合わせ 瀬戸内町総務企画課財産・契約管理係 鹿児島県大島郡瀬戸内町古仁屋船津23番地 電話番号:0997-72-1111 ファックス:0997-72-1120 より良いウェブサイトにするためにみなさまのご意見をお聞かせください このページの情報は役に立ちましたか? 1:役に立った 2:ふつう 3:役に立たなかった このページの情報は見つけやすかったですか? 1:見つけやすかった 2:ふつう 3:見つけにくかった ページの先頭へ 戻る 道路規制情報 個人情報保護方針 このサイトについて 役場窓口一覧 ウェブアクセシビリティ方針 瀬戸内町役場 〒894-1592 鹿児島県大島郡瀬戸内",
+    "summary": "ガソリン給油用カード発行業務の企画提案競技の実施について 入札・契約 県有財産一般競争入札(令和8年度第2回)について ガソリン給油用カード発行業務の企画提案競技の実施について 入札参加資格に係る変更届(工事・測量・建設コンサルタント・物品用) 【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 電子契約サービスを導入しました 令和7・8年度物品調達等にかかる指名競争入札参加資格の申請について 瀬戸内町建設工事等入札参加資格者の指名停止情報 「瀬戸内町すこやか福祉センター内テレワーク部(仮称)」指定管理者の公表について 公有財産一般競争入札の方法 ここから本文です。 ツイート 更新日:2026年11月13日 ガソリン給油用カード発行業務の企画提案競技の実施について 瀬戸内町の公用車のガソリン等の調達にあたり、調達事務の効率化を図ることを目的とする「ガソリン給油用カード」の発行業務に関し、専門的知識やノウハウに基づく優れた企画を募集します。 この企画提案競技における「ガソリン給油用カード」とは、表面または裏面に課名が表示され、ガソリン等の調達の事務処理に用いる情報が電磁的に記録され、容易に変更できないものであり、読取機により、電磁的記録の内容を確認できるプラスティック製のカードとします。 企画提案競技の概要 1.業務名 ガソリン給油用カード発行業務 2.業務内容 公用車のガソリン等給油時に使用するクレジットカードの発行に係る業務 そのほか、業務仕様書のとおり 3.スケジュール No. 日付 内容 1 令和8年10月14日(水曜日) 質問事項および企画提案参加申請書の受付開始 2 令和8年10月20日(火曜日) 質問事項の受付期限 3 令和8年10月23日(金曜日) 質問事項の回答 4 令和8年10月23日(金曜日) 令和7・8年度物品調達にかかる指名競争入札参加資格の提出 5 令和8年10月28日(水曜日)午後5時まで 企画提案参加申請書の提出期限 6 令和8年11月6日(金曜日)午後5時まで 企画提案書の提出期限 7 令和8年11月10日(火曜日)頃 選定委員会による選考(書類審査) 8 令和8年11月13日(金曜日) 選考結果発表 9 令和8年11月13日(金曜日)以降 契約締結 募集要項等 本募集における募集要項等については、以下のとおりです。 様式名 ファイル ガソリン給油用カード発行業務企画提案募集要項 PDF:363KB 募集要項【様式第1号】質問票 ワード:18KB 募集要項【様式第2号】企画提案参加申請書 ワード:14KB 募集要項【様式第3号】会社概要 ワード:36KB 募集要項【様式第4号】類似業務の契約実績表 ワード:35KB 募集要項【様式第5号】業務実施体制表 ワード:36KB 募集要項【様式第6号】評価要綱 ワード:21KB ガソリン給油用カード発行業務仕様書 PDF:45KB 審査基準書 PDF:87KB 質問事項への回答 本企画提案募集における質問と回答については、次のとおりです。 ガソリン給油用カード発行業務に係る企画提案競技の質問に対する回答(PDF:84KB) 審査結果 審査の結果、以下の業者を委託契約候補者として選定しました。 株式会社鹿児島カード ガソリン給油用カード発行業務企画提案競技の審査結果について(PDF:80KB) PDF形式のファイルをご覧いただく場合には、Adobe Acrobat Readerが必要です。Adobe Acrobat Readerをお持ちでない方は、バナーのリンク先から無料ダウンロードしてください。 お問い合わせ 瀬戸内町総務企画課財産・契約管理係 鹿児島県大島郡瀬戸内町古仁屋船津23番地 電話番号:0997-72-1111 ファックス:0997-72-1120 より良いウェブサイトにするためにみなさまのご意見をお聞かせください このページの情報は役に立ちましたか? 1:役に立った 2:ふつう 3:役に立たなかった このページの情報は見つけやすかったですか? 1:見つけやすかった 2:ふつう 3:見つけにくかった ページの先頭へ 戻る 道路規制情報 個人情報保護方針 このサイトについて 役場窓口一覧 ウェブアクセシビリティ方針 瀬戸",
     "deadline": "2026-11-10",
     "status": "closed",
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.setouchi.lg.jp/kanzai/kyuuyucard.html",
     "officialSourceUrl": "https://www.town.setouchi.lg.jp/kanzai/kyuuyucard.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -290054,7 +290122,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/korei/shiseizyouhou/tyouzyuhukushi/haisyokusa-bisu2.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/korei/shiseizyouhou/tyouzyuhukushi/haisyokusa-bisu2.html",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -293928,7 +293996,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/seikatsushien/syuuroujunnbisienn/syuuroujunnbisienn01.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/seikatsushien/syuuroujunnbisienn/syuuroujunnbisienn01.html",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -320421,7 +320489,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/11/gijo_digital_proposal_result.pdf",
     "officialSourceUrl": "https://www.town.nagashima.lg.jp/wp-content/uploads/2026/11/gijo_digital_proposal_result.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -323663,7 +323731,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/fukushiseisaku/shisejoho/nyusatsu/kyosei.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/fukushiseisaku/shisejoho/nyusatsu/kyosei.html",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -336219,7 +336287,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/kenko/shogaifukushi/jigyousho/puropo07.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/kenko/shogaifukushi/jigyousho/puropo07.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -336318,13 +336386,13 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gaiyo/kouhosi.html",
     "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gaiyo/kouhosi.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "広報・広告"
     ],
-    "dentsuFitScore": 36,
-    "dentsuFitLevel": "low",
+    "dentsuFitScore": 48,
+    "dentsuFitLevel": "medium",
     "dentsuCategories": [
       "pr_communications"
     ],
@@ -336335,6 +336403,7 @@
       "広報",
       "動画",
       "イベント",
+      "プロポーザル",
       "除外:食材"
     ],
     "classificationVersion": 2,
@@ -344572,7 +344641,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.hioki.kagoshima.jp/jinkyu/talentmanagement.html",
     "officialSourceUrl": "https://www.city.hioki.kagoshima.jp/jinkyu/talentmanagement.html",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -353992,7 +354061,7 @@
     "sourceUrl": "https://www.city.shiogama.miyagi.jp/uploaded/life/60395_156507_misc.pdf",
     "sourceName": "宮城県塩竃市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書一式 [PDFファイル／1.8MB]",
@@ -356523,7 +356592,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/r070303.html",
     "officialSourceUrl": "https://www.city.wakkanai.hokkaido.jp/sangyo/nyusatsukeiyaku/nyusatsukokoku/itaku/r070303.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -356682,7 +356751,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.setouchi.lg.jp/kanzai/koyuzaisan.html",
     "officialSourceUrl": "https://www.town.setouchi.lg.jp/kanzai/koyuzaisan.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -368824,7 +368893,7 @@
     "sourceUrl": "https://www.city.iizuka.lg.jp/uploaded/attachment/19706.pdf",
     "sourceName": "福岡県飯塚市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "【別紙】子宮頸がん検診等業務委託仕様書 （PDFファイル：372KB）",
@@ -372578,7 +372647,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.saiki.oita.jp/kiji00312132/index.html",
     "officialSourceUrl": "https://www.city.saiki.oita.jp/kiji00312132/index.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "イベント"
@@ -372873,7 +372942,7 @@
     "sourceUrl": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400043.htm",
     "sourceName": "京都府京都市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -372926,7 +372995,7 @@
     "sourceUrl": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400044.htm",
     "sourceName": "京都府京都市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -372981,7 +373050,7 @@
     "sourceUrl": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400045.htm",
     "sourceName": "京都府京都市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -373036,7 +373105,7 @@
     "sourceUrl": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400046.htm",
     "sourceName": "京都府京都市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -373091,7 +373160,7 @@
     "sourceUrl": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400047.htm",
     "sourceName": "京都府京都市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -373312,7 +373381,7 @@
     "sourceUrl": "https://www.city.koto.lg.jp/012201/documents/jisshiyouryou-tuuykau.pdf",
     "sourceName": "東京都江東区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：1,535KB）（別ウィンドウで開きます）",
@@ -373369,7 +373438,7 @@
     "sourceUrl": "https://www.city.shimonoseki.lg.jp/uploaded/life/167339_663123_misc.pdf",
     "sourceName": "山口県下関市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書 [PDFファイル／561KB]",
@@ -373760,7 +373829,7 @@
     "sourceUrl": "https://www.town.kannami.shizuoka.jp/material/files/group/4/090107176d.pdf",
     "sourceName": "静岡県函南町",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -373870,7 +373939,7 @@
     "sourceUrl": "https://www.city.tamura.lg.jp/soshiki/3/assets/270118%E6%9D%A1%E4%BB%B6%E4%BB%98%E3%81%8D%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A%E7%AC%AC377%E5%8F%B7%283-870%29_1.pdf",
     "sourceName": "福島県田村市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -373918,7 +373987,7 @@
     "sourceUrl": "https://yonago-mc.hosp.go.jp/aboutus/bidding-procurement-info/file/r08_1217_nyusatsu1.pdf",
     "sourceName": "独立行政法人国立病院機構米子医療センター",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -373966,7 +374035,7 @@
     "sourceUrl": "https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/382/koso-kokoku.pdf",
     "sourceName": "静岡県熱海市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "説明書 （PDF 96.1KB）",
@@ -376097,7 +376166,7 @@
     "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001329.pdf",
     "sourceName": "奈良県橿原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -376146,7 +376215,7 @@
     "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001354.pdf",
     "sourceName": "奈良県橿原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -376193,7 +376262,7 @@
     "sourceUrl": "https://wwwtb.mlit.go.jp/chubu/soumu/nyuusatsu/aichi_koukoku.pdf",
     "sourceName": "国土交通省中部運輸局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -376255,7 +376324,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_198.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -376305,7 +376374,7 @@
     "sourceUrl": "https://www.city.nara.lg.jp/soshiki/140/280734.html",
     "sourceName": "奈良県奈良市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "入札公告文 [PDFファイル／213KB]",
@@ -376368,7 +376437,7 @@
     "sourceUrl": "https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/ikigaishien/documents/01_r8senta-koukokubun.pdf",
     "sourceName": "鹿児島県鹿児島市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：125KB）",
@@ -376428,7 +376497,7 @@
     "sourceUrl": "https://www.kaiho.mlit.go.jp/10kanku/nyuusatu/X/koukoku/koukoku(sennpakukoukyuuki)25.files/R8/20261218%20hune111%20koukoku%20.pdf",
     "sourceName": "海上保安庁第十管区海上保安本部",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "入札説明書",
@@ -376480,7 +376549,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/naTCugcwhE20261217_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -376592,7 +376661,7 @@
     "sourceUrl": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261218111646-1.pdf",
     "sourceName": "鹿児島県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "企画コンペティション実施要領（PDF：237KB）",
@@ -376667,7 +376736,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37646/koukokubun.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -376721,7 +376790,7 @@
     "sourceUrl": "https://www.jpf.go.jp/assets/attachmentfile/attachmentfile-file-6862.pdf",
     "sourceName": "独立行政法人国際交流基金",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -376770,7 +376839,7 @@
     "sourceUrl": "https://www.jpf.go.jp/assets/attachmentfile/attachmentfile-file-6921.pdf",
     "sourceName": "独立行政法人国際交流基金",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -376820,7 +376889,7 @@
     "sourceUrl": "https://www.city.edogawa.tokyo.jp/documents/68136/01jisshiyoryo.pdf",
     "sourceName": "東京都江戸川区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "江戸川区立学校放課後学習教室「EDOスク」（小学校）業務委託の要求仕様書（別紙2）（PDF：442KB）",
@@ -376875,7 +376944,7 @@
     "sourceUrl": "https://www.city.edogawa.tokyo.jp/documents/68137/11jisshiyoryo.pdf",
     "sourceName": "東京都江戸川区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "江戸川区立学校放課後学習教室「EDOスク」（中学校）業務委託の要求仕様書（別紙2）（PDF：442KB）",
@@ -376981,7 +377050,7 @@
     "sourceUrl": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/453/kinouhozennkeikaku/koukoku1218.pdf",
     "sourceName": "沖縄県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "委託仕様書 （PDF 288.8KB）",
@@ -377044,7 +377113,7 @@
     "sourceUrl": "https://www.city.agano.niigata.jp/material/files/group/6/dei33_kokoku.pdf",
     "sourceName": "新潟県阿賀野市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "デ委第33号_仕様書等 (圧縮ファイル: 553.9KB)",
@@ -377099,7 +377168,7 @@
     "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001339.pdf",
     "sourceName": "奈良県橿原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377145,7 +377214,7 @@
     "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001340.pdf",
     "sourceName": "奈良県橿原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377193,7 +377262,7 @@
     "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001328.pdf",
     "sourceName": "奈良県橿原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377239,7 +377308,7 @@
     "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001265.pdf",
     "sourceName": "奈良県橿原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377288,7 +377357,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00373786/3_73786_527683_up_vujzm4m4.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "01_仕様書等交付申請書（様式第1号）再公告（ワード：23.8キロバイト）",
@@ -377347,7 +377416,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/1fRWjEwii920261217_32.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377393,7 +377462,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/HGssZyQLb320261216_30.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377441,7 +377510,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/uDEfyjLXUD20261216_30.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377487,7 +377556,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/czCt5ccW5Q20261217_29.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377533,7 +377602,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/JgdfqpoLqm20261217_25.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377579,7 +377648,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/Jw6Rq57gRH20261126_24.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377625,7 +377694,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/SAvRJQnaR620261216_22.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377671,7 +377740,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/MmfL3Wb0Ke20261215_15.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377717,7 +377786,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/QCoERKhhxv20261203_13.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377763,7 +377832,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/WTLdWdnsSv20261217_5.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377809,7 +377878,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/s3FDP7uII120261218_4.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377855,7 +377924,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/ZGIjOOMB3320261211_3.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -377903,7 +377972,7 @@
     "sourceUrl": "https://keiyaku.jaea.go.jp/compe/02/pdf/0911C00016.pdf",
     "sourceName": "国立研究開発法人日本原子力研究開発機構青森",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -378660,7 +378729,7 @@
     "sourceUrl": "https://www.qst.go.jp/uploaded/attachment/54543.pdf",
     "sourceName": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:48+00:00",
     "attachments": [
       {
         "name": "仕様書 [PDFファイル／329KB]",
@@ -379146,7 +379215,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/sinsakekkagaiyou.pdf",
     "officialSourceUrl": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/828/sinsakekkagaiyou.pdf",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -379189,7 +379258,7 @@
     "sourceSystem": "municipality_direct",
     "sourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/nyusatsu/youkou/hyokaiinkai/reiwa3-4-koubo.html",
     "officialSourceUrl": "https://www.city.niigata.lg.jp/business/keiyaku/nyusatsu/youkou/hyokaiinkai/reiwa3-4-koubo.html",
-    "lastChecked": "2026-12-20",
+    "lastChecked": "2026-12-24",
     "dataQuality": "official",
     "theme": [
       "その他クリエイティブ"
@@ -379626,7 +379695,7 @@
     "sourceUrl": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400052.htm",
     "sourceName": "京都府京都市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -379680,7 +379749,7 @@
     "sourceUrl": "https://www.pref.kochi.lg.jp/doc/2026022600224/file_contents/file_202612163102912_1.pdf",
     "sourceName": "高知県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書[PDF：185KB]",
@@ -379732,7 +379801,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_196.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -379792,7 +379861,7 @@
     "sourceUrl": "https://www.pref.chiba.lg.jp/kankou/chiba-nature/r8yjouhouhasshin.html",
     "sourceName": "千葉県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "企画提案仕様書（PDF：212.6KB）",
@@ -379844,7 +379913,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/47_2026_42.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -379894,7 +379963,7 @@
     "sourceUrl": "https://www.city.minoh.lg.jp/keiyaku/ippannkyousounyuusatu/documents/r9senkyotpukaihyouzyohenobuppinhanyutessyusetsueiitaku.html",
     "sourceName": "大阪府箕面市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "入札説明書（PDF：199KB）",
@@ -379952,7 +380021,7 @@
     "sourceUrl": "https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/12/kokoku_R9jimaku.pdf",
     "sourceName": "独立行政法人日本芸術文化振興会",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "入札説明書等 (366.03KB)",
@@ -380008,7 +380077,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/xj3LjjIzqx20261218_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -380055,7 +380124,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e095.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -380104,7 +380173,7 @@
     "sourceUrl": "https://www.city.tateyama.chiba.jp/files/300403996.pdf",
     "sourceName": "千葉県館山市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "応募要領・仕様書・様式類 一式",
@@ -380159,7 +380228,7 @@
     "sourceUrl": "https://jsite.mhlw.go.jp/akita-roudoukyoku/content/contents/002940147.pdf",
     "sourceName": "厚生労働省秋田労働局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -380222,7 +380291,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37647/kokukokubun.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -380272,7 +380341,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37221/koukokubunn.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "02_企画提案要求説明書兼実施要領（PDF：269KB）",
@@ -380338,7 +380407,7 @@
     "sourceUrl": "https://www.city.shiga-konan.lg.jp/material/files/group/6/1_Youryou.pdf",
     "sourceName": "滋賀県湖南市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "2_湖南市新庁舎情報ネットワーク等構築業務委託基本仕様書 (PDFファイル: 256.8KB)",
@@ -380400,7 +380469,7 @@
     "sourceUrl": "https://99ev2jtm.user.webaccel.jp/wp-content/uploads/2026/12/0dd745df7551fa015a067ccdabbdb2e8-2.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF）",
@@ -380457,7 +380526,7 @@
     "sourceUrl": "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/012/050/koukokubun2026010734.pdf",
     "sourceName": "北海道釧路市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -380503,7 +380572,7 @@
     "sourceUrl": "https://www.jsps.go.jp/file/storage/j-choutatsu/procurement/R8-70_zuikeikakuninkoubo1.pdf",
     "sourceName": "独立行政法人日本学術振興会",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -380550,7 +380619,7 @@
     "sourceUrl": "https://wwwtb.mlit.go.jp/chubu/soumu/nyuusatsu/koukoku_touroku.pdf",
     "sourceName": "国土交通省中部運輸局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -380608,7 +380677,7 @@
     "sourceUrl": "http://www.zaimu.titech.ac.jp/keiyaku/kanren/koukoku/wpsys/wp-content/uploads/%E6%97%A7%E6%9D%B1%E5%B7%A5%E5%A4%A7%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA%E3%81%AB%E4%BC%B4%E3%81%86-Science-Tokyo-%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%EF%BC%882026-%E5%B9%B4%E5%BA%A6%E5%88%86%EF%BC%89-%E4%B8%80%E5%BC%8F_R8.12.21-R9.1.28.pdf",
     "sourceName": "国立大学法人東京工業大学",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -380666,7 +380735,7 @@
     "sourceUrl": "http://www.zaimu.titech.ac.jp/keiyaku/kanren/koukoku/wpsys/wp-content/uploads/%E6%96%B0%E7%A0%94%E7%A9%B6%E3%83%BB%E6%96%B0%E6%95%99%E8%82%B2%E4%BD%93%E5%88%B6%EF%BC%88VI-%E3%81%8A%E3%82%88%E3%81%B3%E7%B5%B1%E5%90%88%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6%E9%99%A2%EF%BC%88%E4%BB%AE%E7%A7%B0%EF%BC%89%EF%BC%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8BWeb-%E4%B8%8A%E3%81%AE%E6%83%85%E5%A0%B1%E7%99%BA%E4%BF%A1%E5%9F%BA%E7%9B%A4%E6%95%B4%E5%82%99%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88-%E6%A6%82%E8%A6%81%E8%A8%AD%E8%A8%88%E3%83%95%E3%82%A7%E3%83%BC%E3%82%BA-%E4%B8%80%E5%BC%8F_R8.12.21-R9.1.28.pdf",
     "sourceName": "国立大学法人東京工業大学",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -381617,7 +381686,7 @@
     "sourceUrl": "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shise/nyusatsu/kokuji/documents/kokuji-maeniwa.pdf",
     "sourceName": "鹿児島県鹿児島市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：213KB）",
@@ -381671,7 +381740,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_199.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -381718,7 +381787,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_194.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -381765,7 +381834,7 @@
     "sourceUrl": "https://www.nedo.go.jp/content/800077195.pdf",
     "sourceName": "国立研究開発法人新エネルギー・産業技術総合開発機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書（1.2MB）",
@@ -381819,7 +381888,7 @@
     "sourceUrl": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51838.pdf",
     "sourceName": "静岡県牧之原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -381866,7 +381935,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/xsZqzmEg0v20261217_21.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -381919,7 +381988,7 @@
     "sourceUrl": "https://www.city.koto.lg.jp/551100/documents/youryou_2026nikkou.pdf",
     "sourceName": "東京都江東区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：2402KB）",
@@ -381978,7 +382047,7 @@
     "sourceUrl": "https://www.city.koto.lg.jp/250251/fukushi/sekatsu/documents/jissiyouryo.pdf",
     "sourceName": "東京都江東区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "委託仕様書（PDF：374KB）（別ウィンドウで開きます）",
@@ -382033,7 +382102,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_202.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -382080,7 +382149,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e096.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -382127,7 +382196,7 @@
     "sourceUrl": "https://www.nedo.go.jp/content/800077742.pdf",
     "sourceName": "国立研究開発法人新エネルギー・産業技術総合開発機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書（923KB）",
@@ -382229,7 +382298,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00361087/3_61087_528657_up_boe8j535.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "01 熊本市児童育成支援拠点事業業務委託プロポーザル実施要項（PDF：372.4キロバイト）",
@@ -382284,7 +382353,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/ahlpZcQHiy20261218_6.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -382330,7 +382399,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/qk796XkSG220261221_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -382376,7 +382445,7 @@
     "sourceUrl": "https://keiyaku.jaea.go.jp/compe/02/pdf/0903C00047.pdf",
     "sourceName": "国立研究開発法人日本原子力研究開発機構大洗",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -382424,7 +382493,7 @@
     "sourceUrl": "https://www.pref.gifu.lg.jp/uploaded/life/532680_3055283_misc.pdf",
     "sourceName": "岐阜県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -383344,7 +383413,7 @@
     "sourceUrl": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/documents/01kokuji-hokubu1.pdf",
     "sourceName": "鹿児島県鹿児島市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：148KB）",
@@ -383423,7 +383492,7 @@
     "sourceUrl": "https://www.city.yamaguchi.lg.jp/uploaded/attachment/129509.pdf",
     "sourceName": "山口県山口市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "入札条件 [PDFファイル／101KB]",
@@ -383489,7 +383558,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_203.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -383543,7 +383612,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00326144/3_26144_529260_up_yruqcaet.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "プロポーザル実施要領（PDF：440.1キロバイト）",
@@ -383595,7 +383664,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_208.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -383644,7 +383713,7 @@
     "sourceUrl": "https://jsite.mhlw.go.jp/akita-roudoukyoku/content/contents/002945495.pdf",
     "sourceName": "厚生労働省秋田労働局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "02仕様書",
@@ -383702,7 +383771,7 @@
     "sourceUrl": "https://www.jasso.go.jp/about/procurement/nyusatsu_buppin/__icsFiles/afieldfile/2026/12/22/0118_2027studyad.pdf",
     "sourceName": "独立行政法人日本学生支援機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -383749,7 +383818,7 @@
     "sourceUrl": "https://www.kaiho.mlit.go.jp/06kanku/keirihokyuu/keiho_hp/02_nyuusatu/20_buppinn-09/081223_ti24.pdf",
     "sourceName": "海上保安庁第六管区海上保安本部",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -383810,7 +383879,7 @@
     "sourceUrl": "https://www.city.minato.tokyo.jp/documents/185331/20261222182702.pdf",
     "sourceName": "東京都港区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "【別紙1】仕様書（PDF：346KB）",
@@ -383865,7 +383934,7 @@
     "sourceUrl": "https://mie.hosp.go.jp/common/pdf/261223_nyusatu.pdf",
     "sourceName": "独立行政法人国立病院機構三重病院",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -383916,7 +383985,7 @@
     "sourceUrl": "https://www.city.katsuragi.nara.jp/material/files/group/6/9-4-2-2026-1.pdf",
     "sourceName": "奈良県葛城市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "入札資料等(圧縮ファイル:644.3KB)",
@@ -383973,7 +384042,7 @@
     "sourceUrl": "https://www.city.katsuragi.nara.jp/material/files/group/6/9-4-3-2026-1.pdf",
     "sourceName": "奈良県葛城市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "入札資料等(圧縮ファイル:14.3MB)",
@@ -384029,7 +384098,7 @@
     "sourceUrl": "https://www.city.katsuragi.nara.jp/material/files/group/6/9-4-4-2026-1.pdf",
     "sourceName": "奈良県葛城市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "入札資料等(圧縮ファイル:265KB)",
@@ -384084,7 +384153,7 @@
     "sourceUrl": "https://www.town.kijo.lg.jp/material/files/group/2/koukoku_kokusupo_kaijou2.pdf",
     "sourceName": "宮崎県木城町",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書 (圧縮ファイル: 335.7KB)",
@@ -384140,7 +384209,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e099.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384187,7 +384256,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e097.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384234,7 +384303,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e098.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384283,7 +384352,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e094.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384332,7 +384401,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e093.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384387,7 +384456,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37822/01_jissiyoryo.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "公告文（PDF：651KB）",
@@ -384439,7 +384508,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/xbxejrwXPY20261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384486,7 +384555,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/9orpyQ1hR720261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384533,7 +384602,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/0rcGu63wYB20261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384580,7 +384649,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/WyosBH26WY20261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -384626,7 +384695,7 @@
     "sourceUrl": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
     "sourceName": "国土交通省",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -384676,7 +384745,7 @@
     "sourceUrl": "https://www.city.osaka.lg.jp/templates/buppin_nyusatsuanken/cmsfiles/contents/0000695/695356/01koukokubun.pdf",
     "sourceName": "大阪府大阪市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書(PDF形式, 519KB)",
@@ -384739,7 +384808,7 @@
     "sourceUrl": "https://www.city.osaka.lg.jp/templates/buppin_nyusatsuanken/cmsfiles/contents/0000695/695364/01koukokubun.pdf",
     "sourceName": "大阪府大阪市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書(PDF形式, 536KB)",
@@ -384801,7 +384870,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374406/3_74406_529217_up_y3pd3lyh.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "熊本市こどもの学習支援事業業務委託_基本仕様書（PDF：340.7キロバイト）",
@@ -384855,7 +384924,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374401/3_74401_529052_up_s8nq5gyt.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "熊本市生活困窮者シェルター事業業務委託_基本仕様書（PDF：428.1キロバイト）",
@@ -384910,7 +384979,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374349/3_74349_up_c3dz8qaj.docx",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "09仕様書（PDF：620.2キロバイト）",
@@ -384969,7 +385038,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00354591/3_54591_526452_up_om5s8i7t.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "02 実施要項（PDF：916.7キロバイト）",
@@ -385026,7 +385095,7 @@
     "sourceUrl": "https://www.city.eniwa.hokkaido.jp/material/files/group/8/081223-k2.pdf",
     "sourceName": "北海道恵庭市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "簡易公募型指名競争入札",
@@ -385072,7 +385141,7 @@
     "sourceUrl": "https://www.jsps.go.jp/file/storage/j-choutatsu/procurement/R8-77_nyusatukoukoku.pdf",
     "sourceName": "独立行政法人日本学術振興会",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -385118,7 +385187,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/ug2wYb54CM20261214_14.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -385166,7 +385235,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/3Ppg3wPLv420261211_14.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -385214,7 +385283,7 @@
     "sourceUrl": "https://www.town.mitake.lg.jp/wp-content/uploads/34f872a0c7704b329ff7e7a7c126c252.pdf",
     "sourceName": "岐阜県御嵩町",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-24T03:25:37+00:00",
+    "lastChecked": "2026-12-24T11:39:47+00:00",
     "attachments": [
       {
         "name": "仕様書・設計書等",
@@ -385879,5 +385948,160 @@
       2026,
       2025
     ]
+  },
+  {
+    "dedupeKey": "cda688872b8c0e62124158fdd01cb0d6287ed77bcd4f82bb09eb6a3f4d33efa1",
+    "sourceRefs": [
+      {
+        "sourceSystem": "municipality_direct",
+        "url": "https://www.city.tomakomai.hokkaido.jp/hospital/gaiyo/ijipropo.html"
+      }
+    ],
+    "id": "direct-49205b7f763471f12a0fa2cd",
+    "municipalityCode": "012131",
+    "area": "北海道",
+    "region": "北海道",
+    "municipality": "苫小牧市",
+    "organization": "苫小牧市",
+    "title": "苫小牧市立病院医事業務に関する公募型プロポーザルの実施について",
+    "summary": "苫小牧市立病院医事業務に関する公募型プロポーザルの実施について 苫小牧市立病院経営強化プラン改定版(案)について市民からの意見募集 苫小牧市スポーツ都市宣言60周年記念 苫小牧市民公開講座の開催について 院長のあいさつ 苫小牧市と北海道大学病院との連携協定 地域医療支援病院の承認について 病院理念・基本方針 個人情報保護方針 ペイシェント・ハラスメントに対する方針 院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダビンチ」 医療情報システム 【他の医療機関の皆様へ】針刺し損傷時の対応について 紹介受診重点医療機関について 施設基準等院内掲示 病院概要データ 経営分析比較表 経営強化プラン 苫小牧市立病院経営指標 これまでの改革プラン 病院へのアクセス 敷地内禁煙 医療費後払いサービスについて 苫小牧市立病院公式 facebook ページ 胆振・北渡島檜山地域災害拠点病院 災害等相互支援に関する協定書調印 公衆インターネット-Wi-Fi 北海道がん診療連携指定病院の指定 院内広報誌~みんなの市立病院~(11月号発行) 売店移動のお知らせ メインメニューここまで ここから本文です。 苫小牧市立病院 病院の概要 苫小牧市立病院医事業務に関する公募型プロポーザルの実施について 苫小牧市立病院医事業務に関する公募型プロポーザルの実施について 1 目的 苫小牧市立病院医事業務について、より効率的かつ安定的な運営を目的とし、その業務を遂行するにあたり必要な知識、技能、経験を持つ事業者を選定するために苫小牧市立病院医事業務委託に係る公募型プロポーザルを実施します。 2 事業の概要 (1)業務名 苫小牧市立病院医事業務 (2)業務内容 ア 「苫小牧市立病院医事業務委託仕様書」(以下「仕様書」という) イ 「苫小牧市立病院医事業務委託に係る事務運用要領」(以下「事務運用要領」という) (3)契約期間 令和9年4月1日から令和13年3月31日まで (4)業務場所 苫小牧市清水町1丁目5番20号 苫小牧市立病院1階 3 実施要領等 (1) 実施要領 (244.36 KB) (2) 仕様書 (327.02 KB) (3) 事務運用要領 (314.05 KB) (4) 提案書作成要領 (126.69 KB) (5) ヒアリング実施要領及び評価基準 (375.95 KB) 4 提出様式 (1) 参加意向書 (23.27 KB) (2) 暴力団排除に関する誓約書 (32.00 KB) (3) 会社概要 (40.96 KB) (4) 医事業務受託実績調書 (41.06 KB) (5) 提案書 (22.77 KB) (6) 参考見積書 (23.32 KB) (7) 質問票 (48.00 KB) (8) 辞退届 (16.48 KB) 5 実施スケジュール 実施の公表 令和8年12月23日(水) 質問の受付期限 令和9年1月8日(金) 参加意向書の提出期限 令和9年1月15日(金) 提案書の提出期限 令和9年1月28日(木) ヒアリングの実施 令和9年2月1日から2月5日までの間で当院が指定する日 結果の通知・公表 令和9年2月10日(水) PDFファイルをご覧になるには、Adobe Readerが必要です。 Adobe Readerをお持ちでない場合は、左の\"Get AdobeReader\"アイコンをクリックしてください。 本文ここまで ここからサブメニュー 病院の概要 苫小牧市立病院医事業務に関する公募型プロポーザルの実施について 苫小牧市立病院経営強化プラン改定版(案)について市民からの意見募集 苫小牧市スポーツ都市宣言60周年記念 苫小牧市民公開講座の開催について 院長のあいさつ 苫小牧市と北海道大学病院との連携協定 地域医療支援病院の承認について 病院理念・基本方針 個人情報保護方針 ペイシェント・ハラスメントに対する方針 院内における録音、写真撮影・動画撮影等について 沿革・概要 専門医教育施設一覧 機関指定一覧 ふるさと納税・寄附 令和7年12月2日以降、従来の健康保険証は使用できなくなります 手術支援ロボット「ダ",
+    "deadline": "2027-02-01",
+    "presentationDate": "2027-02-01",
+    "status": "open",
+    "sourceSystem": "municipality_direct",
+    "sourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gaiyo/ijipropo.html",
+    "officialSourceUrl": "https://www.city.tomakomai.hokkaido.jp/hospital/gaiyo/ijipropo.html",
+    "lastChecked": "2026-12-24",
+    "dataQuality": "official",
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "dentsuFitScore": 42,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "広報",
+      "動画",
+      "プロポーザル"
+    ],
+    "classificationVersion": 2,
+    "attachments": [
+      {
+        "name": "実施要領",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261222170630.pdf"
+      },
+      {
+        "name": "仕様書",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218110845.pdf"
+      },
+      {
+        "name": "事務運用要領",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218110748.pdf"
+      },
+      {
+        "name": "提案書作成要領",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218110935.pdf"
+      },
+      {
+        "name": "ヒアリング実施要領及び評価基準",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218110954.pdf"
+      },
+      {
+        "name": "参加意向書",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111023.docx"
+      },
+      {
+        "name": "暴力団排除に関する誓約書",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111034.doc"
+      },
+      {
+        "name": "会社概要",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111046.xlsx"
+      },
+      {
+        "name": "医事業務受託実績調書",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111058.xlsx"
+      },
+      {
+        "name": "提案書",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111118.docx"
+      },
+      {
+        "name": "参考見積書",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111131.docx"
+      },
+      {
+        "name": "質問票",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111157.xls"
+      },
+      {
+        "name": "辞退届",
+        "url": "https://www.city.tomakomai.hokkaido.jp/files/00071600/00071649/20261218111238.docx"
+      }
+    ],
+    "sourceCount": 1,
+    "pastAwards": [],
+    "vendorHistory": [],
+    "historyStatus": "unverified",
+    "historyCheckedYears": [
+      2026,
+      2025,
+      2024
+    ],
+    "historyCoverageYears": [
+      2026,
+      2025
+    ]
+  },
+  {
+    "dedupeKey": "e0b1200d37dd7fb5825f0c693128c868bbae28654b9016111d979a4870f965be",
+    "sourceRefs": [
+      {
+        "sourceSystem": "municipality_direct",
+        "url": "https://www.town.setouchi.lg.jp/kanzai/20261223_kenyuchibaikyaku.html"
+      }
+    ],
+    "id": "direct-4810b3230217658350fb9a8d",
+    "municipalityCode": "465259",
+    "area": "九州",
+    "region": "鹿児島県",
+    "municipality": "瀬戸内町",
+    "organization": "瀬戸内町",
+    "title": "県有財産一般競争入札（令和8年度第2回）について",
+    "summary": "県有財産一般競争入札(令和8年度第2回)について 入札・契約 県有財産一般競争入札(令和8年度第2回)について ガソリン給油用カード発行業務の企画提案競技の実施について 入札参加資格に係る変更届(工事・測量・建設コンサルタント・物品用) 【令和8年10月1日導入】総合評価方式(特別簡易型)による指名競争入札の試行について 電子契約サービスを導入しました 令和7・8年度物品調達等にかかる指名競争入札参加資格の申請について 瀬戸内町建設工事等入札参加資格者の指名停止情報 「瀬戸内町すこやか福祉センター内テレワーク部(仮称)」指定管理者の公表について 公有財産一般競争入札の方法 ここから本文です。 ツイート 更新日:2026年12月23日 県有財産一般競争入札(令和8年度第2回)について 鹿児島県から共有がございましたので展開いたします。 県では、現在未利用となっており、今後とも利用計画のない県有財産を以下のとおり一般競争入札により売却します。 購入を希望される方は、ぜひお問合せ、お申込みください。 県有地売却のお知らせ 県有地売却のお知らせ(PDF:456KB) 鹿児島県ホームページ https://www.pref.kagoshima.jp/ab06/r8nyuusatsu02.html 受付窓口(県) 受付窓口:鹿児島県総務部財政課財産活用対策室 電話番号:099-286-2169 PDF形式のファイルをご覧いただく場合には、Adobe Acrobat Readerが必要です。Adobe Acrobat Readerをお持ちでない方は、バナーのリンク先から無料ダウンロードしてください。 お問い合わせ 瀬戸内町総務企画課財産・契約管理係 鹿児島県大島郡瀬戸内町古仁屋船津23番地 電話番号:0997-72-1111 ファックス:0997-72-1120 より良いウェブサイトにするためにみなさまのご意見をお聞かせください このページの情報は役に立ちましたか? 1:役に立った 2:ふつう 3:役に立たなかった このページの情報は見つけやすかったですか? 1:見つけやすかった 2:ふつう 3:見つけにくかった ページの先頭へ 戻る 道路規制情報 個人情報保護方針 このサイトについて 役場窓口一覧 ウェブアクセシビリティ方針 瀬戸内町役場 〒894-1592 鹿児島県大島郡瀬戸内町古仁屋船津23 電話番号:0997-72-1111 ファックス:0997-72-1120 Copyright © 鹿児島県大島郡 瀬戸内町. All Rights Reserved.",
+    "status": "unknown",
+    "sourceSystem": "municipality_direct",
+    "sourceUrl": "https://www.town.setouchi.lg.jp/kanzai/20261223_kenyuchibaikyaku.html",
+    "officialSourceUrl": "https://www.town.setouchi.lg.jp/kanzai/20261223_kenyuchibaikyaku.html",
+    "lastChecked": "2026-12-24",
+    "dataQuality": "official",
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "dentsuFitScore": 12,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "企画提案"
+    ],
+    "classificationVersion": 2,
+    "attachments": [
+      {
+        "name": "県有地売却のお知らせ（PDF：456KB）",
+        "url": "https://www.town.setouchi.lg.jp/kanzai/documents/kenyuchibaikyaku.pdf"
+      }
+    ],
+    "sourceCount": 1,
+    "pastAwards": [],
+    "vendorHistory": [],
+    "historyStatus": "unverified",
+    "historyCheckedYears": [
+      2025,
+      2024,
+      2023
+    ],
+    "historyCoverageYears": []
   }
 ]
