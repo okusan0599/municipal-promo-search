@@ -22551,7 +22551,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果・発注見通し",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b18f76f-bca4\"",
@@ -34733,7 +34733,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果・各種選定結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"5936-662283ef0c8cb\"",
@@ -35017,7 +35017,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -63023,9 +63023,9 @@
     "municipalityCode": "215023",
     "url": "https://www.town.tomika.gifu.jp/fs/1/3/5/0/9/9/_/_______4_8__.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:22+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:22+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:46+00:00",
     "coveredYears": [
       2022
     ],
@@ -63043,9 +63043,9 @@
     "municipalityCode": "215023",
     "url": "https://www.town.tomika.gifu.jp/fs/3/4/2/0/2/8/_/_______8_4__.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:22+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:22+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:47+00:00",
     "coveredYears": [
       2026
     ],
@@ -63063,9 +63063,9 @@
     "municipalityCode": "215023",
     "url": "https://www.town.tomika.gifu.jp/fs/3/4/5/2/6/5/_/_______8_5__.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:23+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:23+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:48+00:00",
     "coveredYears": [
       2026
     ],
@@ -63083,9 +63083,9 @@
     "municipalityCode": "215023",
     "url": "https://www.town.tomika.gifu.jp/fs/3/4/9/5/9/9/_/_______8_6__.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:23+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:23+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:48+00:00",
     "coveredYears": [
       2026
     ],
@@ -63103,9 +63103,9 @@
     "municipalityCode": "215023",
     "url": "https://www.town.tomika.gifu.jp/fs/3/5/3/8/3/6/_/_______8_7__.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:24+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:24+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:49+00:00",
     "coveredYears": [
       2026
     ],
@@ -63123,9 +63123,9 @@
     "municipalityCode": "215023",
     "url": "https://www.town.tomika.gifu.jp/fs/3/5/7/5/0/8/_/_______8_8__.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:25+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:25+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:49+00:00",
     "coveredYears": [
       2026
     ],
@@ -63143,9 +63143,9 @@
     "municipalityCode": "222062",
     "url": "https://www.city.mishima.shizuoka.jp/page/3030.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:25+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:25+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:50+00:00",
     "coveredYears": [
       2023
     ],
@@ -63155,17 +63155,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Tue, 03 Nov 2026 17:00:54 GMT",
-    "contentHash": "0a75723aa2971560b19d7ebdb639a6bc46290bb90053abc37c7636d524ea65f7"
+    "lastModified": "Thu, 24 Dec 2026 17:00:50 GMT",
+    "contentHash": "0970c6ff98223338153b0ab8bc77dfe4fd633588e3db43326852a9189f122807"
   },
   {
     "id": "1bc60460ac9dc43c",
     "municipalityCode": "222062",
     "url": "https://www.city.mishima.shizuoka.jp/page/31400.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:26+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:26+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:50+00:00",
     "coveredYears": [
       2026
     ],
@@ -63175,17 +63175,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Tue, 03 Nov 2026 17:01:42 GMT",
-    "contentHash": "0dc55ce191b3a380493f91daebba99dc401e3c8aa0ca00f286a058056cecd627"
+    "lastModified": "Thu, 24 Dec 2026 17:01:34 GMT",
+    "contentHash": "e7854aa453a945de67bee4144064d45bf9d66f570998cbb1adab7c79f77b6309"
   },
   {
     "id": "2d3a8ec3ce15dc2c",
     "municipalityCode": "222062",
     "url": "https://www.city.mishima.shizuoka.jp/page/3175.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:26+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:26+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:51+00:00",
     "coveredYears": [
       2024
     ],
@@ -63195,17 +63195,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Tue, 03 Nov 2026 17:00:55 GMT",
-    "contentHash": "617efa4e5188d240f1aaed974c2c488e420d6f8f684773fa9ec0edc2b9cbbbb5"
+    "lastModified": "Thu, 24 Dec 2026 17:00:52 GMT",
+    "contentHash": "3188f004401bad40810101fc8d3f01edee3dec2cf812f19684303859472d6566"
   },
   {
     "id": "e7d7d6dd7e705bdb",
     "municipalityCode": "222062",
     "url": "https://www.city.mishima.shizuoka.jp/page/3464.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:28+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:28+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:52+00:00",
     "coveredYears": [
       2025
     ],
@@ -63215,8 +63215,8 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Tue, 03 Nov 2026 17:00:57 GMT",
-    "contentHash": "d8c6a9be53ccaffd1368bd94e4af5f7b53dcfaf2069573ffc8d087152ecf5be9"
+    "lastModified": "Thu, 24 Dec 2026 17:00:54 GMT",
+    "contentHash": "9c20e64864661e986dcce270211a7788a725610a4b784f6e9192444db1601dda"
   },
   {
     "id": "215d5ca9bd480c94",
@@ -63271,9 +63271,9 @@
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/nyuusatsu_kekka/1002088.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:29+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:29+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:54+00:00",
     "coveredYears": [
       2025
     ],
@@ -63282,18 +63282,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"70b4-65f74bb8c3169\"",
-    "lastModified": "Wed, 04 Nov 2026 15:07:07 GMT",
-    "contentHash": "bd14925d3903931ab1953315b46c0c76c33fd96a9883409a8536b0c8a426fbef"
+    "etag": "\"710c-66369334120b9\"",
+    "lastModified": "Thu, 24 Dec 2026 23:02:22 GMT",
+    "contentHash": "6d4ee7f82e1cdb76ab15d841e9b53f8272bec229785e5ce774cd3a48d824010a"
   },
   {
     "id": "7fbc087ab79bb8fd",
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/nyuusatsu_kekka/1002085.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:30+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:30+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:55+00:00",
     "coveredYears": [
       2026
     ],
@@ -63302,18 +63302,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"64fc-65f74bb7ca4f1\"",
-    "lastModified": "Wed, 04 Nov 2026 15:07:06 GMT",
-    "contentHash": "6a07f42311a4947d074aa28df73f2fbf20d92a5611e36e106a089aa642d504e5"
+    "etag": "\"6554-66369333053f1\"",
+    "lastModified": "Thu, 24 Dec 2026 23:02:21 GMT",
+    "contentHash": "da9dfbf85bd2a73b448654bfdee435d36fc8c095039b9926f448005d5db9335d"
   },
   {
     "id": "31bcc42a2a9c3c76",
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/nyuusatsu_kekka/1002086.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:31+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:31+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:56+00:00",
     "coveredYears": [
       2026
     ],
@@ -63322,18 +63322,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6589-65f74bb7cdf89\"",
-    "lastModified": "Wed, 04 Nov 2026 15:07:06 GMT",
-    "contentHash": "aa05a0cd2f21c1db7128f68222324d5f1d3c8771af7a982ef50846192e9573ff"
+    "etag": "\"65e1-6636933309659\"",
+    "lastModified": "Thu, 24 Dec 2026 23:02:21 GMT",
+    "contentHash": "d13a7ccc051ea0bb52cc5f7bd4cd3cfb571ba58156b0feec30138c506fb0530f"
   },
   {
     "id": "c3dd5058a97c5ffc",
     "municipalityCode": "222119",
     "url": "https://www.city.iwata.shizuoka.jp/sangyou_business/nyuusatsu_keiyaku/nyuusatsu_kekka/1002087.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:32+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:32+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:57+00:00",
     "coveredYears": [
       2026
     ],
@@ -63342,9 +63342,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"74ae-65f74bb7d3579\"",
-    "lastModified": "Wed, 04 Nov 2026 15:07:06 GMT",
-    "contentHash": "412d689f8b95826f619d7dc316fef3599b673cf9ce7237a6537e571a477b2bd0"
+    "etag": "\"795a-66369333103b9\"",
+    "lastModified": "Thu, 24 Dec 2026 23:02:21 GMT",
+    "contentHash": "2ce83719f200908f75e5fa550613b0c3626daf23e9ca52e8893571a8f6d795c4"
   },
   {
     "id": "891803c113bb87d2",
@@ -67806,10 +67806,10 @@
     "id": "f790e7f39b36fd8f",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4555d59fb8.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:10+00:00",
-    "lastFailureAt": "2026-11-06T21:43:08+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:08+00:00",
+    "lastFailureAt": "2026-12-24T23:41:37+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:37+00:00",
     "coveredYears": [
       2013
     ],
@@ -67827,10 +67827,10 @@
     "id": "aa2f83418be2231e",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4555d7d52a.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:10+00:00",
-    "lastFailureAt": "2026-11-06T21:43:08+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:08+00:00",
+    "lastFailureAt": "2026-12-24T23:41:37+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:37+00:00",
     "coveredYears": [
       2013
     ],
@@ -67848,10 +67848,10 @@
     "id": "5caf16129a193c77",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4555da3afe.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:11+00:00",
-    "lastFailureAt": "2026-11-06T21:43:09+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:09+00:00",
+    "lastFailureAt": "2026-12-24T23:41:38+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:38+00:00",
     "coveredYears": [
       2013
     ],
@@ -67869,10 +67869,10 @@
     "id": "1749f5923dcb8004",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4555de45c5.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:12+00:00",
-    "lastFailureAt": "2026-11-06T21:43:10+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:10+00:00",
+    "lastFailureAt": "2026-12-24T23:41:38+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:38+00:00",
     "coveredYears": [
       2013
     ],
@@ -67890,10 +67890,10 @@
     "id": "ca835428aef507ef",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4555e3076b.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:12+00:00",
-    "lastFailureAt": "2026-11-06T21:43:10+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:10+00:00",
+    "lastFailureAt": "2026-12-24T23:41:39+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:39+00:00",
     "coveredYears": [
       2013
     ],
@@ -67911,10 +67911,10 @@
     "id": "12ee30c33af9e136",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd45568c1c72.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:13+00:00",
-    "lastFailureAt": "2026-11-06T21:43:11+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:11+00:00",
+    "lastFailureAt": "2026-12-24T23:41:40+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:40+00:00",
     "coveredYears": [
       2014
     ],
@@ -67932,10 +67932,10 @@
     "id": "fb6f61338a1f2fb5",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd45568dfd66.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:13+00:00",
-    "lastFailureAt": "2026-11-06T21:43:12+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:12+00:00",
+    "lastFailureAt": "2026-12-24T23:41:40+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:40+00:00",
     "coveredYears": [
       2014
     ],
@@ -67953,10 +67953,10 @@
     "id": "4fde4215cd894c0b",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd455690a9e7.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:14+00:00",
-    "lastFailureAt": "2026-11-06T21:43:12+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:12+00:00",
+    "lastFailureAt": "2026-12-24T23:41:41+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:41+00:00",
     "coveredYears": [
       2014
     ],
@@ -67974,10 +67974,10 @@
     "id": "e45bb055ce74623c",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd455692d8a8.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:14+00:00",
-    "lastFailureAt": "2026-11-06T21:43:13+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:13+00:00",
+    "lastFailureAt": "2026-12-24T23:41:42+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:42+00:00",
     "coveredYears": [
       2014
     ],
@@ -67995,10 +67995,10 @@
     "id": "be411c592af089b5",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd455694b49a.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:15+00:00",
-    "lastFailureAt": "2026-11-06T21:43:14+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:14+00:00",
+    "lastFailureAt": "2026-12-24T23:41:42+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:42+00:00",
     "coveredYears": [
       2013,
       2014
@@ -68017,10 +68017,10 @@
     "id": "5530e3e8a605d1b3",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4557004568.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:16+00:00",
-    "lastFailureAt": "2026-11-06T21:43:14+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:14+00:00",
+    "lastFailureAt": "2026-12-24T23:41:43+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:43+00:00",
     "coveredYears": [
       2015
     ],
@@ -68038,10 +68038,10 @@
     "id": "3979c61082d892a0",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4557028221.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:16+00:00",
-    "lastFailureAt": "2026-11-06T21:43:15+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:15+00:00",
+    "lastFailureAt": "2026-12-24T23:41:44+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:44+00:00",
     "coveredYears": [
       2015
     ],
@@ -68059,10 +68059,10 @@
     "id": "b2d31b37f3b9f56f",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4557050ddd.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:17+00:00",
-    "lastFailureAt": "2026-11-06T21:43:16+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:16+00:00",
+    "lastFailureAt": "2026-12-24T23:41:44+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:44+00:00",
     "coveredYears": [
       2015
     ],
@@ -68080,10 +68080,10 @@
     "id": "133c3717732e7b07",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd455707a20f.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:17+00:00",
-    "lastFailureAt": "2026-11-06T21:43:16+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:16+00:00",
+    "lastFailureAt": "2026-12-24T23:41:45+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:45+00:00",
     "coveredYears": [
       2014,
       2015
@@ -68102,10 +68102,10 @@
     "id": "c7ddbc0e27d610ba",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd45570d4dba.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-08T02:12:19+00:00",
-    "lastFailureAt": "2026-11-06T21:43:17+00:00",
-    "nextCrawlAt": "2026-11-07T09:43:17+00:00",
+    "lastFailureAt": "2026-12-24T23:41:45+00:00",
+    "nextCrawlAt": "2026-12-25T23:41:45+00:00",
     "coveredYears": [
       2015
     ],
@@ -119911,9 +119911,9 @@
     "municipalityCode": "322016",
     "url": "https://www.city.matsue.lg.jp/material/files/group/111/R8_shienin_sinsakekka_hp.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-04T15:39:28+00:00",
+    "lastSuccessAt": "2026-12-24T23:41:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-07T15:39:28+00:00",
+    "nextCrawlAt": "2026-12-27T23:41:53+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果 (PDFファイル: 55.5KB)",
@@ -144670,6 +144670,36 @@
     "title": "一覧",
     "discoveryMethod": "procurement_page",
     "priority": 3,
+    "active": true
+  },
+  {
+    "id": "55e7b04ee92d8eaa",
+    "municipalityCode": "222119",
+    "url": "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/002/087/kekka11-14.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "入札結果11月 （PDF 616.5KB）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "ae6eee1f299981b8",
+    "municipalityCode": "222119",
+    "url": "https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/002/087/kekka12-22.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "入札結果12月 （PDF 315.1KB）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true
   }
 ]
