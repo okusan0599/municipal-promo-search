@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2026-12-25T06:21:19+00:00",
-  "updated_at": "2026-12-25T06:29:06+00:00",
+  "started_at": "2026-12-25T14:51:40+00:00",
+  "updated_at": "2026-12-25T15:00:04+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 118,
     "status": {
       "state": "completed",
-      "started_at": "2026-12-25T06:21:20+00:00",
-      "updated_at": "2026-12-25T06:21:26+00:00",
+      "started_at": "2026-12-25T14:51:40+00:00",
+      "updated_at": "2026-12-25T14:51:46+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -24,28 +24,28 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 72,
-    "failed": 28,
-    "sourcesAdded": 7,
-    "historySourcesAdded": 17
+    "succeeded": 82,
+    "failed": 18,
+    "sourcesAdded": 0,
+    "historySourcesAdded": 25
   },
   "direct": {
     "processed": 50,
-    "succeeded": 26,
-    "failed": 24,
-    "projects": 116,
-    "unchanged": 0,
-    "historySourcesAdded": 55
+    "succeeded": 30,
+    "failed": 20,
+    "projects": 139,
+    "unchanged": 2,
+    "historySourcesAdded": 82
   },
   "history": {
     "processed": 30,
-    "succeeded": 29,
-    "failed": 1,
-    "awards": 0,
-    "documents": 0,
-    "unchanged": 1
+    "succeeded": 30,
+    "failed": 0,
+    "awards": 15,
+    "documents": 5,
+    "unchanged": 0
   },
-  "statusNormalized": 25,
+  "statusNormalized": 0,
   "historyLinkedProjects": 0,
   "coverage": {
     "municipalities": 1788,
@@ -55,8 +55,8 @@
     "sources": 7004,
     "projects": 6368,
     "projectsWithDeadline": 2215,
-    "historySources": 8393,
-    "historyMunicipalities": 546,
+    "historySources": 8394,
+    "historyMunicipalities": 547,
     "historyAwards": 1946,
     "historyLinkedProjects": 609
   },
@@ -68,8 +68,8 @@
     "sources": 7004,
     "projects": 6368,
     "projectsWithDeadline": 2215,
-    "historySources": 8393,
-    "historyMunicipalities": 546,
+    "historySources": 8394,
+    "historyMunicipalities": 547,
     "historyAwards": 1946,
     "historyLinkedProjects": 609,
     "officialDirectProjects": 4366,
