@@ -64338,17 +64338,17 @@
     "municipalityCode": "222194",
     "url": "https://www.city.shimoda.shizuoka.jp/file/r8.7.28入札結果.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:08+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:08+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:32+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "R8.7.28入札結果(pdf 389kb)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"5f293-65f767e51dcd2\"",
-    "lastModified": "Wed, 04 Nov 2026 17:13:10 GMT",
+    "etag": "\"5f293-663786ec06235\"",
+    "lastModified": "Fri, 25 Dec 2026 17:12:45 GMT",
     "contentHash": "5213c82d257b24ea0ce2d09efe751f01e3e7c107d0fe4f22f578a02e2e4e0b93"
   },
   {
@@ -64356,9 +64356,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00014600/00014697/R080417%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:11+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:11+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:34+00:00",
     "coveredYears": [
       2026
     ],
@@ -64376,9 +64376,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00014700/00014752/R080511%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:13+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:13+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:34+00:00",
     "coveredYears": [
       2026
     ],
@@ -64396,9 +64396,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00014900/00014939/R080521%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:16+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:16+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:35+00:00",
     "coveredYears": [
       2026
     ],
@@ -64416,9 +64416,9 @@
     "municipalityCode": "016446",
     "url": "https://www.town.hokkaido-ikeda.lg.jp/files/00014900/00014945/R080424%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:18+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:18+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:36+00:00",
     "coveredYears": [
       2026
     ],
@@ -64436,9 +64436,9 @@
     "municipalityCode": "173614",
     "url": "https://www.town.tsubata.lg.jp/page/11049.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:20+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:20+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:37+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "R8年度入札結果",
@@ -64446,17 +64446,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Wed, 04 Nov 2026 16:00:31 GMT",
-    "contentHash": "7d593058cbf63f8cfacea28fa3d69d588551d79237ec30947cbc635315429956"
+    "lastModified": "Fri, 25 Dec 2026 16:00:34 GMT",
+    "contentHash": "5044b2da93ed070de2e1d1fd82a2f7e9af7197d3b0b10904ddb308eb3ea1ba26"
   },
   {
     "id": "e524392042c0f768",
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/0728.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:21+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:21+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:38+00:00",
     "coveredYears": [
       2021
     ],
@@ -64474,9 +64474,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/0825.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:22+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:22+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:39+00:00",
     "coveredYears": [
       2021
     ],
@@ -64494,9 +64494,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/10gatu27.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:23+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:23+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:40+00:00",
     "coveredYears": [
       2021
     ],
@@ -64514,9 +64514,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/10gatu8.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:23+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:23+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:41+00:00",
     "coveredYears": [
       2021
     ],
@@ -64534,9 +64534,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/11gatu24.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:24+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:24+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:42+00:00",
     "coveredYears": [
       2021
     ],
@@ -64554,9 +64554,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/31222.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:25+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:25+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:43+00:00",
     "coveredYears": [
       2021
     ],
@@ -64574,9 +64574,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/40126.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:26+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:26+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:44+00:00",
     "coveredYears": [
       2022
     ],
@@ -64594,9 +64594,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/702/40224.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:27+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:27+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:45+00:00",
     "coveredYears": [
       2022
     ],
@@ -64614,9 +64614,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_02.04.01.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T02:41:28+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T02:41:28+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:46+00:00",
     "coveredYears": [
       2020
     ],
@@ -64634,9 +64634,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_02.04.30.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:19+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:19+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:48+00:00",
     "coveredYears": [
       2020
     ],
@@ -64654,9 +64654,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_02.05.27.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:20+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:20+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:49+00:00",
     "coveredYears": [
       2020
     ],
@@ -64674,9 +64674,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_02.06.24.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:21+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:21+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:50+00:00",
     "coveredYears": [
       2020
     ],
@@ -64694,9 +64694,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_02.07.29.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:22+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:22+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:51+00:00",
     "coveredYears": [
       2020
     ],
@@ -64714,9 +64714,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_2021-03-24.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:23+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:23+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:51+00:00",
     "coveredYears": [
       2021
     ],
@@ -64734,9 +64734,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_2021-02-24.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:23+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:23+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:52+00:00",
     "coveredYears": [
       2021
     ],
@@ -64754,9 +64754,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_2021-01-27.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:24+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:24+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:53+00:00",
     "coveredYears": [
       2021
     ],
@@ -64774,9 +64774,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_2020-12-23.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:25+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:25+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:54+00:00",
     "coveredYears": [
       2020
     ],
@@ -64794,9 +64794,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/703/nyusatsu_2020-11-25.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:26+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:26+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:55+00:00",
     "coveredYears": [
       2020
     ],
@@ -64814,9 +64814,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/704/nyusatsu_1.05.30.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:27+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:27+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:56+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年5月30日入札結果一覧 （PDF 102.2KB）",
@@ -64832,9 +64832,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/704/nyusatsu_1.10.29.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:28+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:28+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:57+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年10月29日入札結果一覧 （PDF 106.2KB）",
@@ -64850,9 +64850,9 @@
     "municipalityCode": "075418",
     "url": "https://www.town.hirono.fukushima.jp/_res/projects/default_project/_page_/001/002/704/nyusatsu_1.11.29.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:29+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:29+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:58+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "令和元年11月29日入札結果一覧 （PDF 79.1KB）",
@@ -132495,9 +132495,9 @@
     "municipalityCode": "173614",
     "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8162.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:17+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:17+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:46+00:00",
     "coveredYears": [
       2026
     ],
@@ -132508,16 +132508,16 @@
     "active": true,
     "etag": null,
     "lastModified": "Mon, 26 Oct 2026 08:30:07 GMT",
-    "contentHash": "8367842279a1416c00c84141c86a86e7bdfd3114232ca19f48e63df43f97e0a3"
+    "contentHash": null
   },
   {
     "id": "48b36b3d2b9b440a",
     "municipalityCode": "173614",
     "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8146.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:17+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:17+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:47+00:00",
     "coveredYears": [
       2026
     ],
@@ -132528,16 +132528,16 @@
     "active": true,
     "etag": null,
     "lastModified": "Mon, 19 Oct 2026 09:00:11 GMT",
-    "contentHash": "93a0f8c19a5795688af1477376d5711c17c8501f6df4f09aa4a90153d732be1b"
+    "contentHash": null
   },
   {
     "id": "b71577f489f4cb05",
     "municipalityCode": "173614",
     "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8134.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T11:14:18+00:00",
+    "lastSuccessAt": "2026-12-25T20:46:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T11:14:18+00:00",
+    "nextCrawlAt": "2026-12-28T20:46:47+00:00",
     "coveredYears": [
       2026
     ],
@@ -132548,7 +132548,7 @@
     "active": true,
     "etag": null,
     "lastModified": "Tue, 13 Oct 2026 03:45:07 GMT",
-    "contentHash": "5c46e23ab1f3732022c77dd426966018d2c48f59a482ff14aed127d27f7cf1c1"
+    "contentHash": null
   },
   {
     "id": "d22a098e8cebebc8",
@@ -137350,7 +137350,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約可能事業者(母子等就業支援団体)の募集",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -144739,6 +144739,81 @@
     "title": "年末・年始の市役所業務",
     "discoveryMethod": "link_discovery",
     "priority": 3,
+    "active": true
+  },
+  {
+    "id": "aaee29dd9c0f57e5",
+    "municipalityCode": "173614",
+    "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8499.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年12月17日入札結果 [PDFファイル／5KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "d50186e18205e83d",
+    "municipalityCode": "173614",
+    "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8480.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年12月10日入札結果 [PDFファイル／43KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "ee41a2e21d7a8564",
+    "municipalityCode": "173614",
+    "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8418.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年12月4日入札結果 [PDFファイル／7KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "6173e740d7c018bc",
+    "municipalityCode": "173614",
+    "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8383.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年11月27日入札結果 [PDFファイル／109KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "da7cba8d2ec90f79",
+    "municipalityCode": "173614",
+    "url": "https://www.town.tsubata.lg.jp/uploaded/attachment/8307.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年11月19日入札結果 [PDFファイル／9KB]",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
     "active": true
   }
 ]

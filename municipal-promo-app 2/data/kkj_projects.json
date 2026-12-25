@@ -30,7 +30,7 @@
     "sourceUrl": "https://www.city.kagoshima.lg.jp/shimin/shiminbunka/bunkashinko/shise/nyusatsu/kokuji/documents/kokuji-maeniwa.pdf",
     "sourceName": "鹿児島県鹿児島市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：213KB）",
@@ -73,7 +73,7 @@
     "sourceUrl": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/documents/01kokuji-hokubu1.pdf",
     "sourceName": "鹿児島県鹿児島市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：148KB）",
@@ -139,7 +139,7 @@
     "sourceUrl": "https://www.pref.kochi.lg.jp/doc/2026022600224/file_contents/file_202612163102912_1.pdf",
     "sourceName": "高知県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書[PDF：185KB]",
@@ -150,6 +150,44 @@
     "procedureType": "一般競争入札",
     "lgCode": "39",
     "cityCode": ""
+  },
+  {
+    "id": "5b4d6a0e0dd54d974b",
+    "area": "近畿",
+    "region": "大阪府",
+    "municipality": "門真市",
+    "organization": "大阪府門真市",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-04",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": 292.9,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "業務委託",
+      "除外:清掃"
+    ],
+    "title": "郵送期限：1月21日 門真市庁舎備品等移送業務委託",
+    "summary": "郵送期限:1月21日 門真市庁舎備品等移送業務委託 1令和8年度郵便による一般競争入札実施要領下記のとおり郵便による一般競争入札を行いますので、参加を希望する方は、必要書類を本要領に従って提出して下さい。 令和8年12月25日門真市長 宮本 一孝1 入札に付する事項(1) 件名 門真市庁舎備品等移送業務委託(2) 履行場所 門真市中町1番1号 門真市役所門真市泉町7番23号 泉町浄水場門真市深田町19番5号 門真市立リサイクルプラザ(3) 概要 次に掲げる業務ア 作業工程表等の作成と提出(任意様式)イ 発注者との事前協議ウ 必要な資材の供給及び回収エ 搬出、搬入及び動線場所における必要箇所の養生オ 物品の梱包、搬出入、並びに設置及び開梱カ 作業終了後の残材回収及び作業現場の清掃キ 作業終了後の確認及び検査立会いク 作業完了報告書の提出(任意様式)ケ その他発注者が指示する軽微な作業(4) 契約期間ア 契約期間 契約締結日から令和",
+    "status": "open",
+    "sourceUrl": "https://www.city.kadoma.osaka.jp/material/files/group/86/isougyoumuHP.zip",
+    "sourceName": "大阪府門真市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "一般競争入札",
+    "lgCode": "27",
+    "cityCode": "272230"
   },
   {
     "id": "4744acc571d8c9155c",
@@ -185,7 +223,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_198.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -222,7 +260,7 @@
     "sourceUrl": "https://www.union.hiroshima-water.lg.jp/file/business/itakuekimu/hiroshima/261224_koukoku.pdf",
     "sourceName": "広島水道事務所広島県広島市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "機密データの保存等に関する申出書[Word/31KB]",
@@ -243,13 +281,13 @@
     "cityCode": "341002"
   },
   {
-    "id": "9f5e16ff828d38bc42",
-    "area": "近畿",
-    "region": "奈良県",
-    "municipality": "奈良市",
-    "organization": "奈良県奈良市",
-    "noticeDate": "2026-12-18",
-    "deadline": "2027-01-08",
+    "id": "f3663bb288f3537d55",
+    "area": "沖縄",
+    "region": "沖縄県",
+    "municipality": "沖縄県",
+    "organization": "沖縄県",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-07",
     "presentationDate": null,
     "tenderDate": null,
     "openingDate": null,
@@ -265,84 +303,30 @@
     "dentsuCategoryLabels": [],
     "dentsuSignals": [
       "業務委託",
-      "除外:物品購入"
+      "除外:清掃",
+      "除外:廃棄物"
     ],
-    "title": "「不在者投票等事務業務及びコールセンター等業務委託 （奈良県知事選挙、奈良県議会議員選挙）」に係る一般競争入札について",
-    "summary": "「不在者投票等事務業務及びコールセンター等業務委託 (奈良県知事選挙、奈良県議会議員選挙)」に係る一般競争入札について 本文 「不在者投票等事務業務及びコールセンター等業務委託 (奈良県知事選挙、奈良県議会議員選挙)」に係る一般競争入札について ページID:0280734更新日:2026年12月18日更新印刷ページ表示 「不在者投票等事務業務及びコールセンター等業務委託(奈良県知事選挙、奈良県議会議員選挙)​」に係る一般競争入札を実施します。概要1.業務名 不在者投票等事務業務及びコールセンター等業務委託(奈良県知事選挙、奈良県議会議員選挙)2.業務場所 奈良市選挙管理委員会事務局3.業務期間 契約の日から令和9年4月12日まで4.業務概要 公職選挙法に基づき令和9年4月11日執行予定の奈良県知事選挙及び奈良県議会議員選挙に係る不在者投票等事務業務及びコールセンター等業務を行う。入札参加申請(1) 入札参加を申請する者は、次に掲",
+    "title": "天日乾燥床清掃業務委託（R8）に係る一般競争入札",
+    "summary": "天日乾燥床清掃業務委託(R8)に係る一般競争入札 1一般競争入札公告(単体発注・事前審査型)沖縄県土木建築部一般競争入札公告地方自治法(昭和22年法律第67号)第234条第1項の規定により、一般競争入札(以下「入札」という。)を次のとおり実施する。 令和8年12月25日沖縄県下水道事務所長 宮里 政規1 業務概要(1) 業務名称 天日乾燥床清掃業務委託(R8)(2) 業務場所 西原浄化センター(3) 業務目的 場内施設に堆積しているスカム(汚泥)を回収し、指定場所まで運搬する業務である。 (4) 業務期間 契約締結日の翌日から令和9年3月31日まで(5) 発注形態 単体発注(6) 資格審査方法 事前審査型 ※入札参加資格の審査を開札前に行う。 2 入札参加資格次に掲げる条件をすべて満たしている有資格者であること。 (1) 地方自治法施行令(昭和22年政令第16号)第167条の4の規定に該当していないこと。 (2) 入札応募調書提",
     "status": "open",
-    "sourceUrl": "https://www.city.nara.lg.jp/soshiki/140/280734.html",
-    "sourceName": "奈良県奈良市",
+    "sourceUrl": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/526/01_koukoku_r8tenpi.pdf",
+    "sourceName": "沖縄県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
-        "name": "入札公告文 [PDFファイル／213KB]",
-        "url": "https://www.city.nara.lg.jp/uploaded/attachment/220539.pdf"
+        "name": "2.特記仕様書 （PDF 413.7KB）",
+        "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/526/02_shiyousyo_r8tenpi.pdf"
       },
       {
-        "name": "仕様書 [PDFファイル／552KB]",
-        "url": "https://www.city.nara.lg.jp/uploaded/attachment/220540.pdf"
-      },
-      {
-        "name": "経歴書 [Wordファイル／26KB]",
-        "url": "https://www.city.nara.lg.jp/uploaded/attachment/220545.doc"
+        "name": "3.【別添】特記仕様書 （PDF 2.6MB）",
+        "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/526/03_betten-shiyousyo_r8tenpi.pdf"
       }
     ],
     "category": "役務",
     "procedureType": "",
-    "lgCode": "29",
-    "cityCode": "292010"
-  },
-  {
-    "id": "0e48eeabbb85a4d01e",
-    "area": "九州",
-    "region": "鹿児島県",
-    "municipality": "鹿児島市",
-    "organization": "鹿児島県鹿児島市",
-    "noticeDate": "2026-12-18",
-    "deadline": "2027-01-08",
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [
-      "業務委託",
-      "除外:管工事"
-    ],
-    "title": "鹿児島市高齢者福祉センター谷山汚水量認定メーター取替業務委託契約に係る制限付き一般競争入札（公告）",
-    "summary": "鹿児島市高齢者福祉センター谷山汚水量認定メーター取替業務委託契約に係る制限付き一般競争入札(公告) 告 示 第1368号令和8年12月18日鹿児島市長 下 鶴 隆 央鹿児島市高齢者福祉センター谷山汚水量認定メーター取替業務委託契約に係る制限付き一般競争入札の実施及びこの入札に参加する者の資格について(公告)鹿児島市高齢者福祉センター谷山汚水量認定メーター取替業務委託契約に係る制限付き一般競争入札を下記のとおり行うことについて、本入札に参加する者に必要な資格を、地方自治法施行令(昭和22年政令第16号)第167条の5第1項及び第167条の5の2の規定に基づき次のとおり定めたので、同令第167条の5第2項及び第167条の6第1項並びに鹿児島市契約規則(昭和60年規則第25号)第3条の規定により公告します。なお、この契約に係る制限付き一般競争入札に参加する資格を得ようとする者は、下記の要領により制限付き一般競争入札参加資格審査申請書及",
-    "status": "open",
-    "sourceUrl": "https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/ikigaishien/documents/01_r8senta-koukokubun.pdf",
-    "sourceName": "鹿児島県鹿児島市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [
-      {
-        "name": "仕様書（PDF：125KB）",
-        "url": "https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/ikigaishien/documents/02_r8senta-siyousyo.pdf"
-      },
-      {
-        "name": "位置図（PDF：1,336KB）、",
-        "url": "https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/ikigaishien/documents/02-1_r8senta-itizu.pdf"
-      },
-      {
-        "name": "一覧表（PDF：229KB）",
-        "url": "https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/ikigaishien/documents/02-2_r8senta-itiranhyou.pdf"
-      }
-    ],
-    "category": "役務",
-    "procedureType": "制限付き一般競争入札",
-    "lgCode": "46",
-    "cityCode": "462012"
+    "lgCode": "47",
+    "cityCode": ""
   },
   {
     "id": "b9c63938542dd4f35b",
@@ -374,7 +358,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_199.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -409,7 +393,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_194.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -444,7 +428,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_196.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -491,7 +475,7 @@
     "sourceUrl": "https://www.pref.chiba.lg.jp/kankou/chiba-nature/r8yjouhouhasshin.html",
     "sourceName": "千葉県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "企画提案仕様書（PDF：212.6KB）",
@@ -531,7 +515,7 @@
     "sourceUrl": "https://www.nedo.go.jp/content/800077195.pdf",
     "sourceName": "国立研究開発法人新エネルギー・産業技術総合開発機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書（1.2MB）",
@@ -573,7 +557,7 @@
     "sourceUrl": "https://www.city.yamaguchi.lg.jp/uploaded/attachment/129509.pdf",
     "sourceName": "山口県山口市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "入札条件 [PDFファイル／101KB]",
@@ -627,7 +611,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_203.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -673,7 +657,7 @@
     "sourceUrl": "https://www.pref.akita.lg.jp/uploads/public/archive_0000101452_00/01_%E5%85%AC%E5%91%8A%E6%96%87%EF%BC%88%E3%83%86%E3%83%AC%E3%83%93%E5%BA%83%E5%A0%B1%EF%BC%89%20(1).pdf",
     "sourceName": "秋田県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "２ 仕様書 [58KB]",
@@ -724,7 +708,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00326144/3_26144_529260_up_yruqcaet.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "プロポーザル実施要領（PDF：440.1キロバイト）",
@@ -764,7 +748,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/47_2026_42.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -799,7 +783,51 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_208.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "",
+    "cityCode": ""
+  },
+  {
+    "id": "51d613d69112f2c5da",
+    "area": "",
+    "region": "",
+    "municipality": "科学技術振興機構様",
+    "organization": "科学技術振興機構様",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-14",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 52,
+    "dentsuFitLevel": "medium",
+    "dentsuCategories": [
+      "content_media",
+      "web_app_service"
+    ],
+    "dentsuCategoryLabels": [
+      "メディア・コンテンツ・動画",
+      "Web・アプリ・デジタルサービス"
+    ],
+    "dentsuSignals": [
+      "編集",
+      "ポータルサイト"
+    ],
+    "title": "令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務 一式",
+    "summary": "令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務 一式 令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務 一式 仕様書(令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務).pdf 入札説明書(令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務).pdf 各種様式(令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務).zip 提案書作成要領(令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務).pdf 提案書様式(令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務).docx 総合評価基準(令和9年度「客観日本」中国語ポータルサイトに係る編集等支援業務).pdf 【本公告に関する問い合わせ先】 東京都千代田区五番町7 K’s五番町 国立研究開発法人科学技術振興機構 経理部調達室 調達第二課 担当:鹿熊 俊太朗 TEL:03-3512-3535",
+    "status": "open",
+    "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/47_2026_43.html",
+    "sourceName": "科学技術振興機構様",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -837,7 +865,7 @@
     "sourceUrl": "https://www.city.minoh.lg.jp/keiyaku/ippannkyousounyuusatu/documents/r9senkyotpukaihyouzyohenobuppinhanyutessyusetsueiitaku.html",
     "sourceName": "大阪府箕面市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "入札説明書（PDF：199KB）",
@@ -883,7 +911,7 @@
     "sourceUrl": "https://www.city.makinohara.shizuoka.jp/uploaded/attachment/51838.pdf",
     "sourceName": "静岡県牧之原市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -918,7 +946,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/xsZqzmEg0v20261217_21.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -955,7 +983,7 @@
     "sourceUrl": "https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/12/5351767aa5474ad212ec9c4e76ae5106.pdf",
     "sourceName": "国立大学法人琉球大学",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "入札説明書",
@@ -1002,7 +1030,7 @@
     "sourceUrl": "https://jsite.mhlw.go.jp/nagasaki-roudoukyoku/content/contents/kokoku-26122401.pdf",
     "sourceName": "厚生労働省長崎労働局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1040,7 +1068,7 @@
     "sourceUrl": "https://jsite.mhlw.go.jp/nagasaki-roudoukyoku/content/contents/kokoku-26122402.pdf",
     "sourceName": "厚生労働省長崎労働局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1078,12 +1106,171 @@
     "sourceUrl": "https://jsite.mhlw.go.jp/nagasaki-roudoukyoku/content/contents/kokoku-26122403.pdf",
     "sourceName": "厚生労働省長崎労働局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
     "lgCode": "42",
     "cityCode": "422011"
+  },
+  {
+    "id": "8229b2068fa75f2641",
+    "area": "",
+    "region": "",
+    "municipality": "科学技術振興機構様",
+    "organization": "科学技術振興機構様",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-15",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [],
+    "title": "（令和9年度）Scopusオンラインの利用 一式",
+    "summary": "(令和9年度)Scopusオンラインの利用 一式 (令和9年度)Scopusオンラインの利用 一式 仕様書((令和9年度)Scopusオンラインの利用).pdf 公募説明書((令和9年度)Scopusオンラインの利用).pdf 各種様式((令和9年度)Scopusオンラインの利用).zip 【本公告に関する問い合わせ先】 東京都千代田区四番町5番地3 サイエンスプラザ 国立研究開発法人科学技術振興機構 経理部調達室 調達第一課 担当:和田 千晴 TEL:03-5214-7996 E-mail:keiyakuk@jst.go.jp 参加者確認公募に附する事項 公告日 令和8年12月25日(金) 公告の種類 参加者確認公募 公告番号 調1-2026-205 分任契約担当者 経理部調達室長 近藤 章博 契約担当部署 経理部調達室 調達第一課 調達種別 役務 調達品目 データ検索サービス利用 1.当該招請の主旨 本調達は、国立研究開発法",
+    "status": "open",
+    "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_205.html",
+    "sourceName": "科学技術振興機構様",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "",
+    "cityCode": ""
+  },
+  {
+    "id": "d0cf944e74c0d94d04",
+    "area": "",
+    "region": "",
+    "municipality": "科学技術振興機構様",
+    "organization": "科学技術振興機構様",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-15",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [],
+    "title": "令和9年度GRANTS Data保守・運用業務 一式",
+    "summary": "令和9年度GRANTS Data保守・運用業務 一式 令和9年度GRANTS Data保守・運用業務 一式 仕様書(令和9年度GRANTS Data保守・運用業務).zip 公募説明書(令和9年度GRANTS Data保守・運用業務).pdf 各種様式(令和9年度GRANTS Data保守・運用業務).zip 【本公告に関する問い合わせ先】 東京都千代田区四番町5番地3 サイエンスプラザ 国立研究開発法人科学技術振興機構 経理部調達室 調達第一課 担当:和田 千晴 TEL:03-5214-7996 E-mail:keiyakuk@jst.go.jp 参加者確認公募に附する事項 公告日 令和8年12月25日(金) 公告の種類 参加者確認公募 公告番号 調1-2026-201 分任契約担当者 経理部調達室長 近藤 章博 契約担当部署 経理部調達室 調達第一課 調達種別 役務 調達品目 システム運用 1.当該招請の主旨 本件は、Dig",
+    "status": "open",
+    "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_201.html",
+    "sourceName": "科学技術振興機構様",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "",
+    "cityCode": ""
+  },
+  {
+    "id": "1ef2c2c26d93e8ae5b",
+    "area": "九州",
+    "region": "大分県",
+    "municipality": "大分市",
+    "organization": "大分県大分市",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-15",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 12,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "業務委託"
+    ],
+    "title": "一般競争入札「大分市マイナンバーカード交付等予約システム導入業務委託」（市民課）",
+    "summary": "一般競争入札「大分市マイナンバーカード交付等予約システム導入業務委託」(市民課) 大分市公告第713号次のとおり一般競争入札を行うので、地方自治法施行令(昭和22年政令第16号)第167条の6第1項及び大分市契約事務規則(昭和39年大分市規則第12号)第25条の規定に基づき公告する。令和8年12月25日大分市長 足立 信也1 競争入札に付する事項(1) 委 託 業 務 名 大分市マイナンバーカード交付等予約システム導入業務委託(2) 履 行 場 所 別紙仕様書のとおり(3) 履 行 期 間 別紙仕様書のとおり(4) 業 務 の 概 要 別紙仕様書のとおり(5) 予 定 価 格 ¥4,723,560-(消費税及び地方消費税を除く。)(6) 最低制限価格 設けない2 競争入札参加資格次に掲げる条件をすべて満たす者であること。1 地方自治法施行令第167条の4第1項の規定に該当しない者及び同条第2項の規定に基づく大分市の入札参加制限を",
+    "status": "open",
+    "sourceUrl": "https://www.city.oita.oita.jp/o048/documents/1222koukokubun.pdf",
+    "sourceName": "大分県大分市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "仕様書（PDF：1,099KB）",
+        "url": "https://www.city.oita.oita.jp/o048/documents/1217shiyousyo.pdf"
+      },
+      {
+        "name": "仕様書別紙1（PDF：129KB）",
+        "url": "https://www.city.oita.oita.jp/o048/documents/1217shiyousyobesshi.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "44",
+    "cityCode": "442011"
+  },
+  {
+    "id": "416a544b4e2a820f53",
+    "area": "近畿",
+    "region": "奈良県",
+    "municipality": "大和高田市",
+    "organization": "奈良県大和高田市",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-15",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "動画制作"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 3,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [
+      "content_media"
+    ],
+    "dentsuCategoryLabels": [
+      "メディア・コンテンツ・動画"
+    ],
+    "dentsuSignals": [
+      "映像",
+      "業務委託",
+      "除外:物品購入"
+    ],
+    "title": "大和高田市議会インターネット映像配信業務委託(PDFファイル:193.4KB)",
+    "summary": "大和高田市議会インターネット映像配信業務委託(PDFファイル:193.4KB) 1公告第152号入札公告次のとおり条件付き一般競争入札を行いますので、地方自治法施行令(昭和22年政令第16号)第167条の6第1項及び大和高田市契約規則(平成11年規則第9号)第7条の規定に基づき公告します。令和8年12月25日大和高田市長 堀内 大造1 件 名 大和高田市議会インターネット映像配信業務委託2 履行場所 大和高田市役所3 契約期間 令和9年4月1日から令和12年3月31日まで4 業務内容等 入札説明書(仕様書)のとおり5 入札参加資格要件 この競争入札に参加することができる者は、次に掲げる要件を全て満たしているものとします。(1)大和高田市物品購入等競争入札参加資格者登録名簿登録者のうち、次に掲げる品目のいずれかに登録している者であること。1「役務の提供(電算業務)」2「役務の提供(業務代行)」3「役務の提供(その他)」4「その他(",
+    "status": "open",
+    "sourceUrl": "https://www.city.yamatotakada.nara.jp/material/files/group/14/R08_152_koukoku.pdf",
+    "sourceName": "奈良県大和高田市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "29",
+    "cityCode": "292028"
   },
   {
     "id": "15400ea19e3bff34ec",
@@ -1115,7 +1302,7 @@
     "sourceUrl": "https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/12/kokoku_R9jimaku.pdf",
     "sourceName": "独立行政法人日本芸術文化振興会",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "入札説明書等 (366.03KB)",
@@ -1159,7 +1346,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/47_2026_45.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1194,86 +1381,12 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/xj3LjjIzqx20261218_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
     "lgCode": "23",
     "cityCode": "231002"
-  },
-  {
-    "id": "325d1180cf989d783d",
-    "area": "九州",
-    "region": "鹿児島県",
-    "municipality": "鹿児島県",
-    "organization": "鹿児島県",
-    "noticeDate": "2026-12-18",
-    "deadline": "2027-01-20",
-    "presentationDate": "2027-01-26",
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "広報・広告",
-      "メディア"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 93,
-    "dentsuFitLevel": "high",
-    "dentsuCategories": [
-      "advertising_creative",
-      "digital_social"
-    ],
-    "dentsuCategoryLabels": [
-      "広告・クリエイティブ",
-      "SNS・デジタルマーケティング"
-    ],
-    "dentsuSignals": [
-      "広告運用",
-      "インターネット広告",
-      "広報",
-      "広告",
-      "動画",
-      "企画提案"
-    ],
-    "title": "令和9年4月11日執行鹿児島県議会議員選挙啓発業務委託に係る企画コンペティションの実施について",
-    "summary": "令和9年4月11日執行鹿児島県議会議員選挙啓発業務委託に係る企画コンペティションの実施について 令和9年4月11日執行鹿児島県議会議員選挙啓発業務企画提案仕様書1 業務の名称令和9年4月11日執行鹿児島県議会議員選挙啓発業務2 業務の目的近年の選挙においては、18歳から30歳代までの若年層を中心に投票率が低い傾向にあり、令和9年4月11日執行の鹿児島県議会議員選挙においても、同様の傾向が懸念される。 このため、若年層を中心に選挙に対する関心を高めるとともに、広く県民に対し、投票日の周知や棄権防止、期日前投票の積極的な利用を呼びかけることにより、投票率の向上を図る。 特に、これまでの選挙啓発に係るフォローアップ調査の結果を踏まえ、若年層への訴求効果が期待されるSNS広告等のインターネット媒体を活用した啓発を重点的に実施する。 3 業務の内容目的を効果的に達成できる啓発内容を事業者が企画提案することとし、企画、準備、制作及び実施に係",
-    "status": "open",
-    "sourceUrl": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261218111646-1.pdf",
-    "sourceName": "鹿児島県",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [
-      {
-        "name": "企画コンペティション実施要領（PDF：237KB）",
-        "url": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261217121204-1.pdf"
-      },
-      {
-        "name": "企画提案仕様書（PDF：182KB）",
-        "url": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261217121229-1.pdf"
-      },
-      {
-        "name": "【参考】ポスター配布計画（第51回衆院選）（PDF：141KB）",
-        "url": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261216103446-1.pdf"
-      },
-      {
-        "name": "【参考】啓発物資一覧（県出先機関）（PDF：92KB）",
-        "url": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261217121431-1.pdf"
-      },
-      {
-        "name": "【参考】啓発物資一覧（市町村分）（PDF：106KB）",
-        "url": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261216103535-1.pdf"
-      },
-      {
-        "name": "【参考】第51回衆議院議員総選挙における若者意識調査（概要）（PDF：107KB）",
-        "url": "https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261216103559-1.pdf"
-      }
-    ],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "46",
-    "cityCode": ""
   },
   {
     "id": "b7eae8555905bf872f",
@@ -1307,7 +1420,7 @@
     "sourceUrl": "https://www.city.koto.lg.jp/551100/documents/youryou_2026nikkou.pdf",
     "sourceName": "東京都江東区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF：2402KB）",
@@ -1349,7 +1462,7 @@
     "sourceUrl": "https://www.city.minato.tokyo.jp/documents/185372/boshuuyoukou.pdf",
     "sourceName": "東京都港区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "【別紙1】仕様書（PDF：475KB）",
@@ -1396,7 +1509,7 @@
     "sourceUrl": "https://www.pref.akita.lg.jp/uploads/public/archive_0000093259_00/01_%E5%85%AC%E5%91%8A%E6%96%87%EF%BC%88%E7%99%BA%E8%A1%8C%E6%A5%AD%E5%8B%99%EF%BC%89%20(1).pdf",
     "sourceName": "秋田県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "2 仕様書 [99KB]",
@@ -1446,7 +1559,7 @@
     "sourceUrl": "https://www.city.iizuka.lg.jp/uploaded/attachment/19706.pdf",
     "sourceName": "福岡県飯塚市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "【別紙】子宮頸がん検診等業務委託仕様書 （PDFファイル：372KB）",
@@ -1496,7 +1609,7 @@
     "sourceUrl": "https://www.city.koto.lg.jp/250251/fukushi/sekatsu/documents/jissiyouryo.pdf",
     "sourceName": "東京都江東区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "委託仕様書（PDF：374KB）（別ウィンドウで開きます）",
@@ -1536,7 +1649,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e095.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1573,7 +1686,7 @@
     "sourceUrl": "https://jsite.mhlw.go.jp/akita-roudoukyoku/content/contents/002945495.pdf",
     "sourceName": "厚生労働省秋田労働局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "02仕様書",
@@ -1619,7 +1732,7 @@
     "sourceUrl": "https://www.city.koto.lg.jp/250500/documents/1youryou.pdf",
     "sourceName": "東京都江東区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "配偶者暴力防止等相談業務委託仕様書（PDF：138KB）（別ウィンドウで開きます）",
@@ -1667,7 +1780,7 @@
     "sourceUrl": "https://www.town.toin.lg.jp/material/files/group/1/shimin_koukoku.pdf",
     "sourceName": "三重県東員町",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "とういん市民活動支援センター運営業務委託に係る公募型プロポーザル募集要項 (PDFファイル: 333.7KB)",
@@ -1711,7 +1824,7 @@
     "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_202.html",
     "sourceName": "科学技術振興機構様",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1748,7 +1861,7 @@
     "sourceUrl": "https://www.city.tateyama.chiba.jp/files/300403996.pdf",
     "sourceName": "千葉県館山市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "応募要領・仕様書・様式類 一式",
@@ -1788,7 +1901,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e096.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1825,7 +1938,7 @@
     "sourceUrl": "https://www.jasso.go.jp/about/procurement/nyusatsu_buppin/__icsFiles/afieldfile/2026/12/22/0118_2027studyad.pdf",
     "sourceName": "独立行政法人日本学生支援機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1860,7 +1973,7 @@
     "sourceUrl": "https://www.kaiho.mlit.go.jp/06kanku/keirihokyuu/keiho_hp/02_nyuusatu/20_buppinn-09/081223_ti24.pdf",
     "sourceName": "海上保安庁第六管区海上保安本部",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1908,7 +2021,7 @@
     "sourceUrl": "https://www.city.minato.tokyo.jp/documents/185331/20261222182702.pdf",
     "sourceName": "東京都港区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "【別紙1】仕様書（PDF：346KB）",
@@ -1950,7 +2063,7 @@
     "sourceUrl": "https://mie.hosp.go.jp/common/pdf/261223_nyusatu.pdf",
     "sourceName": "独立行政法人国立病院機構三重病院",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -1988,7 +2101,7 @@
     "sourceUrl": "https://jsite.mhlw.go.jp/akita-roudoukyoku/content/contents/002940147.pdf",
     "sourceName": "厚生労働省秋田労働局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -2039,7 +2152,7 @@
     "sourceUrl": "https://www.city.katsuragi.nara.jp/material/files/group/6/9-4-2-2026-1.pdf",
     "sourceName": "奈良県葛城市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "入札資料等(圧縮ファイル:644.3KB)",
@@ -2083,7 +2196,7 @@
     "sourceUrl": "https://www.city.katsuragi.nara.jp/material/files/group/6/9-4-3-2026-1.pdf",
     "sourceName": "奈良県葛城市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "入札資料等(圧縮ファイル:14.3MB)",
@@ -2126,7 +2239,7 @@
     "sourceUrl": "https://www.city.katsuragi.nara.jp/material/files/group/6/9-4-4-2026-1.pdf",
     "sourceName": "奈良県葛城市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "入札資料等(圧縮ファイル:265KB)",
@@ -2137,6 +2250,48 @@
     "procedureType": "",
     "lgCode": "29",
     "cityCode": "292117"
+  },
+  {
+    "id": "96d3a0da0053504382",
+    "area": "四国",
+    "region": "愛媛県",
+    "municipality": "松山市",
+    "organization": "愛媛県松山市",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-01-29",
+    "presentationDate": "2027-02-10",
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 12,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "プロポーザル"
+    ],
+    "title": "松山市滞納整理システム構築業務委託（債務負担行為）（公募型プロポーザル方式）（納付推進課）",
+    "summary": "松山市滞納整理システム構築業務委託(債務負担行為)(公募型プロポーザル方式)(納付推進課) 募集要領1.件 名 松山市滞納整理システム構築業務委託(債務負担行為)2.概要及び目的本委託は「地方公共団体情報システムの標準化に関する法律」に基づき、「松山市滞納整理システム」の再構築を行い、ガバメントクラウド上で稼働する標準準拠システムを導入するものである。 国が示す地方公共団体情報システム標準化基本方針や非機能要件の標準仕様書等に基づき本市が求める期限までに標準準拠システムの稼働及び安定運用を行い、効率的・効果的な債権管理・回収を実現することを目的とする。 3.業務内容 仕様書のとおり4.履行期間 契約締結日から令和10年3月31日まで5.履行場所 松山市長が指定する場所6.契約方法 公募型プロポーザル方式による随意契約7.提案限度価格 201,080,000円(消費税及び地方消費税を含む。)なお、提案限度価格を超える提案については",
+    "status": "open",
+    "sourceUrl": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tainousisutemurfp.files/bosyuuyouryou.pdf",
+    "sourceName": "愛媛県松山市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "04_滞納整理システム仕様書（PDF：490KB）",
+        "url": "https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tainousisutemurfp.files/tainousiyousyo.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "38",
+    "cityCode": "382019"
   },
   {
     "id": "288877921c8aa533e7",
@@ -2169,7 +2324,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37647/kokukokubun.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2207,7 +2362,7 @@
     "sourceUrl": "https://www.town.kijo.lg.jp/material/files/group/2/koukoku_kokusupo_kaijou2.pdf",
     "sourceName": "宮崎県木城町",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "仕様書 (圧縮ファイル: 335.7KB)",
@@ -2251,7 +2406,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e099.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2286,12 +2441,145 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e097.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
     "lgCode": "",
     "cityCode": ""
+  },
+  {
+    "id": "35fb621ad798843efe",
+    "area": "",
+    "region": "",
+    "municipality": "科学技術振興機構様",
+    "organization": "科学技術振興機構様",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-02-02",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "除外:清掃"
+    ],
+    "title": "法人文書保管業務",
+    "summary": "法人文書保管業務 法人文書保管業務 仕様書(法人文書保管業務).zip 入札説明書(法人文書保管業務).pdf 各種様式(法人文書保管業務).zip 【本公告に関する問い合わせ先】 東京都千代田区四番町5番地3 サイエンスプラザ 国立研究開発法人科学技術振興機構 経理部調達室 調達第一課 担当:櫻井 ちさと TEL:03-5214-7996 E-mail:keiyakuk@jst.go.jp 1.競争入札に付する事項 公告日 令和8年12月25日(金) 公告の種類 一般競争 公告番号 調1-2026-206 契約件名及び数量 法人文書保管業務 分任契約担当者 経理部調達室長 近藤 章博 契約担当部署 経理部調達室 調達第一課 調達種別 役務 調達品目 建物管理(ビル管理・清掃等)又は施設の運営管理 履行又は納入期限 令和9年4月1日(木) ~ 令和14年3月31日(水) 契約方式 最低価格落札方式 契約方法 単価契約 低入札価格",
+    "status": "open",
+    "sourceUrl": "https://choutatsu.jst.go.jp/kankouju/46_2026_206.html",
+    "sourceName": "科学技術振興機構様",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "",
+    "cityCode": ""
+  },
+  {
+    "id": "d30b6a09df221730e7",
+    "area": "南関東",
+    "region": "東京都",
+    "municipality": "世田谷区",
+    "organization": "東京都世田谷区",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-02-03",
+    "presentationDate": "2026-12-25",
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": 89312.6,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 30,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [
+      "consulting_strategy"
+    ],
+    "dentsuCategoryLabels": [
+      "コンサル・戦略策定"
+    ],
+    "dentsuSignals": [
+      "伴走支援",
+      "プロポーザル"
+    ],
+    "title": "「世田谷区ファミリー・アテンダント事業および世田谷区バースデーサポート事業に係る業務委託（単価契約）」公募型プロポーザルの実施について",
+    "summary": "「世田谷区ファミリー・アテンダント事業および世田谷区バースデーサポート事業に係る業務委託(単価契約)」公募型プロポーザルの実施について 1公募型プロポーザルに係る手続き開始のお知らせ次のとおり提案書の提出を求めます。 令和8年12月25日世田谷区1 業務概要(1)件名世田谷区ファミリー・アテンダント事業および世田谷区バースデーサポート事業に係る業務委託(単価契約)(2)業務内容詳細は、実施要領兼説明書別紙1「業務内容説明書(予定仕様書)」のとおり。 (ア)世田谷区ファミリー・アテンダント事業子育て世帯への定期的な家庭訪問等により、子育て世帯の抱える日常的な困りごとや悩みの早期把握及び児童館やおでかけひろばへのつなぎを始めとする地域の子育て支援情報や育児支援品の提供を行うとともに、地域の民間団体等による伴走支援と連携し、子育て世帯の孤立防止と地域で見守る支援の強化を図る。 詳細は、別紙1別添1‐1「世田谷区ファミリー・アテンダント",
+    "status": "open",
+    "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37268/koukokubun.pdf",
+    "sourceName": "東京都世田谷区",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "実施要領兼説明書（PDF：652KB）",
+        "url": "https://www.city.setagaya.lg.jp/documents/37268/jissiyouryoukensetumeisho.pdf"
+      },
+      {
+        "name": "別紙１ 業務内容説明書（予定仕様書）（PDF：290KB）",
+        "url": "https://www.city.setagaya.lg.jp/documents/37268/gyoumunaiyousetumeisho.pdf"
+      },
+      {
+        "name": "別紙１別添１−１ 世田谷区ファミリー・アテンダント事業業務内容説明書（予定仕様書）（PDF：522KB）",
+        "url": "https://www.city.setagaya.lg.jp/documents/37268/fagyoumunaiyousetumeisho.pdf"
+      },
+      {
+        "name": "仕様書資料１～９（PDF：3,941KB）",
+        "url": "https://www.city.setagaya.lg.jp/documents/37268/merged1.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "13",
+    "cityCode": "131121"
+  },
+  {
+    "id": "33ee5f0ffa87735956",
+    "area": "九州",
+    "region": "熊本県",
+    "municipality": "熊本市",
+    "organization": "法務省熊本地方法務局",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-02-04",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 12,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "業務委託"
+    ],
+    "title": "令和９年度熊本第二合同庁舎ほか５庁の自家用電気工作物保安管理業務委託契約",
+    "summary": "令和9年度熊本第二合同庁舎ほか5庁の自家用電気工作物保安管理業務委託契約 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月25日支出負担行為担当官熊本地方法務局長 吉 福 拓 也1 競争入札に付する事項(1) 入札件名令和9年度熊本第二合同庁舎ほか5庁の自家用電気工作物保安管理業務委託契約(2) 契約内容入札説明書及び仕様書による。 (3) 履行場所入札説明書及び仕様書による。 (4) 履行期間令和9年4月1日(木)から令和10年3月31日(金)まで(5) 入札方法本件入札手続は、入札参加申請手続及び入札手続等を電子調達システム(政府電子調達(GEPS)(https://www.p-portal.go.jp/pps-web-biz/))のほか、紙入札方式により行う。 なお、電子調達システムにより難い者は、支出負担行為担当官の承認を得た場合に限り、入札参加申請手続及び入札手続の全てを書面により行うことがで",
+    "status": "open",
+    "sourceUrl": "https://houmukyoku.moj.go.jp/kumamoto/content/001476426.pdf",
+    "sourceName": "法務省熊本地方法務局",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "43",
+    "cityCode": "431001"
   },
   {
     "id": "e51dbc2eedf5fd7456",
@@ -2323,7 +2611,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37221/koukokubunn.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "02_企画提案要求説明書兼実施要領（PDF：269KB）",
@@ -2369,7 +2657,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37646/koukokubun.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2412,7 +2700,7 @@
     "sourceUrl": "https://www.city.shiga-konan.lg.jp/material/files/group/6/1_Youryou.pdf",
     "sourceName": "滋賀県湖南市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "2_湖南市新庁舎情報ネットワーク等構築業務委託基本仕様書 (PDFファイル: 256.8KB)",
@@ -2460,7 +2748,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e098.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2495,7 +2783,7 @@
     "sourceUrl": "https://www.nedo.go.jp/content/800077742.pdf",
     "sourceName": "国立研究開発法人新エネルギー・産業技術総合開発機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書（923KB）",
@@ -2537,7 +2825,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e094.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2574,7 +2862,7 @@
     "sourceUrl": "https://www.naro.go.jp/supply/files/08e093.pdf",
     "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2611,7 +2899,7 @@
     "sourceUrl": "https://www.city.kashiwa.lg.jp/documents/47731/boshuyouryou.pdf",
     "sourceName": "千葉県柏市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "柏市社会参加支援事業業務委託仕様書（PDF：204KB）",
@@ -2663,7 +2951,7 @@
     "sourceUrl": "https://www.city.setagaya.lg.jp/documents/37822/01_jissiyoryo.pdf",
     "sourceName": "東京都世田谷区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "公告文（PDF：651KB）",
@@ -2676,54 +2964,85 @@
     "cityCode": "131121"
   },
   {
-    "id": "0352e694b1189499f9",
-    "area": "南関東",
-    "region": "東京都",
-    "municipality": "新宿区",
-    "organization": "独立行政法人国際交流基金",
-    "noticeDate": "2026-12-18",
-    "deadline": "2027-02-16",
+    "id": "f0746e35e88ec7bbe3",
+    "area": "",
+    "region": "",
+    "municipality": "国立研究開発法人農業・食品産業技術総合研究機構",
+    "organization": "国立研究開発法人農業・食品産業技術総合研究機構",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-02-12",
     "presentationDate": null,
     "tenderDate": null,
     "openingDate": null,
     "deliveryDate": null,
     "budget": null,
     "theme": [
-      "SNS運用"
+      "その他クリエイティブ"
     ],
     "classificationVersion": 2,
-    "dentsuFitScore": 53,
-    "dentsuFitLevel": "medium",
-    "dentsuCategories": [
-      "digital_social"
-    ],
-    "dentsuCategoryLabels": [
-      "SNS・デジタルマーケティング"
-    ],
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
     "dentsuSignals": [
-      "sns",
-      "業務委託"
+      "除外:保守点検",
+      "除外:清掃"
     ],
-    "title": "令和9年度国際交流基金日本語基礎テスト（JFT-Basic）に係るSNSモニタリング等業務委託契約",
-    "summary": "令和9年度国際交流基金日本語基礎テスト(JFT-Basic)に係るSNSモニタリング等業務委託契約 入札公告令和8年12月18日下記のとおり一般競争入札に付します。 独立行政法人国際交流基金契約担当職理 事 古屋 昌人記1. 調達内容(1) 調達件名 : 令和 9 年度国際交流基金日本語基礎テスト(JFT-Basic)に係る SNS モニタリング等業務委託契約(2) 業務内容 : 入札説明書及び仕様書による(3) 契約期間 : 令和9(2027)年4月1日から令和10(2028)年3月31日まで(4) 履行場所 : 入札説明書及び仕様書による(5) 入札方式 : 一般競争(総合評価落札方式〔加算〕)による。 落札決定に当たっては、入札書に記載された金額に、消費税法及び地方消費税法の規定により定められた税率により算定された額を加算した金額をもって落札価格とするので、入札参加者は消費税に係る課税事業者であるか免税事業者であるかを問わ",
+    "title": "ブルカー社製質量分析装置(2式)保守点検業務",
+    "summary": "ブルカー社製質量分析装置(2式)保守点検業務 次のとおり一般競争入札に付します。 令和8年12月25日国立研究開発法人農業・食品産業技術総合研究機構本部管理本部 観音台第2管理部長 坂本 篤実(押 印 省 略)1 競争に付す事項(1)件名 及び 数量 ブルカー社製質量分析装置(2式)保守点検業務 1式(2)仕様 ・ 規格等 詳細は入札説明書による。 (3)履 行 期 限 令和9年4月1日~令和15年3月31日(4)履 行 場 所 国立研究開発法人農業・食品産業技術総合研究機構茨城県つくば市観音台2−1−12、茨城県つくば市観音台3−1−3詳細は入札説明書による。 2 競争参加資格(1)(2) 実施規則第9条の規定に該当しない者であること。 (3)(4)(5)(6)(7) 研究費の不正使用等防止に係る誓約書(以下「誓約書」という。)を提出できる者であること。 3 入札書の提出場所等(1)担当部局 〒305-8518 茨城県つくば市",
     "status": "open",
-    "sourceUrl": "https://www.jpf.go.jp/assets/attachmentfile/attachmentfile-file-6862.pdf",
-    "sourceName": "独立行政法人国際交流基金",
+    "sourceUrl": "https://www.naro.go.jp/supply/files/08e101.pdf",
+    "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
-    "lgCode": "13",
-    "cityCode": "131041"
+    "lgCode": "",
+    "cityCode": ""
   },
   {
-    "id": "4c1eff40ef9273151b",
+    "id": "9ff105a69c9e9b8eee",
+    "area": "",
+    "region": "",
+    "municipality": "国立研究開発法人農業・食品産業技術総合研究機構",
+    "organization": "国立研究開発法人農業・食品産業技術総合研究機構",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-02-12",
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [],
+    "title": "作業環境等測定業務",
+    "summary": "作業環境等測定業務 次のとおり一般競争入札に付します。 令和8年12月25日国立研究開発法人農業・食品産業技術総合研究機構本部管理本部 観音台第2管理部長 坂本 篤実(押 印 省 略)1 競争に付す事項(1)件名 及び 数量 作業環境等測定業務 1式(2)仕様 ・ 規格等 詳細は入札説明書による。 (3)履 行 期 限 令和9年4月1日~令和10年3月31日(4)履 行 場 所 国立研究開発法人農業・食品産業技術総合研究機構茨城県つくば市観音台2-1-2詳細は入札説明書による。 2 競争参加資格(1)(2) 実施規則第9条の規定に該当しない者であること。 (3)(4)(5)(6)(7) 研究費の不正使用等防止に係る誓約書(以下「誓約書」という。)を提出できる者であること。 3 入札書の提出場所等(1)担当部局 〒305-8518 茨城県つくば市観音台2-1-2 農研機構本部管理本部 観音台第2管理部 会計課会計チーム 電話:02",
+    "status": "open",
+    "sourceUrl": "https://www.naro.go.jp/supply/files/08e100.pdf",
+    "sourceName": "国立研究開発法人農業・食品産業技術総合研究機構",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "",
+    "cityCode": ""
+  },
+  {
+    "id": "fb784b164998f38f6b",
     "area": "南関東",
     "region": "東京都",
-    "municipality": "新宿区",
-    "organization": "独立行政法人国際交流基金",
-    "noticeDate": "2026-12-18",
+    "municipality": "千代田区",
+    "organization": "独立行政法人経済産業研究所",
+    "noticeDate": "2026-12-25",
     "deadline": "2027-02-19",
     "presentationDate": null,
     "tenderDate": null,
@@ -2734,25 +3053,33 @@
       "その他クリエイティブ"
     ],
     "classificationVersion": 2,
-    "dentsuFitScore": 12,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [
-      "業務委託"
+    "dentsuFitScore": 67,
+    "dentsuFitLevel": "medium",
+    "dentsuCategories": [
+      "content_media",
+      "events_experience"
     ],
-    "title": "国際交流基金公用車運行管理業務委託契約（令和9年度及び令和10年度）",
-    "summary": "国際交流基金公用車運行管理業務委託契約(令和9年度及び令和10年度) 入札公告令和8年12月18日下記のとおり一般競争入札に付します。 独立行政法人国際交流基金契約担当職理 事 古屋 昌人記1. 調達内容(1) 調達件名:国際交流基金公用車運行管理業務委託契約(令和9年度及び令和10年度)(2) 概要:入札説明書及び仕様書による(3) 契約期間:令和9(2027)年4月1日から令和11(2029)年3月31日(4) 履行場所: 入札説明書及び仕様書による(5) 入札方法:一般競争(最低価格落札方式)による。 落札決定に当たっては、入札書に記載された金額に、消費税法及び地方消費税法の規定により定められた税率により算定された額を加算した金額をもって落札価格とするので、入札参加者は消費税に係る課税事業者であるか免税事業者であるかを問わず、見積った契約金額から消費税及び地方消費税相当額を除いた金額を入札書に記載すること。 2. 競争参加",
+    "dentsuCategoryLabels": [
+      "メディア・コンテンツ・動画",
+      "イベント・体験設計"
+    ],
+    "dentsuSignals": [
+      "ライブ配信",
+      "シンポジウム",
+      "広告"
+    ],
+    "title": "令和9年度「BBL・シンポジウム等のインターネットライブ配信業務」に係る役務請負",
+    "summary": "令和9年度「BBL・シンポジウム等のインターネットライブ配信業務」に係る役務請負 調達情報 令和9年度「BBL・シンポジウム等のインターネットライブ配信業務」に係る役務請負 印刷 2026年12月25日 独立行政法人経済産業研究所理事長 深尾 京司 入札公告次のとおり一般競争入札に付します。 1. 競争入札に付する事項 (1) 件名: 令和9年度「BBL・シンポジウム等のインターネットライブ配信業務」に係る役務請負 (2) 履行期限: 契約締結日から令和10年3月31日 (3) 業務内容: 仕様書のとおり (4) 入札方法: 入札金額は、本件の1件あたりの業務に関する単価で行う。なお、本件については入札に併せて提案書を提出し、技術審査を受けなければならない。落札決定にあたっては、入札書に記載された金額に当該金額の10パーセントに相当する額を加算した金額(当該金額に1円未満の端数が生じたときは、その端数金額を切り捨てるものとする。",
     "status": "open",
-    "sourceUrl": "https://www.jpf.go.jp/assets/attachmentfile/attachmentfile-file-6921.pdf",
-    "sourceName": "独立行政法人国際交流基金",
+    "sourceUrl": "https://www.rieti.go.jp/jp/procurement/261225/",
+    "sourceName": "独立行政法人経済産業研究所",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
     "lgCode": "13",
-    "cityCode": "131041"
+    "cityCode": "131016"
   },
   {
     "id": "ba47372670903f559d",
@@ -2782,7 +3109,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/xbxejrwXPY20261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2817,7 +3144,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/9orpyQ1hR720261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2852,7 +3179,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/0rcGu63wYB20261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -2887,12 +3214,64 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/WyosBH26WY20261222_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
     "lgCode": "23",
     "cityCode": "231002"
+  },
+  {
+    "id": "f82040274da9c2ccc2",
+    "area": "九州",
+    "region": "宮崎県",
+    "municipality": "日南市",
+    "organization": "宮崎県日南市",
+    "noticeDate": "2026-12-25",
+    "deadline": "2027-03-03",
+    "presentationDate": "2027-03-03",
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": 4921.6,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 53,
+    "dentsuFitLevel": "medium",
+    "dentsuCategories": [
+      "consulting_strategy"
+    ],
+    "dentsuCategoryLabels": [
+      "コンサル・戦略策定"
+    ],
+    "dentsuSignals": [
+      "計画策定",
+      "広報",
+      "企画提案"
+    ],
+    "title": "日南市雨水管理総合計画策定等業務委託プロポーザル",
+    "summary": "日南市雨水管理総合計画策定等業務委託プロポーザル 1日南市雨水管理総合計画策定等業務委託に係る公募型プロポーザル実施要領1 目的下水道法は、平成27年の改正により段階的な雨水整備を推進するための「雨水管理総合計画」制度が創設され、さらに令和3年の流域治水関連法改正により、気候変動を踏まえた目標降雨や段階的な対策を「下水道事業計画」へ反映させることが義務付けられています。 本市では、これらの法改正に対応して、雨水出水浸水想定区域の指定を踏まえ、公共下水道事業計画区域を対象とした内水浸水想定区域図の作成および雨水管理方針の策定を完了しています。 一方で、近年の気候変動に伴う降雨量の増加や短時間強雨の頻発により、下水道施設の計画許容量を超過する内水被害リスクは高まっています。 また、事業計画区域内には特定都市河川流域が含まれており、流域治水の視点に立った総合的な検討が不可欠です。 こうした状況下において、本市では浸水対策を講じるべき区",
+    "status": "open",
+    "sourceUrl": "https://www.city.nichinan.lg.jp/material/files/group/100/jissiyouryou.pdf",
+    "sourceName": "宮崎県日南市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "2．日南市雨水管理総合計画策定等業務委託一般仕様書 (PDFファイル: 188.8KB)",
+        "url": "https://www.city.nichinan.lg.jp/material/files/group/100/ippannsiyousho.pdf"
+      },
+      {
+        "name": "3．日南市雨水管理総合計画策定等業務委託特記仕様書 (PDFファイル: 127.0KB)",
+        "url": "https://www.city.nichinan.lg.jp/material/files/group/100/tokkisiyousho.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "45",
+    "cityCode": "452041"
   },
   {
     "id": "09bd28e227cec66a6f",
@@ -2924,7 +3303,7 @@
     "sourceUrl": "https://www.city.edogawa.tokyo.jp/documents/68136/01jisshiyoryo.pdf",
     "sourceName": "東京都江戸川区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "江戸川区立学校放課後学習教室「EDOスク」（小学校）業務委託の要求仕様書（別紙2）（PDF：442KB）",
@@ -2966,7 +3345,7 @@
     "sourceUrl": "https://www.city.edogawa.tokyo.jp/documents/68137/11jisshiyoryo.pdf",
     "sourceName": "東京都江戸川区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "江戸川区立学校放課後学習教室「EDOスク」（中学校）業務委託の要求仕様書（別紙2）（PDF：442KB）",
@@ -2977,578 +3356,6 @@
     "procedureType": "",
     "lgCode": "13",
     "cityCode": "131237"
-  },
-  {
-    "id": "30e79a14ac37d13bc5",
-    "area": "沖縄",
-    "region": "沖縄県",
-    "municipality": "沖縄県",
-    "organization": "沖縄県",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 38,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [
-      "consulting_strategy"
-    ],
-    "dentsuCategoryLabels": [
-      "コンサル・戦略策定"
-    ],
-    "dentsuSignals": [
-      "計画策定",
-      "業務委託"
-    ],
-    "title": "令和7年度（繰越）高度衛生管理型荷捌施設機能保全計画策定業務委託",
-    "summary": "令和7年度(繰越)高度衛生管理型荷捌施設機能保全計画策定業務委託 1一般競争入札公告下記委託業務について、次のとおり一般競争入札に付します。 令和8年 12月18日沖縄県知事 古謝 玄太1.一般競争入札に対する事項(1)業務名称 高度衛生管理型荷捌施設機能保全計画策定業務(2)業務内容等 業務仕様書のとおり(3)契約期間 契約締結の翌日から令和9年3月15日2.一般競争入札参加資格次に掲げる要件をすべて満たす者であること。 (1)過去5年以内において、国(独立行政法人、公社及び公団を含む。)又は本県若しくは本県以外の地方公共団体と種類と規模をほぼ同じくする契約の受託実績を有すること。 なお、種類をほぼ同じくする業務とは、建築施設の機能保全計画策定業務である。 (2)地方自治法施行令(昭和22年政令第16号)第167条の4に規定する者に該当しない者であること。 (3)会社更生法(平成14年法律第154号)に基づく更正手続き開始の申",
-    "status": "unknown",
-    "sourceUrl": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/453/kinouhozennkeikaku/koukoku1218.pdf",
-    "sourceName": "沖縄県",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [
-      {
-        "name": "委託仕様書 （PDF 288.8KB）",
-        "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/453/kinouhozennkeikaku/siyousyo1218.pdf"
-      },
-      {
-        "name": "【参考】荷捌き施設のストックマネジメントのガイドライン （PDF 1.1MB）",
-        "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/453/kinouhozennkeikaku/gaidorain.pdf"
-      },
-      {
-        "name": "【参考】荷捌き所ストックマネジメントのガイドライン（参考資料） （PDF 3.3MB）",
-        "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/453/kinouhozennkeikaku/gaidorainnsankou.pdf"
-      }
-    ],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "47",
-    "cityCode": ""
-  },
-  {
-    "id": "f6f521cbd0dd9c51f6",
-    "area": "甲信越",
-    "region": "新潟県",
-    "municipality": "阿賀野市",
-    "organization": "新潟県阿賀野市",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 12,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [
-      "業務委託"
-    ],
-    "title": "デ委第33号_パーソナルコンピューター等データ消去業務委託",
-    "summary": "デ委第33号_パーソナルコンピューター等データ消去業務委託 そ の 他 要 件 (3)作業者はパソコン及びサーバの保守資格を有すること(メーカーの社内制度の保守資格。ただし、メーカーは特定しない。)会社更生法(平成14年法律第154号)に規定する更生手続の適用を申請した者で、同法に基づく裁判所からの更生計画認可の決定がなされている者3民事再生法(平成11年法律第225号)に規定する再生手続の適用を申請した者で、同法に基づく裁判所からの再生計画認可の決定がなされている者4自社又は自社の役員等(営業所の代表者その他これらと同等の責任を有する者を含む。)が、阿賀野市暴力団排除条例第2条に規定する暴力団、暴力団員である者若しくは社会的に非難されるべき関係を有している者(2) 件 名 パーソナルコンピューター等データ消去業務委託(3) 納 入 場 所 阿賀野市 岡山町 地内(阿賀野市役所3階電算室)(1) 業 種 令和7・8年度 阿賀野市",
-    "status": "unknown",
-    "sourceUrl": "https://www.city.agano.niigata.jp/material/files/group/6/dei33_kokoku.pdf",
-    "sourceName": "新潟県阿賀野市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [
-      {
-        "name": "デ委第33号_仕様書等 (圧縮ファイル: 553.9KB)",
-        "url": "https://www.city.agano.niigata.jp/material/files/group/6/dei33_shiyosyotou.zip"
-      }
-    ],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "15",
-    "cityCode": "152234"
-  },
-  {
-    "id": "7d10873dc18864a8bb",
-    "area": "近畿",
-    "region": "奈良県",
-    "municipality": "橿原市",
-    "organization": "奈良県橿原市",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和9・10年度軽自動車税帳票等作成委託業務",
-    "summary": "令和9・10年度軽自動車税帳票等作成委託業務 1234 . まで56789. 10 . ※下記第7「事後審査「あり」の案件の場合」を参照。 1234567123に、入札公告書下記の案件について、条件付き一般競争入札を執行するので、地方自治法施行令(昭和22年政令第16号)第167条の6の規定により公告します。なおこの入札は郵便入札により執行します。 令和 8年12月18日橿原市場 所 橿原市内膳町地内契 約 期 間 契約日の翌日から 令和10年 4月30日業 務 概 要 仕様書に記載のとおり ※仕様書等閲覧方法は下記第3を参照。 橿原市長 亀田 忠彦第1 入札に付する事項契 約 番 号 5083001339案 件 名 令和9・10年度軽自動車税帳票等作成委託業務契 約 保 証 金 免除 事 後 審 査 あり予 定 価 格 非公表最 低 制 限 価 格 設定なし入 札 保 証 金 免除 ●地域区分 指定なし仕様書等閲覧資格確認申請",
-    "status": "unknown",
-    "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001339.pdf",
-    "sourceName": "奈良県橿原市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "29",
-    "cityCode": "292052"
-  },
-  {
-    "id": "f19d2477a5b9dba18c",
-    "area": "近畿",
-    "region": "奈良県",
-    "municipality": "橿原市",
-    "organization": "奈良県橿原市",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和9・10年度国民健康保険税帳票等作成委託業務",
-    "summary": "令和9・10年度国民健康保険税帳票等作成委託業務 1234 . まで56789 . 10/10010 . ※下記第7「事後審査「あり」の案件の場合」を参照。 1234567123に、入札公告書下記の案件について、条件付き一般競争入札を執行するので、地方自治法施行令(昭和22年政令第16号)第167条の6の規定により公告します。なおこの入札は郵便入札により執行します。 令和 8年12月18日橿原市場 所 橿原市内膳町地内契 約 期 間 契約日の翌日から 令和11年 1月31日業 務 概 要 仕様書に記載のとおり ※仕様書等閲覧方法は下記第3を参照。 橿原市長 亀田 忠彦第1 入札に付する事項契 約 番 号 5083001340案 件 名 令和9・10年度国民健康保険税帳票等作成委託業務契 約 保 証 金 必要 ※契約金額の 相当額以上の金額を納付事 後 審 査 あり予 定 価 格 非公表最 低 制 限 価 格 設定なし入 札 保 ",
-    "status": "unknown",
-    "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001340.pdf",
-    "sourceName": "奈良県橿原市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "29",
-    "cityCode": "292052"
-  },
-  {
-    "id": "3ad96aba8ba4b84dc1",
-    "area": "近畿",
-    "region": "奈良県",
-    "municipality": "橿原市",
-    "organization": "奈良県橿原市",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 15,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [
-      "イベント"
-    ],
-    "title": "令和9年度 墓地、埋葬等に関する法律第9条に基づく葬祭執行委託業務",
-    "summary": "令和9年度 墓地、埋葬等に関する法律第9条に基づく葬祭執行委託業務 1234 . まで56789. 101234567123に、入札公告書下記の案件について、条件付き一般競争入札を執行するので、地方自治法施行令(昭和22年政令第16号)第167条の6の規定により公告します。なおこの入札は郵便入札により執行します。 令和 8年12月18日橿原市場 所 橿原市内一円契 約 期 間 契約日の翌日から 令和10年 3月31日業 務 概 要 仕様書に記載のとおり ※仕様書等閲覧方法は下記第3を参照。 橿原市長 亀田 忠彦第1 入札に付する事項契 約 番 号 5083001328案 件 名 令和9年度 墓地、埋葬等に関する法律第9条に基づく葬祭執行委託業務契 約 保 証 金 免除 事 後 審 査 なし予 定 価 格 非公表最 低 制 限 価 格 設定なし入 札 保 証 金 免除 ●地域区分 橿原市内に本店又は営業所を有するもの仕様書等閲覧資",
-    "status": "unknown",
-    "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001328.pdf",
-    "sourceName": "奈良県橿原市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "29",
-    "cityCode": "292052"
-  },
-  {
-    "id": "161bd36bc6ae8aeda5",
-    "area": "近畿",
-    "region": "奈良県",
-    "municipality": "橿原市",
-    "organization": "奈良県橿原市",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "生活保護受給者診療報酬明細点検業務及び健康管理支援事業委託業務",
-    "summary": "生活保護受給者診療報酬明細点検業務及び健康管理支援事業委託業務 1234 . まで56789. 10 . ※下記第7「事後審査「あり」の案件の場合」を参照。 1234567123に、入札公告書下記の案件について、条件付き一般競争入札を執行するので、地方自治法施行令(昭和22年政令第16号)第167条の6の規定により公告します。なおこの入札は郵便入札により執行します。 令和 8年12月18日橿原市場 所 橿原市内膳町地内契 約 期 間 契約日の翌日から 令和12年 3月31日業 務 概 要 仕様書に記載のとおり ※仕様書等閲覧方法は下記第3を参照。 橿原市長 亀田 忠彦第1 入札に付する事項契 約 番 号 5083001265案 件 名 生活保護受給者診療報酬明細点検業務及び健康管理支援事業委託業務契 約 保 証 金 免除 事 後 審 査 あり予 定 価 格 非公表最 低 制 限 価 格 設定なし入 札 保 証 金 免除 ●地域区",
-    "status": "unknown",
-    "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001265.pdf",
-    "sourceName": "奈良県橿原市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "29",
-    "cityCode": "292052"
-  },
-  {
-    "id": "d290582f8915fb3f32",
-    "area": "九州",
-    "region": "熊本県",
-    "municipality": "熊本市",
-    "organization": "熊本県熊本市",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [
-      "業務委託",
-      "除外:物品購入"
-    ],
-    "title": "【入札関係・再公告】令和8年度（2026年度）熊本市総合行政情報システム税務系システム（法務局連携システム）導入及び運用保守業務委託",
-    "summary": "【入札関係・再公告】令和8年度(2026年度)熊本市総合行政情報システム税務系システム(法務局連携システム)導入及び運用保守業務委託 シス推発第 320 号令和8 年(2026年)12月 18日令和8年(2026年)11月25日付けシス推発第284号で公告した令和8年度(2026年度)熊本市総合行政情報システム税務系システム(法務局連携システム)導入及び運用保守業務委託に係る条件付一般競争入札について、入札に参加する者が2者に満たなかったため、地方自治法施行令(昭和22年政令第16号)第167条の6第1項及び熊本市物品等又は特定役務の調達手続の特例を定める規則(平成24年規則第102号。以下「特例規則」という。)第5条の規定により、次のとおり再度公告する。 熊本市長 大 西 一 史1 競争入札に付する事項(1) 業務委託名令和 8 年度(2026 年度)熊本市総合行政情報システム税務系システム(法務局連携システム)導入及び運用保",
-    "status": "unknown",
-    "sourceUrl": "https://www.city.kumamoto.jp/kiji00373786/3_73786_527683_up_vujzm4m4.pdf",
-    "sourceName": "熊本県熊本市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [
-      {
-        "name": "01_仕様書等交付申請書（様式第1号）再公告（ワード：23.8キロバイト）",
-        "url": "https://www.city.kumamoto.jp/kiji00373786/3_73786_527684_up_wq4w6hl1.docx"
-      },
-      {
-        "name": "02_競争入札参加資格確認申請書（様式第2号）再公告（ワード：32.3キロバイト）",
-        "url": "https://www.city.kumamoto.jp/kiji00373786/3_73786_527685_up_enctl4b1.docx"
-      },
-      {
-        "name": "07_入札説明書（再公告）（PDF：223キロバイト）",
-        "url": "https://www.city.kumamoto.jp/kiji00373786/3_73786_527686_up_2z4rinvd.pdf"
-      }
-    ],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "43",
-    "cityCode": "431001"
-  },
-  {
-    "id": "89db79b072ec5c5193",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和９年度 長島ダム電気通信施設保守業務",
-    "summary": "令和9年度 長島ダム電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月18日分任支出負担行為担当官 中部地方整備局長島ダム管理所長 後藤 功次 ◎調達機関番号 020 ◎所在地番号 221 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量令和9年度 長島ダム電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定にあたっては、入札書に記載された金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金額とする。)をもって落札価格とす- 2 -るので、入札者は消費税及び地方消費税に係る課税事業者であるか免税事業者であるかを問わず、見積もった契",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/1fRWjEwii920261217_32.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
-  },
-  {
-    "id": "cf6c3354e5a6538f0c",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和８年度 矢作ダム電気通信施設保守業務",
-    "summary": "令和8年度 矢作ダム電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月18日分任支出負担行為担当官 中部地方整備局矢作ダム管理所長 山本 一兆 ◎調達機関番号 020 ◎所在地番号 231 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量 令和8年度矢作ダム電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 契約締結日の翌日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定にあたっては、入札書に記載された金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金額とする。)をもって落札価格とす- 2 -るので、入札者は消費税及び地方消費税に係る課税事業者であるか免税事業者であるかを問わず、見積もった契",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/HGssZyQLb320261216_30.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
-  },
-  {
-    "id": "ea8d3ee002a42e188e",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [
-      "除外:設備保守"
-    ],
-    "title": "令和８年度 矢作ダム機械設備保守業務",
-    "summary": "令和8年度 矢作ダム機械設備保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和 8 年12月18日分任支出負担行為担当官 中部地方整備局矢作ダム管理所長 山本 一兆◎調達機関番号 020 ◎所在地番号 231 調達内容(1) 品目分類番号 77(2) 調達件名及び数量 令和8年度 矢作ダム機械設備保守業務(電子調達システム対象案件)(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 契約締結日の翌日から令和10年3月31日まで(5) 履行場所 入札説明書による(6) 入札方法 落札決定にあたっては、入札書に記載された金額に当該金額の 100 分の 10 に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金額とする。)をもって落札価格とするので、入札者は消費税及び地方消費税に係- 2 -る課税事業者であるか免税事業者であるかを問わず、見積もった契約希望金額",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/uDEfyjLXUD20261216_30.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
-  },
-  {
-    "id": "e672b3bec52ed97294",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和９年度 天竜川ダム統管電気通信施設保守業務",
-    "summary": "令和9年度 天竜川ダム統管電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月18日分任支出負担行為担当官中部地方整備局天竜川ダム統合管理事務所長 丹羽 俊一 ◎調達機関番号 020 ◎所在地番号 201 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量 令和9年度 天竜川ダム統管電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定は、総合評価の方法をもって行うので、総合評価のための性能、機能、技術能力等に関する書類を提出すること。 落札決定にあたっては、入札書に記載され- 2 -た金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/czCt5ccW5Q20261217_29.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
-  },
-  {
-    "id": "5a38d8294461dc88fc",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和９年度 天竜川上流電気通信施設保守業務",
-    "summary": "令和9年度 天竜川上流電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月18日分任支出負担行為担当官中部地方整備局天竜川上流河川事務所長赤沼 隼一 ◎調達機関番号 020 ◎所在地番号 201 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量 令和9年度天竜川上流電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定は、総合評価の方法をもって行うので、総合評価のための性能、機能、技術能力等に関する書類を提出すること。 落札決定にあたっては、入札書に記載され- 2 -た金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金額とする。)を",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/JgdfqpoLqm20261217_25.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
-  },
-  {
-    "id": "5d8c038fdfac21f361",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和９年度 北勢国道電気通信施設保守業務",
-    "summary": "令和9年度 北勢国道電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月18日分任支出負担行為担当官 中部地方整備局北勢国道事務所長 小川 喜睦 ◎調達機関番号 020 ◎所在地番号 241 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量 令和9年度北勢国道電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定は、総合評価の方法をもって行うので、総合評価のための性能、機能、技術能力等に関する書類を提出すること。 落札決定にあたっては、入札書に記載された金額に当該金額の100分の10に相当する額を- 2 -加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金額とする。)をもって",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/Jw6Rq57gRH20261126_24.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
-  },
-  {
-    "id": "77bf5deecbe5793492",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和９年度 木曽川下流電気通信施設保守業務",
-    "summary": "令和9年度 木曽川下流電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月18日分任支出負担行為担当官中部地方整備局木曽川下流河川事務所長堀 謙一郎◎調達機関番号 020 ◎所在地番号 241 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量 令和9年度 木曽川下流電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定は、総合評価の方法をもって行うので、総合評価のための性能、機能、技術能力等に関する書類を提出すること。 落札決定にあたっては、入札書に記載され- 2 -た金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金額とする。)を",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/SAvRJQnaR620261216_22.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
-  },
-  {
-    "id": "31f11cb004a57590d9",
-    "area": "東海",
-    "region": "愛知県",
-    "municipality": "名古屋市",
-    "organization": "国土交通省中部地方整備局",
-    "noticeDate": "2026-12-18",
-    "deadline": null,
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "令和９年度 豊橋河川・設楽ダム電気通信施設保守業務",
-    "summary": "令和9年度 豊橋河川・設楽ダム電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月18日分任支出負担行為担当官中部地方整備局 豊橋河川事務所長稲垣 良和 ◎調達機関番号 020 ◎所在地番号 231 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量 令和9年度 豊橋河川・設楽ダム電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定は、総合評価の方法をもって行うので、総合評価のための性能、機能、技術能力等に関する書類を提出すること。 落札決定にあたっては、入札書に記載され- 2 -た金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金",
-    "status": "unknown",
-    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/MmfL3Wb0Ke20261215_15.pdf",
-    "sourceName": "国土交通省中部地方整備局",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "23",
-    "cityCode": "231002"
   },
   {
     "id": "ef256273f948e6f43a",
@@ -3578,7 +3385,7 @@
     "sourceUrl": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
     "sourceName": "国土交通省",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -3616,7 +3423,7 @@
     "sourceUrl": "https://99ev2jtm.user.webaccel.jp/wp-content/uploads/2026/12/0dd745df7551fa015a067ccdabbdb2e8-2.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書（PDF）",
@@ -3662,7 +3469,7 @@
     "sourceUrl": "https://www.city.kushiro.lg.jp/_res/projects/default_project/_page_/001/012/050/koukokubun2026010734.pdf",
     "sourceName": "北海道釧路市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -3697,7 +3504,7 @@
     "sourceUrl": "https://www.jsps.go.jp/file/storage/j-choutatsu/procurement/R8-70_zuikeikakuninkoubo1.pdf",
     "sourceName": "独立行政法人日本学術振興会",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -3735,7 +3542,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00361087/3_61087_528657_up_boe8j535.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "01 熊本市児童育成支援拠点事業業務委託プロポーザル実施要項（PDF：372.4キロバイト）",
@@ -3779,7 +3586,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/ahlpZcQHiy20261218_6.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -3814,7 +3621,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/qk796XkSG220261221_2.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -3849,7 +3656,7 @@
     "sourceUrl": "https://keiyaku.jaea.go.jp/compe/02/pdf/0903C00047.pdf",
     "sourceName": "国立研究開発法人日本原子力研究開発機構大洗",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -3886,7 +3693,7 @@
     "sourceUrl": "https://www.pref.gifu.lg.jp/uploaded/life/532680_3055283_misc.pdf",
     "sourceName": "岐阜県",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -3925,7 +3732,7 @@
     "sourceUrl": "https://www.city.osaka.lg.jp/templates/buppin_nyusatsuanken/cmsfiles/contents/0000695/695356/01koukokubun.pdf",
     "sourceName": "大阪府大阪市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "仕様書(PDF形式, 519KB)",
@@ -3977,7 +3784,7 @@
     "sourceUrl": "https://www.city.osaka.lg.jp/templates/buppin_nyusatsuanken/cmsfiles/contents/0000695/695364/01koukokubun.pdf",
     "sourceName": "大阪府大阪市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "仕様書(PDF形式, 536KB)",
@@ -4028,7 +3835,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374407/3_74407_529225_up_3sxz861q.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "熊本市地域居住支援事業業務委託_基本仕様書（PDF：187.3キロバイト）",
@@ -4071,7 +3878,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374406/3_74406_529217_up_y3pd3lyh.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "熊本市こどもの学習支援事業業務委託_基本仕様書（PDF：340.7キロバイト）",
@@ -4114,7 +3921,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374401/3_74401_529052_up_s8nq5gyt.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "熊本市生活困窮者シェルター事業業務委託_基本仕様書（PDF：428.1キロバイト）",
@@ -4158,7 +3965,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374349/3_74349_up_c3dz8qaj.docx",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "09仕様書（PDF：620.2キロバイト）",
@@ -4205,7 +4012,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00354591/3_54591_526452_up_om5s8i7t.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "02 実施要項（PDF：916.7キロバイト）",
@@ -4251,7 +4058,7 @@
     "sourceUrl": "https://www.city.eniwa.hokkaido.jp/material/files/group/8/081223-k2.pdf",
     "sourceName": "北海道恵庭市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "簡易公募型指名競争入札",
@@ -4286,7 +4093,7 @@
     "sourceUrl": "https://www.jsps.go.jp/file/storage/j-choutatsu/procurement/R8-77_nyusatukoukoku.pdf",
     "sourceName": "独立行政法人日本学術振興会",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "一般競争入札",
@@ -4321,7 +4128,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/ug2wYb54CM20261214_14.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -4358,7 +4165,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/3Ppg3wPLv420261211_14.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -4395,7 +4202,7 @@
     "sourceUrl": "https://www.town.mitake.lg.jp/wp-content/uploads/34f872a0c7704b329ff7e7a7c126c252.pdf",
     "sourceName": "岐阜県御嵩町",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書・設計書等",
@@ -4437,7 +4244,7 @@
     "sourceUrl": "https://www.city.minato.tokyo.jp/documents/185301/00_boshu.pdf",
     "sourceName": "東京都港区",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "【資料1】提案要求仕様書（PDF：6,329KB）",
@@ -4479,7 +4286,7 @@
     "sourceUrl": "https://www.town.seika.kyoto.jp/material/files/group/37/koukoku09.pdf",
     "sourceName": "京都府精華町",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "2.申請書 (PDFファイル: 41.9KB)",
@@ -4520,6 +4327,53 @@
     "cityCode": "263664"
   },
   {
+    "id": "cfe342e37407990cdd",
+    "area": "九州",
+    "region": "熊本県",
+    "municipality": "熊本市",
+    "organization": "熊本県熊本市",
+    "noticeDate": "2026-12-24",
+    "deadline": null,
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "業務委託",
+      "除外:物品購入"
+    ],
+    "title": "【入札関係】熊本市塚原歴史民俗資料館被災資料修復業務委託に係る条件付一般競争入札の公告について",
+    "summary": "【入札関係】熊本市塚原歴史民俗資料館被災資料修復業務委託に係る条件付一般競争入札の公告について 熊博発第 000247 号令和8年12月25日次のとおり条件付一般競争入札に付すので、地方自治法施行令(昭和22年政令第16号)第167条の6第1項及び熊本市契約事務取扱規則(昭和39年規則第7号)第3条の規定により公告する。 熊本市長 大 西 一 史1 競争入札に付する事項(1) 業務委託名熊本市塚原歴史民俗資料館被災資料修復業務委託(2) 目的及び概要令和8年熊本地震により被災した塚原歴史民俗資料館所蔵資料について、資料の保存および展示公開、活用のための修復を行う。 ※詳細は仕様書を参照のこと。 (3) 履行場所熊本市塚原歴史民俗資料館(熊本市南区城南町塚原1924)ほか受託者作業場所(4) 履行期間契約締結日から令和9年(2027年)3月31日まで2 担当部局〒860-0007 熊本市中央区古京町3-2熊本市教育委員会事務局教育",
+    "status": "unknown",
+    "sourceUrl": "https://www.city.kumamoto.jp/kiji00374420/3_74420_529742_up_hgljy8gk.pdf",
+    "sourceName": "熊本県熊本市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "2 仕様書（PDF：417.5キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374420/3_74420_529326_up_2rykodyg.pdf"
+      },
+      {
+        "name": "3 仕様書 別紙（PDF：1.94メガバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374420/3_74420_529327_up_bahmdmoi.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "43",
+    "cityCode": "431001"
+  },
+  {
     "id": "e177d42e88ccede741",
     "area": "九州",
     "region": "熊本県",
@@ -4550,7 +4404,7 @@
     "sourceUrl": "https://99ev2jtm.user.webaccel.jp/wp-content/uploads/2026/12/dc186ba1910b3bfdb5f1e547149e6f8b-1.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "特記仕様書 PDF",
@@ -4608,7 +4462,7 @@
     "sourceUrl": "https://www.city.kumamoto.jp/kiji00374386/3_74386_up_og47ghev.pdf",
     "sourceName": "熊本県熊本市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [
       {
         "name": "基本仕様書（PDF：683.6キロバイト）",
@@ -4656,7 +4510,7 @@
     "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/7T1mhb7N9820261210_28.pdf",
     "sourceName": "国土交通省中部地方整備局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -4693,12 +4547,288 @@
     "sourceUrl": "https://www.city.chiba.jp/somu/somu/somu/kojibunsyo/documents/08kk0931.pdf",
     "sourceName": "千葉県千葉市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:45+00:00",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
     "lgCode": "12",
     "cityCode": "121002"
+  },
+  {
+    "id": "627ddce30dcc4cc7da",
+    "area": "甲信越",
+    "region": "山梨県",
+    "municipality": "山梨県",
+    "organization": "山梨県",
+    "noticeDate": "2026-12-25",
+    "deadline": null,
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "イベント",
+      "メディア"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 51,
+    "dentsuFitLevel": "medium",
+    "dentsuCategories": [
+      "content_media",
+      "events_experience"
+    ],
+    "dentsuCategoryLabels": [
+      "メディア・コンテンツ・動画",
+      "イベント・体験設計"
+    ],
+    "dentsuSignals": [
+      "メディア",
+      "イベント企画",
+      "イベント",
+      "観光",
+      "業務委託",
+      "除外:物品購入"
+    ],
+    "title": "やまなしメディア芸術アワード入選作品展開催業務委託に係る一般競争入札",
+    "summary": "やまなしメディア芸術アワード入選作品展開催業務委託に係る一般競争入札 やまなしメディア芸術アワード入選作品展開催業務委託に係る一般競争入札公告次のとおり一般競争入札を行いますので、地方自治法施行令第167条の6第1項の規定により公告します。 令和8年12月25日山梨県知事 長崎 幸太郎1 一般競争入札に付する事項(1)業務名やまなしメディア芸術アワード入選作品展開催業務(2)仕様等入札説明書及び仕様書・契約書(案)で定めるとおり(3)履行期間契約締結日から令和9年3月31日まで2 一般競争入札の参加資格次に掲げる要件の全てを満たす者であること。 (1)地方自治法施行令第167条の4第1項の規定に該当しない者であること。 (2)地方自治法施行令第167条の4第2項の規定に基づく山梨県の入札参加の制限を受けていない者であること。 (3)この公告の日から開札の日までの間に、山梨県から「山梨県物品購入等契約に係る指名停止等措置要領(平成",
+    "status": "unknown",
+    "sourceUrl": "https://www.pref.yamanashi.jp/documents/129117/ymaakoukoku.pdf",
+    "sourceName": "山梨県",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "19",
+    "cityCode": ""
+  },
+  {
+    "id": "4e8287a6466ccc4f6b",
+    "area": "南関東",
+    "region": "東京都",
+    "municipality": "港区",
+    "organization": "東京都港区",
+    "noticeDate": "2026-12-25",
+    "deadline": null,
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 27,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "コミュニケーション",
+      "プロポーザル"
+    ],
+    "title": "日本語適応指導支援等業務委託事業候補者をプロポーザル方式により募集します",
+    "summary": "日本語適応指導支援等業務委託事業候補者をプロポーザル方式により募集します keywords: boshuyokoauthor: 港区ctime: 2026/12/24 19:45:15mtime: 2026/12/24 19:45:15soft_label: Microsoft: Print To PDFtitle: boshuyokosoftware: 港区keywords: boshuyokosubject: boshuyoko - 1 -仕 様 書1 件名日本語適応指導支援等業務委託2 履行期間令和9年4月1日から令和10年3月31日まで3 履行場所(1)日本語適応指導別紙1のとおり(2)オンライン日本語適応指導児童・生徒の自宅等4 業務目的港区立小学校・中学校等の外国人等児童・生徒が、日本語を用いた学校生活や学習に円滑に参加できるよう、日本語適応指導員の配置、オンラインによる放課後の日本語指導及びAI等も活用した通訳支援",
+    "status": "unknown",
+    "sourceUrl": "https://www.city.minato.tokyo.jp/documents/185429/boshuyoko.pdf",
+    "sourceName": "東京都港区",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "【別紙１】仕様書（PDF：446KB）",
+        "url": "https://www.city.minato.tokyo.jp/documents/185429/shiyo.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "13",
+    "cityCode": "131032"
+  },
+  {
+    "id": "1b0bc8c05212cb966a",
+    "area": "九州",
+    "region": "熊本県",
+    "municipality": "熊本市",
+    "organization": "熊本県熊本市",
+    "noticeDate": "2026-12-25",
+    "deadline": null,
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [
+      "業務委託",
+      "除外:設備保守",
+      "除外:物品購入"
+    ],
+    "title": "【質問回答】【入札関係】熊本市河内まちづくりセンター執務室空調設備設置業務委託に係る一般競争入札について",
+    "summary": "【質問回答】【入札関係】熊本市河内まちづくりセンター執務室空調設備設置業務委託に係る一般競争入札について 西河出発第000038 号令和8年(2026年)12月17日次のとおり条件付一般競争入札に付すので、地方自治法施行令(昭和22年政令第16号)第167条の6第1項及び熊本市契約事務取扱規則(昭和39年規則第7号)第3条の規定により公告する。 熊本市長 大 西 一 史1 競争入札に付する事項(1) 業務委託名熊本市河内まちづくりセンター執務室空調設備設置業務委託(2) 目的及び概要河内まちづくりセンターに設置している空調設備(吸収式冷温水発生器)は、設置から20年以上が経過し、経年劣化により空調能力の低下が生じているため、庁舎内の適切な執務環境の維持が困難な状況となっている。 本業務は、既存空調設備の能力不足が生じている各室にルームエアコンを設置し、不足する空調能力を補うことで、庁舎利用者及び職員の執務環境の向上及び施設の適切",
+    "status": "unknown",
+    "sourceUrl": "#H2_7_c7624c",
+    "sourceName": "熊本県熊本市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "01 公告文（PDF：699.9キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374301/3_74301_up_y8z0mdps.pdf"
+      },
+      {
+        "name": "02-1 仕様書（PDF：721.7キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374301/3_74301_up_vjetmr5p.pdf"
+      },
+      {
+        "name": "02-2 資料1 ルームエアコン設置位置図（PDF：265.1キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374301/3_74301_up_7dlaoetq.pdf"
+      },
+      {
+        "name": "02-3 資料2 空調設備設置に係る電源供給位置図（PDF：55キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374301/3_74301_up_w6amq7kj.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "43",
+    "cityCode": "431001"
+  },
+  {
+    "id": "fb54a885d8f7c02001",
+    "area": "九州",
+    "region": "熊本県",
+    "municipality": "熊本市",
+    "organization": "熊本県熊本市",
+    "noticeDate": "2026-12-25",
+    "deadline": null,
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 25,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [
+      "events_experience"
+    ],
+    "dentsuCategoryLabels": [
+      "イベント・体験設計"
+    ],
+    "dentsuSignals": [
+      "企画運営",
+      "広報",
+      "イベント",
+      "プロポーザル",
+      "除外:物品購入"
+    ],
+    "title": "【基本仕様書変更】【公募型プロポーザル】令和9年度（2027年度）「熊本地震の日」周知啓発等業務委託について",
+    "summary": "【基本仕様書変更】【公募型プロポーザル】令和9年度(2027年度)「熊本地震の日」周知啓発等業務委託について 1防計発第 85号令和8 年 12 月 24 日公募型プロポーザル方式による手続きを実施するため、次のとおり公告する。 熊本市長 大 西 一 史1 業務概要(1) 業務委託名令和9年度(2027年度)「熊本地震の日」周知啓発等業務委託(2) 目的及び概要平成28年熊本地震から10年が経過し、震災の記憶の風化が懸念される中、令和8年熊本地震が発生した。 令和5年度から実施している「熊本地震の日」周知啓発事業では、市民の防災意識の向上に取り組んできたが、令和8年熊本地震において、家庭備蓄や情報収集、避難判断などの具体的な備えや行動に十分結び付いていないという課題が明らかとなった。 そこで、本業務では、「熊本地震の日」を契機として、二度の震災の教訓を次世代へ継承するとともに、市民の「知る」から「備える」への行動変容を促進し、地",
+    "status": "unknown",
+    "sourceUrl": "https://www.city.kumamoto.jp/kiji00374386/3_74386_up_17ebnchh.pdf",
+    "sourceName": "熊本県熊本市",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [
+      {
+        "name": "基本仕様書（PDF：671.6キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374386/3_74386_up_bsjvl60v.pdf"
+      },
+      {
+        "name": "基本仕様書（別紙）（PDF：641.3キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374386/3_74386_up_qut4xqr6.pdf"
+      },
+      {
+        "name": "実施要領（PDF：371.4キロバイト）",
+        "url": "https://www.city.kumamoto.jp/kiji00374386/3_74386_up_bqitpzot.pdf"
+      }
+    ],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "43",
+    "cityCode": "431001"
+  },
+  {
+    "id": "f5eb450a9e1816282c",
+    "area": "東海",
+    "region": "愛知県",
+    "municipality": "名古屋市",
+    "organization": "国土交通省中部地方整備局",
+    "noticeDate": "2026-12-25",
+    "deadline": null,
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [],
+    "title": "令和９年度 紀勢国道管内電気通信施設保守業務",
+    "summary": "令和9年度 紀勢国道管内電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月25日分任支出負担行為担当官中部地方整備局紀勢国道事務所長井上 英俊◎調達機関番号 020 ◎所在地番号 241 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量 令和9年度紀勢国道管内電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 (6) 入札方法 落札決定は、総合評価の方法をもって行うので、総合評価のための性能、機能、技術能力等に関する書類を提出すること。 落札決定にあたっては、入札書に記載され- 2 -た金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の端数があるときは、その端数金額を切り捨てた金額とする。)をもっ",
+    "status": "unknown",
+    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/WVEb4s281d20261222_23.pdf",
+    "sourceName": "国土交通省中部地方整備局",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "23",
+    "cityCode": "231002"
+  },
+  {
+    "id": "e0cbba298639f1a8e2",
+    "area": "東海",
+    "region": "愛知県",
+    "municipality": "名古屋市",
+    "organization": "国土交通省中部地方整備局",
+    "noticeDate": "2026-12-25",
+    "deadline": null,
+    "presentationDate": null,
+    "tenderDate": null,
+    "openingDate": null,
+    "deliveryDate": null,
+    "budget": null,
+    "theme": [
+      "その他クリエイティブ"
+    ],
+    "classificationVersion": 2,
+    "dentsuFitScore": 0,
+    "dentsuFitLevel": "low",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "dentsuSignals": [],
+    "title": "令和９年度 三重・蓮ダム電気通信施設保守業務",
+    "summary": "令和9年度 三重・蓮ダム電気通信施設保守業務 - 1 -入 札 公 告次のとおり一般競争入札に付します。 令和8年12月25日分任支出負担行為担当官中部地方整備局三重河川国道事務所長大吉 雄人分任支出負担行為担当官中部地方整備局蓮ダム管理所長中野 治◎調達機関番号 020 ◎所在地番号 241 調達内容(1) 品目分類番号 15、29(2) 調達件名及び数量令和9年度 三重・蓮ダム電気通信施設保守業務(電子調達システム対象案件)一式(3) 調達件名の特質等 入札説明書による。 (4) 履行期間 令和9年4月1日から令和10年3月31日まで(5) 履行場所 入札説明書による。 - 2 -(6) 入札方法 落札決定は、総合評価の方法をもって行うので、総合評価のための性能、機能、技術能力等に関する書類を提出すること。 落札決定にあたっては、入札書に記載された金額に当該金額の100分の10に相当する額を加算した金額(当該金額に1円未満の",
+    "status": "unknown",
+    "sourceUrl": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/YZzTkLsx6j20261214_21.pdf",
+    "sourceName": "国土交通省中部地方整備局",
+    "sourceSystem": "官公需情報ポータルサイト検索API",
+    "lastChecked": "2026-12-25T20:37:55+00:00",
+    "attachments": [],
+    "category": "役務",
+    "procedureType": "",
+    "lgCode": "23",
+    "cityCode": "231002"
   },
   {
     "id": "11d49fc8a925568eaa",
@@ -4728,7 +4858,7 @@
     "sourceUrl": "https://wwwtb.mlit.go.jp/chubu/soumu/nyuusatsu/koukoku_touroku.pdf",
     "sourceName": "国土交通省中部運輸局",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書",
@@ -4774,7 +4904,7 @@
     "sourceUrl": "http://www.zaimu.titech.ac.jp/keiyaku/kanren/koukoku/wpsys/wp-content/uploads/%E6%97%A7%E6%9D%B1%E5%B7%A5%E5%A4%A7%E3%82%B5%E3%82%A4%E3%83%88%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%BA%E3%81%AB%E4%BC%B4%E3%81%86-Science-Tokyo-%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%EF%BC%882026-%E5%B9%B4%E5%BA%A6%E5%88%86%EF%BC%89-%E4%B8%80%E5%BC%8F_R8.12.21-R9.1.28.pdf",
     "sourceName": "国立大学法人東京工業大学",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
@@ -4820,84 +4950,12 @@
     "sourceUrl": "http://www.zaimu.titech.ac.jp/keiyaku/kanren/koukoku/wpsys/wp-content/uploads/%E6%96%B0%E7%A0%94%E7%A9%B6%E3%83%BB%E6%96%B0%E6%95%99%E8%82%B2%E4%BD%93%E5%88%B6%EF%BC%88VI-%E3%81%8A%E3%82%88%E3%81%B3%E7%B5%B1%E5%90%88%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6%E9%99%A2%EF%BC%88%E4%BB%AE%E7%A7%B0%EF%BC%89%EF%BC%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8BWeb-%E4%B8%8A%E3%81%AE%E6%83%85%E5%A0%B1%E7%99%BA%E4%BF%A1%E5%9F%BA%E7%9B%A4%E6%95%B4%E5%82%99%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88-%E6%A6%82%E8%A6%81%E8%A8%AD%E8%A8%88%E3%83%95%E3%82%A7%E3%83%BC%E3%82%BA-%E4%B8%80%E5%BC%8F_R8.12.21-R9.1.28.pdf",
     "sourceName": "国立大学法人東京工業大学",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [],
     "category": "役務",
     "procedureType": "",
     "lgCode": "13",
     "cityCode": "131105"
-  },
-  {
-    "id": "4c5cc948b61cc6abc4",
-    "area": "近畿",
-    "region": "奈良県",
-    "municipality": "橿原市",
-    "organization": "奈良県橿原市",
-    "noticeDate": "2026-12-18",
-    "deadline": "2026-12-23",
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [],
-    "title": "昆虫館周辺植栽管理委託業務",
-    "summary": "昆虫館周辺植栽管理委託業務 12345 . 契約日の翌日から6712345678造園工事について、過去10年以内に契約金額130万円以上の元請実績を有すること。 橿原市入札参加資格停止措置要綱に基づく入札参加資格停止措置の期間中の者でないこと。 入札に参加する者の中で、同一人物が代表者を兼ねていないこと。 5083001329 1/2頁造園工事業に係る資格を有する主任技術者を、この工事の施工期間中配置できること。 最低制限基準価格 1,585,100円 (消費税10%含む)第2 入札参加資格要件橿原市競争入札参加資格者名簿の造園工事 造園工事に登録されている者のうち、次に掲げる条件をすべて満たすとともに、入札参加資格の確認を受けた建設業者であることとします。 地方自治法施行令第167条の4第1項各号のいずれかに該当する者又は同条第2項各号のいずれかに該当したために、競争入札に参加させないこととした者ではないこと。 橿原市内に建設",
-    "status": "closed",
-    "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001329.pdf",
-    "sourceName": "奈良県橿原市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "29",
-    "cityCode": "292052"
-  },
-  {
-    "id": "b2593eece97ce542e9",
-    "area": "近畿",
-    "region": "奈良県",
-    "municipality": "橿原市",
-    "organization": "奈良県橿原市",
-    "noticeDate": "2026-12-18",
-    "deadline": "2026-12-23",
-    "presentationDate": null,
-    "tenderDate": null,
-    "openingDate": null,
-    "deliveryDate": null,
-    "budget": null,
-    "theme": [
-      "その他クリエイティブ"
-    ],
-    "classificationVersion": 2,
-    "dentsuFitScore": 0,
-    "dentsuFitLevel": "low",
-    "dentsuCategories": [],
-    "dentsuCategoryLabels": [],
-    "dentsuSignals": [
-      "除外:土木工事"
-    ],
-    "title": "本薬師寺跡範囲確認発掘調査委託業務",
-    "summary": "本薬師寺跡範囲確認発掘調査委託業務 12345 . 契約日の翌日から671234567土木一式工事について、過去10年以内に契約金額300万円以上の元請実績を有すること。 橿原市入札参加資格停止措置要綱に基づく入札参加資格停止措置の期間中の者でないこと。 入札に参加する者の中で、同一人物が代表者を兼ねていないこと。 5083001354 1/2頁土木工事業に係る資格を有する主任技術者を、この工事の施工期間中配置できること。 最低制限基準価格 3,176,800円 (消費税10%含む)第2 入札参加資格要件橿原市競争入札参加資格者名簿の土木一式工事 土木工事に登録されている者のうち、次に掲げる条件をすべて満たすとともに、入札参加資格の確認を受けた建設業者であることとします。 地方自治法施行令第167条の4第1項各号のいずれかに該当する者又は同条第2項各号のいずれかに該当したために、競争入札に参加させないこととした者ではないこと。 ",
-    "status": "closed",
-    "sourceUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001354.pdf",
-    "sourceName": "奈良県橿原市",
-    "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
-    "attachments": [],
-    "category": "役務",
-    "procedureType": "",
-    "lgCode": "29",
-    "cityCode": "292052"
   },
   {
     "id": "68b1065bdba705e70b",
@@ -4934,7 +4992,7 @@
     "sourceUrl": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400052.htm",
     "sourceName": "京都府京都市",
     "sourceSystem": "官公需情報ポータルサイト検索API",
-    "lastChecked": "2026-12-25T14:51:46+00:00",
+    "lastChecked": "2026-12-25T20:37:56+00:00",
     "attachments": [
       {
         "name": "仕様書",
