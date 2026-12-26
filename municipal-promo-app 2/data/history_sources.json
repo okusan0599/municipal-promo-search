@@ -37364,7 +37364,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"9389-65f06e85b9740-gzip\"",
@@ -37567,7 +37567,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果・契約結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"7ff7-6624f91dbc3da\"",
@@ -65357,9 +65357,9 @@
     "municipalityCode": "232041",
     "url": "https://www.city.seto.aichi.jp/docs/2024/12/18/00505308984/00505308984.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:17+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:17+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:38+00:00",
     "coveredYears": [
       2024,
       2025
@@ -65371,16 +65371,16 @@
     "active": true,
     "etag": "\"19d5b-65f06e8583bdd-gzip\"",
     "lastModified": "Fri, 30 Oct 2026 04:05:32 GMT",
-    "contentHash": "6d2495624e77270b4b120e21f19138c0e7db99ca6d9aeb67762c4204022cd6b9"
+    "contentHash": "a195f77713a2667c1787ca9fa123a84b20bebfc975ab93ac328012bfe0849bd9"
   },
   {
     "id": "e43e0a1a8b2216b1",
     "municipalityCode": "232041",
     "url": "https://www.city.seto.aichi.jp/docs/2026/06/18/00708042460/00708042460.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:18+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:18+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:39+00:00",
     "coveredYears": [
       2026
     ],
@@ -65389,18 +65389,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"133d1-65f06e8504c94-gzip\"",
-    "lastModified": "Fri, 30 Oct 2026 04:05:32 GMT",
-    "contentHash": "b45df9169e86519d03eada7e8d06604eca28e7749714e3002a11966c46a71611"
+    "etag": "\"14c86-6636a14dd4beb-gzip\"",
+    "lastModified": "Fri, 25 Dec 2026 00:05:27 GMT",
+    "contentHash": "9cd1246c694305f9da44a4dc16c047e6ccea71749b4124ac8131fe2b36e50998"
   },
   {
     "id": "d60078d7f2168247",
     "municipalityCode": "232041",
     "url": "https://www.city.seto.aichi.jp/docs/2021/01/22/00088/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:18+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:18+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:39+00:00",
     "coveredYears": [
       2021
     ],
@@ -65411,16 +65411,16 @@
     "active": true,
     "etag": "\"a90c-65f06e84d3f50-gzip\"",
     "lastModified": "Fri, 30 Oct 2026 04:05:32 GMT",
-    "contentHash": "57deaaf8137c9aff8812b2cbbe7987773f10fdd5b28410b97fdecbd6d7ec3297"
+    "contentHash": "6ab26c4a7aa9cd60edccd51e46e51967081f9d91267265d47722eb8c656e6789"
   },
   {
     "id": "75a46aee6e83eeab",
     "municipalityCode": "232041",
     "url": "https://www.city.seto.aichi.jp/docs/2021/04/23/00048/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:19+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:19+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:40+00:00",
     "coveredYears": [
       2021
     ],
@@ -65431,16 +65431,16 @@
     "active": true,
     "etag": "\"a275-65f06e881bd0c-gzip\"",
     "lastModified": "Fri, 30 Oct 2026 04:05:35 GMT",
-    "contentHash": "9fc7be29cde6d47e2730650c5be447144112395b6280afc80e4c77319d7ba1ce"
+    "contentHash": "0b6fab22faee75d95ad39fc9b245042fe86507919b60e848196ae43b6b710e05"
   },
   {
     "id": "e3ca41e8027946f4",
     "municipalityCode": "232041",
     "url": "https://www.city.seto.aichi.jp/docs/2023/03/27/00125/00125.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:20+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:20+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:40+00:00",
     "coveredYears": [
       2023
     ],
@@ -65451,16 +65451,16 @@
     "active": true,
     "etag": "\"12746-65f06e8770ea0-gzip\"",
     "lastModified": "Fri, 30 Oct 2026 04:05:34 GMT",
-    "contentHash": "7208df56b0222d1ee0fe0b8b072d9ead603f151dca482156126c3082145581bc"
+    "contentHash": "b2e01cee730dec855a01be58c54f6a845a8ec3a0d9fd916b8542092804fc2575"
   },
   {
     "id": "7f77dd6a228f3f1a",
     "municipalityCode": "232050",
     "url": "https://www.city.handa.lg.jp/jigyosha/nyusatsu/1003677/1005210/1003678.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:21+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:42+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:21+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:42+00:00",
     "coveredYears": [
       2022
     ],
@@ -65469,18 +65469,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"895d-65f88daadcee1\"",
-    "lastModified": "Thu, 05 Nov 2026 15:07:29 GMT",
-    "contentHash": "aa556e29a83efd9256015dad98922a04f484d926433b7eed6986f09ca763338c"
+    "etag": "\"8d4d-66384dc9a6dec\"",
+    "lastModified": "Sat, 26 Dec 2026 08:02:28 GMT",
+    "contentHash": "5cbe69ee252d8186f84c80072cb443fa0b01c0364c1ef8410026179c27c74da8"
   },
   {
     "id": "bf26eb7a3e2b1680",
     "municipalityCode": "232050",
     "url": "https://www.city.handa.lg.jp/jigyosha/nyusatsu/1003677/1005210/1003679.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:22+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:43+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:22+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:43+00:00",
     "coveredYears": [
       2021
     ],
@@ -65489,18 +65489,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8924-65f88daae2ca1\"",
-    "lastModified": "Thu, 05 Nov 2026 15:07:29 GMT",
-    "contentHash": "be5c74047e2bda44c614eab08e5b55ffd5914dcec3d523c07783ccbb7e70dcdc"
+    "etag": "\"8d14-66384dc9acf94\"",
+    "lastModified": "Sat, 26 Dec 2026 08:02:28 GMT",
+    "contentHash": "ea5bcd951ecdb9077a397de46d8a96c93125a8167f02aa8d81a8be57a9f251f5"
   },
   {
     "id": "6bb445b4c4e643db",
     "municipalityCode": "232050",
     "url": "https://www.city.handa.lg.jp/jigyosha/nyusatsu/1003677/1005210/1007896.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-05T18:56:23+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-08T18:56:23+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:44+00:00",
     "coveredYears": [
       2023
     ],
@@ -65509,18 +65509,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"895f-65f88daad6d39\"",
-    "lastModified": "Thu, 05 Nov 2026 15:07:29 GMT",
-    "contentHash": "91aa220c204b60ccd740fb6c41ff4aed3be51639e79ffc831a2126618ca9d763"
+    "etag": "\"8d4f-66384dc9a0c43\"",
+    "lastModified": "Sat, 26 Dec 2026 08:02:28 GMT",
+    "contentHash": "2d5749afd8a077e34c87c22f99d152d32b15e1496d247e25124027f7a19eea2d"
   },
   {
     "id": "00dd080bd59a8a28",
     "municipalityCode": "232050",
     "url": "https://www.city.handa.lg.jp/jigyosha/nyusatsu/1003677/1005210/1009874.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:12+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:12+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:45+00:00",
     "coveredYears": [
       2024
     ],
@@ -65529,18 +65529,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8977-65f9054009435\"",
-    "lastModified": "Fri, 06 Nov 2026 00:02:29 GMT",
-    "contentHash": "973ad32fd0316d33f5e311a95327127799fa2c4ca7d4c74e219d96a654939839"
+    "etag": "\"8d67-66384dc99aa9b\"",
+    "lastModified": "Sat, 26 Dec 2026 08:02:28 GMT",
+    "contentHash": "b0241441097a000aa9b4b61c06410e18da52508407d04485f8e00fd43b1c3bc3"
   },
   {
     "id": "5a65817e7e753bf6",
     "municipalityCode": "232050",
     "url": "https://www.city.handa.lg.jp/jigyosha/nyusatsu/1003677/1005210/1012141.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:13+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:13+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:46+00:00",
     "coveredYears": [
       2025
     ],
@@ -65549,9 +65549,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"7ad8-65f9054003675\"",
-    "lastModified": "Fri, 06 Nov 2026 00:02:29 GMT",
-    "contentHash": "04a194cf91c98aa57cf1b4ceb932b357a838fddf11974f4731491c12078fbbee"
+    "etag": "\"7ec8-66384dc9948f3\"",
+    "lastModified": "Sat, 26 Dec 2026 08:02:28 GMT",
+    "contentHash": "a449931917b8b653a1c28be8e572408e6e4a6c226f2de61bf5e40cf5475b7c6b"
   },
   {
     "id": "70c2ad47e6d7881f",
@@ -65678,9 +65678,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/042/011zuii_buppin202504-202506.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:14+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:14+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:49+00:00",
     "coveredYears": [
       2025
     ],
@@ -65698,9 +65698,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/042/01zuii_buppin202507-202509-2.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:15+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:15+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:49+00:00",
     "coveredYears": [
       2025
     ],
@@ -65718,9 +65718,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/042/uii_buppin202401_202403.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:16+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:16+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:50+00:00",
     "coveredYears": [
       2023
     ],
@@ -65738,9 +65738,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/042/zuii_buppin202304_202306_.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:16+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:16+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:51+00:00",
     "coveredYears": [
       2023
     ],
@@ -65758,9 +65758,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/042/zuii_buppin202307_202309.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:17+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:17+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:51+00:00",
     "coveredYears": [
       2023
     ],
@@ -65946,9 +65946,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/051/2.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:17+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:17+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:52+00:00",
     "coveredYears": [
       2024
     ],
@@ -65966,9 +65966,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/051/zuii_koji202304_202306.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:18+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:18+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:52+00:00",
     "coveredYears": [
       2023
     ],
@@ -65986,9 +65986,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/051/zuii_koji202307_202309.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:19+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:19+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:53+00:00",
     "coveredYears": [
       2023
     ],
@@ -66006,9 +66006,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/051/zuii_koji202310_202312.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:19+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:19+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:53+00:00",
     "coveredYears": [
       2023
     ],
@@ -66026,9 +66026,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/051/zuii_koji202407_202409.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:20+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:20+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:54+00:00",
     "coveredYears": [
       2024
     ],
@@ -66046,9 +66046,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/052/01zuii_ekimu202504-202506.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:20+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:20+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:55+00:00",
     "coveredYears": [
       2025
     ],
@@ -66066,9 +66066,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/052/zuii_ekimu202304_2023062.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:21+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:21+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:55+00:00",
     "coveredYears": [
       2023
     ],
@@ -66086,9 +66086,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/052/zuii_ekimu202307_2023092.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:22+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:22+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:56+00:00",
     "coveredYears": [
       2023
     ],
@@ -66106,9 +66106,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/052/zuii_ekimu202310_2023122.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:22+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:22+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:56+00:00",
     "coveredYears": [
       2023
     ],
@@ -66126,9 +66126,9 @@
     "municipalityCode": "242039",
     "url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/016/052/zuii_ekimu202401_202403.xlsx",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:23+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:23+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:57+00:00",
     "coveredYears": [
       2023
     ],
@@ -66146,9 +66146,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202604.files/20260430.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:26+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:26+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:59+00:00",
     "coveredYears": [
       2026
     ],
@@ -66166,9 +66166,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202604.files/20260428.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:27+00:00",
+    "lastSuccessAt": "2026-12-26T08:53:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:27+00:00",
+    "nextCrawlAt": "2026-12-29T08:53:59+00:00",
     "coveredYears": [
       2026
     ],
@@ -66186,9 +66186,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202604.files/20260424.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:28+00:00",
+    "lastSuccessAt": "2026-12-26T08:54:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:28+00:00",
+    "nextCrawlAt": "2026-12-29T08:54:00+00:00",
     "coveredYears": [
       2026
     ],
@@ -66206,9 +66206,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202604.files/20260421.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:29+00:00",
+    "lastSuccessAt": "2026-12-26T08:54:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:29+00:00",
+    "nextCrawlAt": "2026-12-29T08:54:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -66226,9 +66226,9 @@
     "municipalityCode": "082082",
     "url": "https://www.city.ryugasaki.ibaraki.jp/jigyosha/nyusatsu/hattyu/kohyou/R8result/202604.files/20260417.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-06T00:33:30+00:00",
+    "lastSuccessAt": "2026-12-26T08:54:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-09T00:33:30+00:00",
+    "nextCrawlAt": "2026-12-29T08:54:01+00:00",
     "coveredYears": [
       2026
     ],
