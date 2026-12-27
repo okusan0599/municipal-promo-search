@@ -13611,7 +13611,7 @@
     ],
     "sourceType": "result",
     "title": "設計図書・入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -16850,7 +16850,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -42917,7 +42917,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"3ff8-662ac9494051f\"",
@@ -69958,9 +69958,9 @@
     "municipalityCode": "112011",
     "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/011/718/kekka-03-all.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:36+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:36+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:49+00:00",
     "coveredYears": [
       2021
     ],
@@ -69978,9 +69978,9 @@
     "municipalityCode": "112011",
     "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/011/718/kekka-04-all.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:36+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:36+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:50+00:00",
     "coveredYears": [
       2022
     ],
@@ -69998,9 +69998,9 @@
     "municipalityCode": "112011",
     "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/011/718/kekka-05-all.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:37+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:37+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:51+00:00",
     "coveredYears": [
       2023
     ],
@@ -70018,9 +70018,9 @@
     "municipalityCode": "112011",
     "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/011/718/kekka-07-all.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:41+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:41+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:54+00:00",
     "coveredYears": [
       2025
     ],
@@ -70038,9 +70038,9 @@
     "municipalityCode": "112011",
     "url": "https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/011/718/kekka06all.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:42+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:42+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:55+00:00",
     "coveredYears": [
       2024
     ],
@@ -70058,9 +70058,9 @@
     "municipalityCode": "272272",
     "url": "https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000045/45153/nyusatukeka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:45+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:45+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:57+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札結果 (PDF形式、48.36KB) 別ウィンドウで開きます",
@@ -70076,9 +70076,9 @@
     "municipalityCode": "282171",
     "url": "https://www.city.kawanishi.hyogo.jp/business/nyusatsu/nyusatsukeiyaku/1004181/1017731.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:46+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:46+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:58+00:00",
     "coveredYears": [
       2023
     ],
@@ -70087,18 +70087,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"7890-65fb13b37f108\"",
-    "lastModified": "Sat, 07 Nov 2026 15:17:47 GMT",
-    "contentHash": "e11de41fb0a5e3c3901526484e273ade0b488588500209b2c706a409f553afbf"
+    "etag": "\"797c-6639f12b3ff40\"",
+    "lastModified": "Sun, 27 Dec 2026 15:18:45 GMT",
+    "contentHash": "046acd09a76b3c55552f538d6efbb15e8e9346846aea35c6b575136aadca57ed"
   },
   {
     "id": "c216d964fe401c02",
     "municipalityCode": "282171",
     "url": "https://www.city.kawanishi.hyogo.jp/business/nyusatsu/nyusatsukeiyaku/1004181/1017901.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:47+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:47+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:59+00:00",
     "coveredYears": [
       2023
     ],
@@ -70107,18 +70107,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"91b2-65fb13b36955e\"",
-    "lastModified": "Sat, 07 Nov 2026 15:17:47 GMT",
-    "contentHash": "82cbe8a99f15c9052176766661e2d5df9cb61b3c2f66db62e7b468599a56cf7f"
+    "etag": "\"929e-6639f12b3ff40\"",
+    "lastModified": "Sun, 27 Dec 2026 15:18:45 GMT",
+    "contentHash": "1e5f7acb64433a4af89bb7294de4526f7fe939136f001995ba407d6efb9c739c"
   },
   {
     "id": "fe2345f4b67cf31c",
     "municipalityCode": "282171",
     "url": "https://www.city.kawanishi.hyogo.jp/business/nyusatsu/nyusatsukeiyaku/1004181/1017965.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:48+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:48+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:00+00:00",
     "coveredYears": [
       2023
     ],
@@ -70127,18 +70127,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"a702-65fb13b34f362\"",
-    "lastModified": "Sat, 07 Nov 2026 15:17:47 GMT",
-    "contentHash": "2b6ca2c4b8820033570e4ad85692778fd843af55574962e0b1f014fe4af4c1b9"
+    "etag": "\"a7ee-6639f12b3ff40\"",
+    "lastModified": "Sun, 27 Dec 2026 15:18:45 GMT",
+    "contentHash": "8b349151910e6840e6dd4d6a93d48cccc0e3828889160d326c0cc9d6851baff3"
   },
   {
     "id": "4bcded4f9df6ca33",
     "municipalityCode": "282171",
     "url": "https://www.city.kawanishi.hyogo.jp/business/nyusatsu/nyusatsukeiyaku/1004181/1018085.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:49+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:49+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:01+00:00",
     "coveredYears": [
       2023
     ],
@@ -70147,18 +70147,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"b24f-65fb13b3312e6\"",
-    "lastModified": "Sat, 07 Nov 2026 15:17:47 GMT",
-    "contentHash": "0c8ffb49a2a131c227396b85cfcceec67e1f983038ed0e5e409539a75f85d413"
+    "etag": "\"b33b-6639f12b3ff40\"",
+    "lastModified": "Sun, 27 Dec 2026 15:18:45 GMT",
+    "contentHash": "dd379079c2549a0f68079e4f348bd3c76e68f28ffc5e434301a693d10dcfa089"
   },
   {
     "id": "0668ec66b04080b8",
     "municipalityCode": "282171",
     "url": "https://www.city.kawanishi.hyogo.jp/business/nyusatsu/nyusatsukeiyaku/1004181/1018188.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:50+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:02+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:50+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:02+00:00",
     "coveredYears": [
       2023
     ],
@@ -70167,9 +70167,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9521-65fb13b30ec1a\"",
-    "lastModified": "Sat, 07 Nov 2026 15:17:47 GMT",
-    "contentHash": "9f3a8096a07ab0cd9603a9e236e77cb8640f6149f0247a366fc28860a0c9a36c"
+    "etag": "\"960d-6639f12b3ff40\"",
+    "lastModified": "Sun, 27 Dec 2026 15:18:45 GMT",
+    "contentHash": "e5139f4aa11c9013a9ac6f0b3e8377890b0d99edd6052916df8c69fd47988363"
   },
   {
     "id": "fe2f96aacdcbf5a5",
@@ -70311,45 +70311,45 @@
     "municipalityCode": "292087",
     "url": "https://www.city.gose.nara.jp/0000001024.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:51+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:51+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:05+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "建設工事等の入札結果の公表",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"694b-65fb0ff19bf35\"",
-    "lastModified": "Sat, 07 Nov 2026 15:00:59 GMT",
-    "contentHash": "01e838e1a7e36de0d3612a111cb2b9160aaa529381fbcb6429bcb0bd4de021a1"
+    "etag": "\"6a91-6639ed3a22c76\"",
+    "lastModified": "Sun, 27 Dec 2026 15:01:06 GMT",
+    "contentHash": "eb9b60b5b4fc1a0ce727a984915582d093ecfd282f5261f5d9f986cf484578f4"
   },
   {
     "id": "0573628dd1fd681f",
     "municipalityCode": "292087",
     "url": "https://www.city.gose.nara.jp/0000004599.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:52+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:52+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:05+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "物品購入及び業務委託等の入札結果の公表",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"5268-65fb0fed0fe8d\"",
-    "lastModified": "Sat, 07 Nov 2026 15:00:54 GMT",
-    "contentHash": "bb70aac9fbd79011f96191f9aca437473653fd4f6eba700ded34172a93c49a20"
+    "etag": "\"53f3-6639ed21a3641\"",
+    "lastModified": "Sun, 27 Dec 2026 15:00:41 GMT",
+    "contentHash": "884b18feb6015e715c48f5cf4ffabe3320d4fdbf695f9907cd0bb9061fd1a12b"
   },
   {
     "id": "28c8c2e29fe10ea3",
     "municipalityCode": "142069",
     "url": "https://www.city.odawara.kanagawa.jp/global-image/units/539186/1-20220608132244.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:54+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:54+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:08+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "プロポーザル参加資格審査結果 PDF形式 ：46.8ＫＢ",
@@ -70365,9 +70365,9 @@
     "municipalityCode": "142069",
     "url": "https://www.city.odawara.kanagawa.jp/global-image/units/545335/1-20220803161111.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:54+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:54+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:08+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "小田原市下水道管路包括的維持管理業務事業者の選定に関する優先交渉権者の決定について PDF形式 ：83.9ＫＢ",
@@ -70473,9 +70473,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/2024tannka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:55+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:10+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:55+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:10+00:00",
     "coveredYears": [
       2024
     ],
@@ -70493,9 +70493,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/2025tanka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:56+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:56+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:11+00:00",
     "coveredYears": [
       2025
     ],
@@ -70513,9 +70513,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/2026tannka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:57+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:57+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:12+00:00",
     "coveredYears": [
       2026
     ],
@@ -70533,9 +70533,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/R04zuiikeiyaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:57+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:57+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:12+00:00",
     "coveredYears": [
       2022
     ],
@@ -70553,9 +70553,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/R05zuiikeiyaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:58+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:58+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:13+00:00",
     "coveredYears": [
       2023
     ],
@@ -70573,9 +70573,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/r08.05zuiikeiyaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:59+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:59+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:13+00:00",
     "coveredYears": [
       2026
     ],
@@ -70593,9 +70593,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/r08.06zuiikeiyaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:59+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:59+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:14+00:00",
     "coveredYears": [
       2026
     ],
@@ -70613,9 +70613,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nyusatu/files/r08.07zuiikeiyaku.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:52:00+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:52:00+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:14+00:00",
     "coveredYears": [
       2026
     ],
@@ -70633,9 +70633,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nohin/22nendokekka_files_bupin_keka_201904.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:52:00+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:15+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:52:00+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:15+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札・契約結果　4月分（PDF：111KB）",
@@ -70651,9 +70651,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nohin/22nendokekka_files_bupin_keka_20190401.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:52:01+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:52:01+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:16+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "契約結果（年間契約）（PDF：126KB）",
@@ -70669,9 +70669,9 @@
     "municipalityCode": "112224",
     "url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nyusatukeiyaku/kohyosiryo/nyusatukekka/kekka_nohin/22nendokekka_files_bupin_keka_201905.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:52:01+00:00",
+    "lastSuccessAt": "2026-12-27T19:04:16+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:52:01+00:00",
+    "nextCrawlAt": "2026-12-30T19:04:16+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札・契約結果　5月分（PDF：175KB）",
@@ -110734,7 +110734,7 @@
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "各課電話番号",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -120492,9 +120492,9 @@
     "municipalityCode": "093017",
     "url": "https://www.town.kaminokawa.lg.jp/0016/info-0000004214-0.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:40+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:40+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:54+00:00",
     "coveredYears": [],
     "sourceType": "result",
     "title": "上三川町子育て支援センター運営業務委託受託候補者の選定結果について",
@@ -120503,7 +120503,7 @@
     "active": true,
     "etag": null,
     "lastModified": null,
-    "contentHash": "894493128485f44d125312ee0ee55466ad86475afbbc20bee6d79559d028e41e"
+    "contentHash": "9f691b542e7104341d6d5dbc55956239e678a53853aa2a43562d655f3f1be418"
   },
   {
     "id": "329d4c13c0681cba",
@@ -120525,9 +120525,9 @@
     "municipalityCode": "222071",
     "url": "https://www.city.fujinomiya.lg.jp/1010350000/p002279.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:41+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:41+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:55+00:00",
     "coveredYears": [
       2085
     ],
@@ -120536,9 +120536,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"35c2-65719394b3e32\"",
-    "lastModified": "Tue, 21 Jul 2026 06:35:07 GMT",
-    "contentHash": null
+    "etag": "\"35d4-6616b8c477264\"",
+    "lastModified": "Sun, 29 Nov 2026 15:00:03 GMT",
+    "contentHash": "aaa07f903a43e4b2d56639bd76b39f55188c13e1a078e3a3c740ca79f273f865"
   },
   {
     "id": "84b9df6f3974509d",
@@ -120551,7 +120551,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札案件及び結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -132997,9 +132997,9 @@
     "municipalityCode": "013714",
     "url": "https://www.town.setana.lg.jp/news/post_1776.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:33+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:33+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:48+00:00",
     "coveredYears": [
       2005,
       2026
@@ -133011,16 +133011,16 @@
     "active": true,
     "etag": "\"2f7d-65f6ad3d7860e\"",
     "lastModified": "Wed, 04 Nov 2026 03:18:05 GMT",
-    "contentHash": "630a436ddf543060adcbfd4b3c7e72adbe4e34c3a5071ff25169574a9cbaf06f"
+    "contentHash": null
   },
   {
     "id": "ba739f1364f90207",
     "municipalityCode": "013714",
     "url": "https://www.town.setana.lg.jp/news/post_1946.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T15:51:34+00:00",
+    "lastSuccessAt": "2026-12-27T19:03:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T15:51:34+00:00",
+    "nextCrawlAt": "2026-12-30T19:03:48+00:00",
     "coveredYears": [
       2005,
       2025
@@ -133032,7 +133032,7 @@
     "active": true,
     "etag": "\"5f1e-65f6ad460ee94\"",
     "lastModified": "Wed, 04 Nov 2026 03:18:14 GMT",
-    "contentHash": "1833a9e8024382e807cda06a0e82a7dfc4b2f1f94bac015ea1db84641fba2e02"
+    "contentHash": null
   },
   {
     "id": "51d2272ef725e3b6",
@@ -145163,5 +145163,20 @@
     "etag": null,
     "lastModified": null,
     "contentHash": "8593922146bafcb440ee1bca9c028b768ecf75f0eefc115779fd1c9f891ba41f"
+  },
+  {
+    "id": "145b5b0e952a9b36",
+    "municipalityCode": "030007",
+    "url": "https://www.pref.iwate.jp/kensei/nyuusatsu/compe/kekka/1104245.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "岩手県立杜陵高等学校遠隔授業配信施設整備事業設計・施工者選定プロポーザルの特定結果について",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
   }
 ]
