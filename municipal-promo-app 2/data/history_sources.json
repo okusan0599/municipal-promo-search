@@ -39506,7 +39506,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "W/\"6b11f86f-aa3f\"",
@@ -68267,9 +68267,9 @@
     "municipalityCode": "242110",
     "url": "https://www.city.toba.mie.jp/material/files/group/92/result_R8_22.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:30+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:30+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:38+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "市道東中学校線配水管改良工事(PDFファイル:97.7KB)",
@@ -68285,9 +68285,9 @@
     "municipalityCode": "242110",
     "url": "https://www.city.toba.mie.jp/material/files/group/92/result_R8_21.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:33+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:40+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:33+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:40+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "鳥羽中央公園園路整備工事(PDFファイル:92.5KB)",
@@ -68303,9 +68303,9 @@
     "municipalityCode": "242110",
     "url": "https://www.city.toba.mie.jp/material/files/group/92/result_R8_20.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:35+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:41+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:35+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:41+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "市道杉ケ瀬北山線支線1号道路改良工事(PDFファイル:92KB)",
@@ -68321,9 +68321,9 @@
     "municipalityCode": "242144",
     "url": "https://www.city.inabe.mie.jp/sangyo/nyusatsu/nyusatsukekka/1007831/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:39+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:39+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:44+00:00",
     "coveredYears": [
       2019
     ],
@@ -68332,18 +68332,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"45fd-65fa55c69cb04\"",
-    "lastModified": "Sat, 07 Nov 2026 01:08:04 GMT",
-    "contentHash": "7596f5b62c82b76e8b63e1ec6f316851a474f68ad95d29a0ad2e834205337896"
+    "etag": "\"464a-66394de8c0a52\"",
+    "lastModified": "Sun, 27 Dec 2026 03:08:20 GMT",
+    "contentHash": "bb44767e4f1a44e63ed6d980dc3f30af4015e4322067aff18597ed3f772652c0"
   },
   {
     "id": "c04a40c5c8c12f1d",
     "municipalityCode": "242144",
     "url": "https://www.city.inabe.mie.jp/sangyo/nyusatsu/nyusatsukekka/1009593/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:40+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:40+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:45+00:00",
     "coveredYears": [
       2020
     ],
@@ -68352,18 +68352,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"45eb-65fa55c66dcff\"",
-    "lastModified": "Sat, 07 Nov 2026 01:08:04 GMT",
-    "contentHash": "470b8c642d4a507919bc9155b3f593106bcef9c9b1a22a73e3f50abf3419c5b9"
+    "etag": "\"4638-66394de88f924\"",
+    "lastModified": "Sun, 27 Dec 2026 03:08:20 GMT",
+    "contentHash": "f69072657f31b1fcba88893ca3b8c9e7479a8fcc306eb5d64c0f5398bcad0512"
   },
   {
     "id": "fce913b49a0c040d",
     "municipalityCode": "242144",
     "url": "https://www.city.inabe.mie.jp/sangyo/nyusatsu/nyusatsukekka/1010682/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:41+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:41+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:46+00:00",
     "coveredYears": [
       2021
     ],
@@ -68372,18 +68372,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"45eb-65fa55c644cba\"",
-    "lastModified": "Sat, 07 Nov 2026 01:08:04 GMT",
-    "contentHash": "6111dd073c6653b1900d9100149bcfc62de59b0881debfb247efa5263ae509f1"
+    "etag": "\"4638-66394de86322f\"",
+    "lastModified": "Sun, 27 Dec 2026 03:08:19 GMT",
+    "contentHash": "66ab9186fadbd3e53efc0a25986833dc4f20460e2476d6c355b87d19ecdf7e48"
   },
   {
     "id": "07a6242175777a46",
     "municipalityCode": "242144",
     "url": "https://www.city.inabe.mie.jp/sangyo/nyusatsu/nyusatsukekka/1012268/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:43+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:43+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:46+00:00",
     "coveredYears": [
       2022
     ],
@@ -68392,18 +68392,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"45eb-65fa55c61147c\"",
-    "lastModified": "Sat, 07 Nov 2026 01:08:04 GMT",
-    "contentHash": "61c91321d85b4f1c334354400cf6a7dd689b3bb6e04c877cf9ec2aaaf39accd7"
+    "etag": "\"4638-66394de82f221\"",
+    "lastModified": "Sun, 27 Dec 2026 03:08:19 GMT",
+    "contentHash": "0ebf20e71104ded0ade2e7d63be4582c452ec4d4ddaf82a97517dbdbd954818c"
   },
   {
     "id": "5a8afc4b6bc9d765",
     "municipalityCode": "242144",
     "url": "https://www.city.inabe.mie.jp/sangyo/nyusatsu/nyusatsukekka/1013138/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:44+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:44+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:47+00:00",
     "coveredYears": [
       2023
     ],
@@ -68412,18 +68412,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"45f1-65fa55c5d24a4\"",
-    "lastModified": "Sat, 07 Nov 2026 01:08:04 GMT",
-    "contentHash": "92bb0db32695ab3ba317f8826b6d00f2bc27665080e63a92c8a1cc1b92613261"
+    "etag": "\"463e-66394de7f312a\"",
+    "lastModified": "Sun, 27 Dec 2026 03:08:19 GMT",
+    "contentHash": "26c695ebe47f28e5b4c9886d4dc594b9088610fdc0f63272af42e1a89de58b92"
   },
   {
     "id": "9bc13d77bc8e7cca",
     "municipalityCode": "243248",
     "url": "https://www.town.toin.lg.jp/material/files/group/1/R7zuikeikekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:49+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:49+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:49+00:00",
     "coveredYears": [
       2025
     ],
@@ -68441,9 +68441,9 @@
     "municipalityCode": "243248",
     "url": "https://www.town.toin.lg.jp/material/files/group/1/R7henkoukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:50+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:50+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:50+00:00",
     "coveredYears": [
       2025
     ],
@@ -68461,9 +68461,9 @@
     "municipalityCode": "243248",
     "url": "https://www.town.toin.lg.jp/gyosei/nyusatsu_keiyaku/2/4/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:51+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:51+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:51+00:00",
     "coveredYears": [
       2024
     ],
@@ -68472,18 +68472,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6aea7e74-b627\"",
-    "lastModified": "Wed, 04 Nov 2026 00:38:12 GMT",
-    "contentHash": "17fc14666ba3c5c9d3ac0ac55a1d92d5a2ea17de4ac54945c1f406edd419339a"
+    "etag": "W/\"6b11f89b-b62b\"",
+    "lastModified": "Thu, 03 Dec 2026 23:17:47 GMT",
+    "contentHash": "ebc8c7eab7187ca60378f536efcae9d8a40a70e8139d8fe8ae38a4ef8fd65f78"
   },
   {
     "id": "80bd32f724a6d558",
     "municipalityCode": "243248",
     "url": "https://www.town.toin.lg.jp/gyosei/nyusatsu_keiyaku/2/4709.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:52+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:52+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:51+00:00",
     "coveredYears": [
       2024,
       2025
@@ -68493,18 +68493,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6aea802b-a8eb\"",
-    "lastModified": "Wed, 04 Nov 2026 00:45:31 GMT",
-    "contentHash": "a3a97b670bce561e39c05db538187a53c4e436e0eb8e945480c6f063232e60d5"
+    "etag": "W/\"6b11fa70-a8ef\"",
+    "lastModified": "Thu, 03 Dec 2026 23:25:36 GMT",
+    "contentHash": "7fd84c603d4d1e663321a677b03ae9e087d0681ae371744a91df32f83e38255e"
   },
   {
     "id": "adff03eebf9ea993",
     "municipalityCode": "243248",
     "url": "https://www.town.toin.lg.jp/gyosei/nyusatsu_keiyaku/2/5/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:52+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:52+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:52+00:00",
     "coveredYears": [
       2020,
       2024
@@ -68514,18 +68514,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6aea7e74-b5e8\"",
-    "lastModified": "Wed, 04 Nov 2026 00:38:12 GMT",
-    "contentHash": "094db9a37cfcf4ae7794d4f4835b0a9c10302796acc009294dcd21d98e14dc6e"
+    "etag": "W/\"6b11f89a-b5ec\"",
+    "lastModified": "Thu, 03 Dec 2026 23:17:46 GMT",
+    "contentHash": "fcc95ef232958937727854d49a096c518d5a99a32903ef0640797b900e26229a"
   },
   {
     "id": "0a812b42c3de1151",
     "municipalityCode": "243248",
     "url": "https://www.town.toin.lg.jp/gyosei/nyusatsu_keiyaku/2/6/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:53+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:53+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:52+00:00",
     "coveredYears": [
       2021,
       2024
@@ -68535,18 +68535,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6aea7e73-b3fc\"",
-    "lastModified": "Wed, 04 Nov 2026 00:38:11 GMT",
-    "contentHash": "488ed6b16dce3825cdbc745e82d16d0aaedd409091d57f6fb889c69903c9d4b6"
+    "etag": "W/\"6b11f89a-b400\"",
+    "lastModified": "Thu, 03 Dec 2026 23:17:46 GMT",
+    "contentHash": "6d9116efe344acac9ce3630cffb0995b49a74912d61ac5f0ecd07f548718e407"
   },
   {
     "id": "2559ce7ad008e054",
     "municipalityCode": "243248",
     "url": "https://www.town.toin.lg.jp/gyosei/nyusatsu_keiyaku/2/7/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:54+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:54+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:53+00:00",
     "coveredYears": [
       2022,
       2024
@@ -68556,18 +68556,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "W/\"6aea7e73-b4f2\"",
-    "lastModified": "Wed, 04 Nov 2026 00:38:11 GMT",
-    "contentHash": "3baf566106f0a059b1e92a5a99f9a869a530ed253dabbc7233786176e33ba542"
+    "etag": "W/\"6b11f899-b4f6\"",
+    "lastModified": "Thu, 03 Dec 2026 23:17:45 GMT",
+    "contentHash": "bc25e90fef7d60ff006ffa29702181eaadf7ba14d82c3ded67241ac859514c04"
   },
   {
     "id": "858cac7a1005a8b5",
     "municipalityCode": "252085",
     "url": "https://www.city.ritto.lg.jp/soshiki/somubu/zaisei/keiyakukensa/nyusatujouhou/yuubinnnyuusatukekka/10646.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:57+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:57+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:54+00:00",
     "coveredYears": [
       2024
     ],
@@ -68577,17 +68577,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 15 Oct 2026 02:40:09 GMT",
-    "contentHash": "e714013b61966bb81be66be84a46700131a7e1f439158e3e601c568077159c6c"
+    "lastModified": "Tue, 01 Dec 2026 05:06:46 GMT",
+    "contentHash": "bbe6556bc39b8ffb8665d36b2b44355c55f2127f5eb044a68c97bf30754c1e17"
   },
   {
     "id": "1472167827e96dac",
     "municipalityCode": "252085",
     "url": "https://www.city.ritto.lg.jp/soshiki/somubu/zaisei/keiyakukensa/nyusatujouhou/yuubinnnyuusatukekka/18284.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:58+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:58+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:55+00:00",
     "coveredYears": [
       2026
     ],
@@ -68597,17 +68597,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 15 Oct 2026 02:42:43 GMT",
-    "contentHash": "7cb3edb23df94ef0887e64ed68312fdd87973bbcb0827f252a1a3ec638366996"
+    "lastModified": "Tue, 01 Dec 2026 05:09:25 GMT",
+    "contentHash": "2893a12fcdfb3e0b4dd41c9aa5047677ddd357290b9ff23054032334bb7c8df5"
   },
   {
     "id": "d1cc6fe556e632b9",
     "municipalityCode": "252085",
     "url": "https://www.city.ritto.lg.jp/soshiki/somubu/zaisei/keiyakukensa/nyusatujouhou/yuubinnnyuusatukekka/reiwanananenndokekka.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:59+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:59+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:55+00:00",
     "coveredYears": [
       2025,
       2026
@@ -68618,17 +68618,17 @@
     "priority": 1,
     "active": true,
     "etag": null,
-    "lastModified": "Thu, 15 Oct 2026 02:42:16 GMT",
-    "contentHash": "91940f331a9d5d92b93207ddae20add75d1a2709adb061ad7052cc99728c53d7"
+    "lastModified": "Tue, 01 Dec 2026 05:08:56 GMT",
+    "contentHash": "89451ca239a28eb7467d44c6538413e1f08a6271e52f1981da61bb71bcf0cd9d"
   },
   {
     "id": "1f8f91a519c2364d",
     "municipalityCode": "260002",
     "url": "https://www.pref.kyoto.jp/sisan/news/documents/nyuusatsukekkahoukokusho.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:14:01+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:14:01+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:56+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札結果（PDF：82KB）",
@@ -68710,9 +68710,9 @@
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/95/08.04-01-R7-167-2-1-3kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:14:04+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:14:04+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:57+00:00",
     "coveredYears": [
       2025
     ],
@@ -68730,9 +68730,9 @@
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/95/20250623-150806.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:14:05+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:14:05+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:58+00:00",
     "coveredYears": [
       2024
     ],
@@ -68750,9 +68750,9 @@
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/95/20240322-095734.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:14:06+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:14:06+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:59+00:00",
     "coveredYears": [
       2023
     ],
@@ -68770,9 +68770,9 @@
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/95/20230629-095459.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:14:08+00:00",
+    "lastSuccessAt": "2026-12-27T06:04:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:14:08+00:00",
+    "nextCrawlAt": "2026-12-30T06:04:00+00:00",
     "coveredYears": [
       2022
     ],
@@ -68870,9 +68870,9 @@
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/97/20260331.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:14:09+00:00",
+    "lastSuccessAt": "2026-12-27T06:04:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:14:09+00:00",
+    "nextCrawlAt": "2026-12-30T06:04:01+00:00",
     "coveredYears": [
       2026
     ],
@@ -68890,9 +68890,9 @@
     "municipalityCode": "262145",
     "url": "https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000000/97/20251009-110339.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:14:10+00:00",
+    "lastSuccessAt": "2026-12-27T06:04:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:14:10+00:00",
+    "nextCrawlAt": "2026-12-30T06:04:09+00:00",
     "coveredYears": [
       2025
     ],
@@ -120388,9 +120388,9 @@
     "municipalityCode": "142069",
     "url": "https://www.city.odawara.kanagawa.jp/global-image/units/744093/1-20260731111939_b6a6c063b0c232.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:30+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:30+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:38+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "03_事業者選定基準 PDF形式 ：426.8ＫＢ",
@@ -120406,9 +120406,9 @@
     "municipalityCode": "142069",
     "url": "https://www.city.odawara.kanagawa.jp/global-image/units/744249/1-20260731112449_b6a6c07716b942.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:31+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:31+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:38+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "02_募集要項及び要求水準等に関する質問書（事業者選定基準）（質問書様式３） PDF形式 ：76.7ＫＢ",
@@ -120424,9 +120424,9 @@
     "municipalityCode": "142069",
     "url": "https://www.city.odawara.kanagawa.jp/global-image/units/545336/1-20220803161125.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:31+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:39+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:31+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:39+00:00",
     "coveredYears": [
       2022
     ],
@@ -132844,9 +132844,9 @@
     "municipalityCode": "142069",
     "url": "https://www.city.odawara.kanagawa.jp/global-image/units/755510/1-20261015173800_b6ad090e8bc00a.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:24+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:24+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:34+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "技術的対話結果 PDF形式 ：116.5ＫＢ",
@@ -132855,16 +132855,16 @@
     "active": true,
     "etag": "\"1d1eb-65ddcf723c9f5-gzip\"",
     "lastModified": "Thu, 15 Oct 2026 08:38:00 GMT",
-    "contentHash": "dfe08715b15ad3a6dce09913beffbe4ee00fd7e9273939c0031b3957b5053a2e"
+    "contentHash": null
   },
   {
     "id": "305831cb50e60efb",
     "municipalityCode": "384011",
     "url": "https://www.town.masaki.ehime.jp/uploaded/attachment/25541.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-07T02:13:25+00:00",
+    "lastSuccessAt": "2026-12-27T06:03:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-10T02:13:25+00:00",
+    "nextCrawlAt": "2026-12-30T06:03:36+00:00",
     "coveredYears": [
       2026
     ],
@@ -132875,7 +132875,7 @@
     "active": true,
     "etag": "\"f0c3-65f4977cfec95\"",
     "lastModified": "Mon, 02 Nov 2026 11:30:07 GMT",
-    "contentHash": "b6c687bb29c2914add9a5b7a70d87f4465d893ecec98a79913e3ee2bc9171abe"
+    "contentHash": null
   },
   {
     "id": "fa465635f0fef627",
