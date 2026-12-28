@@ -1,22 +1,22 @@
 {
   "state": "completed",
-  "started_at": "2026-12-27T22:56:51+00:00",
-  "updated_at": "2026-12-27T23:04:31+00:00",
+  "started_at": "2026-12-28T02:54:55+00:00",
+  "updated_at": "2026-12-28T03:02:33+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 116,
     "status": {
       "state": "completed",
-      "started_at": "2026-12-27T22:56:51+00:00",
-      "updated_at": "2026-12-27T22:57:02+00:00",
+      "started_at": "2026-12-28T02:54:56+00:00",
+      "updated_at": "2026-12-28T02:55:02+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
       "count": 116,
       "errors": [],
       "current_query": null,
-      "raw_hits_sum": 3570,
+      "raw_hits_sum": 3506,
       "lookback_days": 180,
       "cache_minutes": 30,
       "message": "APIから最新候補を取得しました。元公示は各案件リンクで確認してください。"
@@ -24,29 +24,29 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 78,
-    "failed": 22,
+    "succeeded": 89,
+    "failed": 11,
     "sourcesAdded": 0,
-    "historySourcesAdded": 15
+    "historySourcesAdded": 20
   },
   "direct": {
     "processed": 50,
-    "succeeded": 30,
-    "failed": 20,
-    "projects": 136,
-    "unchanged": 3,
-    "historySourcesAdded": 94
+    "succeeded": 38,
+    "failed": 12,
+    "projects": 66,
+    "unchanged": 27,
+    "historySourcesAdded": 30
   },
   "history": {
     "processed": 30,
-    "succeeded": 29,
-    "failed": 1,
-    "awards": 1,
-    "documents": 10,
-    "unchanged": 27
+    "succeeded": 30,
+    "failed": 0,
+    "awards": 0,
+    "documents": 2,
+    "unchanged": 29
   },
-  "statusNormalized": 0,
-  "historyLinkedProjects": 1,
+  "statusNormalized": 8,
+  "historyLinkedProjects": 0,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
