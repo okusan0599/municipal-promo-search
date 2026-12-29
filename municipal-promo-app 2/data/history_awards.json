@@ -22694,7 +22694,7 @@
     "dentsuCategoryLabels": [
       "コンサル・戦略策定"
     ],
-    "lastChecked": "2026-11-08T19:00:34+00:00"
+    "lastChecked": "2026-12-29T13:46:08+00:00"
   },
   {
     "dedupeKey": "f605d5074357d489b58dd3c4fac3f31b2d685be296204b71543e1df2f8032e13",
@@ -36697,5 +36697,42 @@
       "AI・データ活用・DX"
     ],
     "lastChecked": "2026-12-26T20:19:39+00:00"
+  },
+  {
+    "dedupeKey": "b1eb6ab124fca02535f89956726ba7bd52c730e1b1a2a8d26ae5f40132ffab4c",
+    "id": "award-a1177fca448a13d74ccdbbb1",
+    "municipalityCode": "294241",
+    "area": "近畿",
+    "region": "奈良県",
+    "municipality": "上牧町",
+    "organization": "上牧町",
+    "title": "令和8年度 入札結果 (PDFファイル: 327.3KB)",
+    "vendor": "総務課 災害用手洗い装置購入業務 (一般競争入札) 株式会社ピーシー販売R8.12.16 令和8年度 入札結果一覧 (単位:円/消費税及び地方消費税込み) 予定価格",
+    "year": 2026,
+    "sourceUrl": "https://www.town.kanmaki.nara.jp/material/files/group/4/20261228nyuusatukekkaitirann.pdf",
+    "sourceSystem": "municipality_result",
+    "dataQuality": "official_result",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "lastChecked": "2026-12-29T13:46:05+00:00"
+  },
+  {
+    "dedupeKey": "a8553dc96546227712d4f80feba430f7c2d4e61a3537a79e04e5a4bcfc46b054",
+    "id": "award-e5f6a2261a109aada2572a9c",
+    "municipalityCode": "294241",
+    "area": "近畿",
+    "region": "奈良県",
+    "municipality": "上牧町",
+    "organization": "上牧町",
+    "title": "令和8年度 入札結果公表書(令和8年12月16日実施分) (PDFファイル: 155.8KB)",
+    "vendor": "の氏名 株式会社ピーシー販売 代表取締役 堀本 和幸",
+    "awardDate": "2026-12-16",
+    "year": 2026,
+    "sourceUrl": "https://www.town.kanmaki.nara.jp/material/files/group/4/20261228nyuusatukekkakouhyousyo.pdf",
+    "sourceSystem": "municipality_result",
+    "dataQuality": "official_result",
+    "dentsuCategories": [],
+    "dentsuCategoryLabels": [],
+    "lastChecked": "2026-12-29T13:46:05+00:00"
   }
 ]
