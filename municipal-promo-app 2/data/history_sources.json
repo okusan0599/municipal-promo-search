@@ -50510,7 +50510,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"6b25a309-687a\"",
@@ -74250,9 +74250,9 @@
     "municipalityCode": "294241",
     "url": "https://www.town.kanmaki.nara.jp/soshiki/somu/gyomu/nyusatsu_keiyaku/nyusatsu/834.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T13:46:17+00:00",
+    "lastSuccessAt": "2026-12-29T04:50:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T13:46:17+00:00",
+    "nextCrawlAt": "2027-01-01T04:50:35+00:00",
     "coveredYears": [
       2025,
       2026
@@ -74262,9 +74262,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"6ad1631a-b8b7\"",
-    "lastModified": "Thu, 15 Oct 2026 23:34:50 GMT",
-    "contentHash": "cf4719cc3dfb37263ef2fc2a7b246737715a4e5f205d90d58d73f23f60f04d02"
+    "etag": "\"6b31f8df-ba9d\"",
+    "lastModified": "Mon, 28 Dec 2026 05:51:27 GMT",
+    "contentHash": "2bee49d130ac902e03ddcf7ec1baaf5e3df3b36bd4f755838e6d1453b3bf1637"
   },
   {
     "id": "a341540e965f4929",
@@ -74466,9 +74466,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/2026-0529-1000-16.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T13:46:18+00:00",
+    "lastSuccessAt": "2026-12-29T04:50:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T13:46:18+00:00",
+    "nextCrawlAt": "2027-01-01T04:50:36+00:00",
     "coveredYears": [
       2026
     ],
@@ -74486,9 +74486,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/files/R8shinsakekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T13:46:19+00:00",
+    "lastSuccessAt": "2026-12-29T04:50:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T13:46:19+00:00",
+    "nextCrawlAt": "2027-01-01T04:50:37+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果 (91KB)",
@@ -74504,9 +74504,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/2024-1021-1627-52.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:21+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:21+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:05+00:00",
     "coveredYears": [
       2024
     ],
@@ -74524,9 +74524,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/2024-1024-0933-16.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:24+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:24+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:06+00:00",
     "coveredYears": [
       2024
     ],
@@ -74544,9 +74544,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/2024-1024-0945-16.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:25+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:25+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:07+00:00",
     "coveredYears": [
       2024
     ],
@@ -74564,9 +74564,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/2024-1224-0851-30.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:25+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:25+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:08+00:00",
     "coveredYears": [
       2024
     ],
@@ -74584,9 +74584,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/2025-0203-1706-40.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:26+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:26+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:08+00:00",
     "coveredYears": [
       2025
     ],
@@ -74604,9 +74604,9 @@
     "municipalityCode": "303411",
     "url": "https://www.town.katsuragi.wakayama.jp/050/070/010/2025-0723-1116-20.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:26+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:09+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:26+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:09+00:00",
     "coveredYears": [
       2025
     ],
@@ -74624,9 +74624,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/fs/6/2/8/9/3/0/_/%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C(%E4%BB%A4%E5%92%8C8%E5%B9%B44%E6%9C%8827%E6%97%A5%E9%96%8B%E6%9C%AD).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:28+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:28+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:11+00:00",
     "coveredYears": [
       2026
     ],
@@ -74644,9 +74644,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/fs/6/3/0/7/2/4/_/%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C(%E4%BB%A4%E5%92%8C8%E5%B9%B45%E6%9C%8819%E6%97%A5%E9%96%8B%E6%9C%AD).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:29+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:11+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:29+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:11+00:00",
     "coveredYears": [
       2026
     ],
@@ -74664,9 +74664,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/fs/6/3/1/2/2/4/_/%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C(%E4%BB%A4%E5%92%8C8%E5%B9%B45%E6%9C%8827%E6%97%A5%E9%96%8B%E6%9C%AD).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:29+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:29+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:12+00:00",
     "coveredYears": [
       2026
     ],
@@ -74684,9 +74684,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/fs/6/3/4/0/9/8/_/%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C(%E4%BB%A4%E5%92%8C8%E5%B9%B46%E6%9C%8826%E6%97%A5%E9%96%8B%E6%9C%AD).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:30+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:12+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:30+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:12+00:00",
     "coveredYears": [
       2026
     ],
@@ -74704,9 +74704,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/fs/6/3/6/6/0/5/_/%E5%85%A5%E6%9C%AD%E7%B5%90%E6%9E%9C(%E4%BB%A4%E5%92%8C8%E5%B9%B47%E6%9C%8827%E6%97%A5%E9%96%8B%E6%9C%AD).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:30+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:13+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:30+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:13+00:00",
     "coveredYears": [
       2026
     ],
@@ -74724,9 +74724,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/fs/6/3/9/4/1/0/_/%E5%AF%A9%E6%9F%BB%E7%B5%90%E6%9E%9C(1).pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:31+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:31+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:14+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "審査結果(PDF 31.8KB)",
@@ -74742,9 +74742,9 @@
     "municipalityCode": "362034",
     "url": "https://www.city.komatsushima.lg.jp/docs/nyuusatukekka2020.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:32+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:14+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:32+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:14+00:00",
     "coveredYears": [
       2020
     ],
@@ -74753,9 +74753,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6af0a0ba-7939\"",
-    "lastModified": "Sun, 08 Nov 2026 16:18:02 GMT",
-    "contentHash": "7b19f263d153aa53e747f6552d3691c2407e3120256e85c7b9e9e37ced9e0f02"
+    "etag": "\"6b3334bd-791c\"",
+    "lastModified": "Tue, 29 Dec 2026 04:19:09 GMT",
+    "contentHash": "053224a45f9c67fb57ee9d0a20f8a6cd8782f164d7ff8282363f9156bc9bf2c7"
   },
   {
     "id": "360c563e9894a3d0",
@@ -81150,7 +81150,7 @@
     "nextCrawlAt": "2026-11-14T07:58:24+00:00",
     "coveredYears": [],
     "sourceType": "result",
-    "title": "その他の入札結果一覧（下管第28号）を更新しました",
+    "title": "その他の入札結果一覧（下管第52号）を更新しました",
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
@@ -120878,9 +120878,9 @@
     "municipalityCode": "294241",
     "url": "https://www.town.kanmaki.nara.jp/material/files/group/4/20260724nyuusatukekkakouhyousyo.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:21+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:21+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:05+00:00",
     "coveredYears": [
       2026
     ],
@@ -120898,9 +120898,9 @@
     "municipalityCode": "294241",
     "url": "https://www.town.kanmaki.nara.jp/material/files/group/4/2026087nyuusatukekkakouhyousyo.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:22+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:22+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:06+00:00",
     "coveredYears": [
       2026
     ],
@@ -120939,9 +120939,9 @@
     "municipalityCode": "294241",
     "url": "https://www.town.kanmaki.nara.jp/material/files/group/4/20260918nyuusatukekkakouhyousyo.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:24+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:24+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:07+00:00",
     "coveredYears": [
       2026
     ],
@@ -133371,10 +133371,10 @@
     "id": "c8e7e20a3c7df463",
     "municipalityCode": "342106",
     "url": "https://www.city.shobara.hiroshima.jp/main/buppinkekkaR808.pdf",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-11-08T19:00:17+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:17+00:00",
+    "lastFailureAt": "2026-12-29T04:51:01+00:00",
+    "nextCrawlAt": "2026-12-29T16:51:01+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "102KB",
@@ -133383,16 +133383,17 @@
     "active": true,
     "etag": "\"198ba-65e3aaf27d000\"",
     "lastModified": "Tue, 20 Oct 2026 00:26:40 GMT",
-    "contentHash": "f4a82c5a12a5bf2302ae62dbdcd1e48f81cc3e00812b246802bab64fd09b5c8d"
+    "contentHash": "f4a82c5a12a5bf2302ae62dbdcd1e48f81cc3e00812b246802bab64fd09b5c8d",
+    "lastError": "HTTPSConnectionPool(host='www.city.shobara.hiroshima.jp', port=443): Read timed out. (read timeout=12)"
   },
   {
     "id": "fa1427e65079e3dc",
     "municipalityCode": "294241",
     "url": "https://www.town.kanmaki.nara.jp/material/files/group/4/20261015nyuusatukekkaitirann.pdf",
-    "failureCount": 0,
+    "failureCount": 1,
     "lastSuccessAt": "2026-11-08T19:00:19+00:00",
-    "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:19+00:00",
+    "lastFailureAt": "2026-12-29T04:51:03+00:00",
+    "nextCrawlAt": "2026-12-29T16:51:03+00:00",
     "coveredYears": [
       2026
     ],
@@ -133403,16 +133404,17 @@
     "active": true,
     "etag": "\"6ad15f59-36e9e\"",
     "lastModified": "Thu, 15 Oct 2026 23:18:49 GMT",
-    "contentHash": "817587c9592a30e79f2a53772259fa6aa71d36b970899e0d3b5f81d8b419db50"
+    "contentHash": "817587c9592a30e79f2a53772259fa6aa71d36b970899e0d3b5f81d8b419db50",
+    "lastError": "404 Client Error: Not Found for url: https://www.town.kanmaki.nara.jp/material/files/group/4/20261015nyuusatukekkaitirann.pdf"
   },
   {
     "id": "fc22d9dedd64782a",
     "municipalityCode": "294241",
     "url": "https://www.town.kanmaki.nara.jp/material/files/group/4/20261015nyuusatukekkakouhyousyo.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-08T19:00:20+00:00",
+    "lastSuccessAt": "2026-12-29T04:51:04+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-11T19:00:20+00:00",
+    "nextCrawlAt": "2027-01-01T04:51:04+00:00",
     "coveredYears": [
       2026
     ],
@@ -133423,7 +133425,7 @@
     "active": true,
     "etag": "\"6ad16311-36d2c\"",
     "lastModified": "Thu, 15 Oct 2026 23:34:41 GMT",
-    "contentHash": "db494871d625ab58341c672145a1eacc6e56d7794a6682f6e79766fa39f84785"
+    "contentHash": null
   },
   {
     "id": "228f1084ecc25662",
@@ -145290,117 +145292,339 @@
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94274_266347_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-29T04:50:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2027-01-01T04:50:27+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年11月11日入札結果（尾道市人権文化センター等特定建築物定期点検業務）  [PDFファイル／67KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 29 Dec 2026 04:02:37 GMT",
+    "contentHash": "96a7beb51284e7f3e7a286c890d233bc56a6c37be8749cec73b182abd93aaae8"
   },
   {
     "id": "f0050c6e8feb4e25",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94274_266349_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-29T04:50:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2027-01-01T04:50:28+00:00",
+    "coveredYears": [
+      2024
+    ],
     "sourceType": "result_pdf",
     "title": "令和6年3月22日入札結果（尾道市人権文化センター及び大田ふれあい館浄化槽保守点検及び清掃業務  [PDFファイル／61KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 29 Dec 2026 04:02:37 GMT",
+    "contentHash": "4b3c51132020743e8cb332a05ad41a1d1f51ed158c4070042d7cad809859cf79"
   },
   {
     "id": "bf1777f5eb3a3b50",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94274_266351_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-29T04:50:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2027-01-01T04:50:28+00:00",
+    "coveredYears": [
+      2023
+    ],
     "sourceType": "result_pdf",
     "title": "令和5年11月22日入札結果（尾道市人権文化センター等特定建築物定期点検業務）  [PDFファイル／64KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 29 Dec 2026 04:02:37 GMT",
+    "contentHash": "134a5fe77e39be8e7bed4a8fed8e48a196e6951ad592dbd3ba3018d0f0a98d72"
   },
   {
     "id": "854c725ca54aee3f",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94274_266353_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-29T04:50:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2027-01-01T04:50:29+00:00",
+    "coveredYears": [
+      2024
+    ],
     "sourceType": "result_pdf",
     "title": "令和6年11月14日入札結果（尾道市人権文化センター等特定建築物定期点検業務）  [PDFファイル／83KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 29 Dec 2026 04:02:37 GMT",
+    "contentHash": "150ca21024908b01f242941344e4a76ff2ed2ee1596fe06755ec19cf1fa22f77"
   },
   {
     "id": "327375a4fdf40b2c",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94274_266357_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-29T04:50:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2027-01-01T04:50:30+00:00",
+    "coveredYears": [
+      2025
+    ],
     "sourceType": "result_pdf",
     "title": "令和7年3月21日入札結果（自動体外式除細動器（AED））  [PDFファイル／88KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 29 Dec 2026 04:02:37 GMT",
+    "contentHash": "d190c6216d94c23483ed0fe21193cf36809125452e65f5df8bd035d060855a69"
   },
   {
     "id": "c145ea0df49ffea6",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94274_266360_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-29T04:50:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2027-01-01T04:50:31+00:00",
+    "coveredYears": [
+      2026
+    ],
     "sourceType": "result_pdf",
     "title": "令和8年3月11日入札結果（尾道市人権文化センター及び大田ふれあい館浄化槽保守点検及び清掃業務） [PDFファイル／61KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 29 Dec 2026 04:02:37 GMT",
+    "contentHash": "85b795c26ea0602e9190d7427bde96b23422bcb145dc7f77ca4740451ae567f6"
   },
   {
     "id": "884dbd8393fd7aa0",
     "municipalityCode": "342050",
     "url": "https://www.city.onomichi.hiroshima.jp/uploaded/life/94274_266359_misc.pdf",
     "failureCount": 0,
-    "lastSuccessAt": null,
+    "lastSuccessAt": "2026-12-29T04:50:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": null,
-    "coveredYears": [],
+    "nextCrawlAt": "2027-01-01T04:50:32+00:00",
+    "coveredYears": [
+      2025
+    ],
     "sourceType": "result_pdf",
     "title": "令和7年11月28日入札結果（尾道市人権文化センター等特定建築物定期点検業務） [PDFファイル／66KB]",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
-    "active": true
+    "active": true,
+    "etag": null,
+    "lastModified": "Tue, 29 Dec 2026 04:02:37 GMT",
+    "contentHash": "9e862d1087d651024625c49bcc2eb362220e50bdf69a902cfed5bb1ee6d8e06d"
   },
   {
     "id": "a8fe2ba631103cf2",
     "municipalityCode": "122076",
     "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.html",
     "failureCount": 0,
+    "lastSuccessAt": "2026-12-29T04:50:33+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2027-01-01T04:50:33+00:00",
+    "coveredYears": [
+      2019,
+      2022,
+      2025
+    ],
+    "sourceType": "result",
+    "title": "【契約担当課　入札執行】教育委員会入札結果（令和7年度）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true,
+    "etag": null,
+    "lastModified": "Mon, 28 Dec 2026 18:03:16 GMT",
+    "contentHash": "24a9ae5b7e438e2fd16555dea817315fbe54975ce520b035ae67ac9938e08ffe"
+  },
+  {
+    "id": "3c8bcd4072017820",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/index.html",
+    "failureCount": 0,
     "lastSuccessAt": null,
     "lastFailureAt": null,
     "nextCrawlAt": null,
     "coveredYears": [],
     "sourceType": "result",
-    "title": "【契約担当課　入札執行】教育委員会入札結果（令和7年度）",
+    "title": "教育委員会入札・契約結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "4b360d61c1e23e47",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/index.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "【契約担当課】教育委員会入札結果",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "a17a57998523f619",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka8.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "【契約担当課　入札執行】教育委員会入札結果（令和8年度）",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "5d8dee715be13593",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.files/R7.10.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "10月契約分(PDF:17KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "468c5bb1ae869876",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.files/R7.11.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "11月契約分(PDF:19KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "6e542a97bfd18bd2",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.files/R7.4_1.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "4月契約分(その1)(PDF:19KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "0d9acd591b54d3a9",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.files/R7.4_2.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "4月契約分(その2)(PDF:19KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "371b21a82815feb1",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.files/R7.4_3.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "4月契約分(その3)(PDF:22KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "d72585954a7d7ec9",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.files/R7.4_4.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "4月契約分(その4)(PDF:22KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "c5c90d42a004b24b",
+    "municipalityCode": "122076",
+    "url": "https://www.city.matsudo.chiba.jp/kyouiku/jigyosha/nyusatsukeiyakukekka/keiyakutantokanyuu/nyuusatukekka7.files/R7.5.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "5月契約分(PDF:14KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "a44fc4104faa18c9",
+    "municipalityCode": "294241",
+    "url": "https://www.town.kanmaki.nara.jp/material/files/group/4/20261228nyuusatukekkaitirann.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年度 入札結果 (PDFファイル: 327.3KB)",
+    "discoveryMethod": "result_archive_link",
+    "priority": 1,
+    "active": true
+  },
+  {
+    "id": "878ffd1a1194f564",
+    "municipalityCode": "294241",
+    "url": "https://www.town.kanmaki.nara.jp/material/files/group/4/20261228nyuusatukekkakouhyousyo.pdf",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result_pdf",
+    "title": "令和8年度 入札結果公表書(令和8年12月16日実施分) (PDFファイル: 155.8KB)",
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true
