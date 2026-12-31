@@ -29531,7 +29531,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "随意契約について",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -29548,7 +29548,7 @@
     ],
     "sourceType": "result",
     "title": "令和5年度",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true,
     "etag": "\"89b0-663211ac756bc\"",
@@ -29568,7 +29568,7 @@
     ],
     "sourceType": "result",
     "title": "令和5年度",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true,
     "etag": "\"8c14-663211ad8b798\"",
@@ -29588,7 +29588,7 @@
     ],
     "sourceType": "result",
     "title": "令和6年度",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true,
     "etag": "\"884c-663211b5d177e\"",
@@ -53194,7 +53194,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年１月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -53214,7 +53214,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年２月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -53234,7 +53234,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年３月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -53254,7 +53254,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年４月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -53274,7 +53274,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"20a14-6630ae6d80694\"",
@@ -53292,7 +53292,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "特命随意契約・海外活動契約の公表",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 3,
     "active": true
   },
@@ -54282,7 +54282,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札・プロポーザル結果",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"4a6b-66310bdaa118c\"",
@@ -54459,9 +54459,9 @@
       2026
     ],
     "sourceType": "result",
-    "title": "https://www.town.keisen.fukuoka.jp/townspeople/nyusatsu/kekka08.php",
+    "title": "入札結果（令和8年度）",
     "discoveryMethod": "procurement_page",
-    "priority": 3,
+    "priority": 1,
     "active": true,
     "etag": null,
     "lastModified": null,
@@ -79148,9 +79148,9 @@
     "municipalityCode": "151009",
     "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/buppin-kekka/itakukanendo/keiyaku2023.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:46+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:20+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:46+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:20+00:00",
     "coveredYears": [
       2023
     ],
@@ -79183,9 +79183,9 @@
     "municipalityCode": "151009",
     "url": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/buppin-kekka/keiyaku20150702.files/buppin_manyual_kekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:47+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:21+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:47+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:21+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "操作マニュアル（入札情報公開システム）（PDF：499KB）",
@@ -79216,9 +79216,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/060408_nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:48+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:23+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:48+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:23+00:00",
     "coveredYears": [
       2024
     ],
@@ -79236,9 +79236,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070116nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:49+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:24+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:49+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:24+00:00",
     "coveredYears": [
       2025
     ],
@@ -79256,9 +79256,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070130nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:51+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:25+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:51+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:25+00:00",
     "coveredYears": [
       2025
     ],
@@ -79276,9 +79276,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070213nyuusatukekka2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:52+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:52+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:27+00:00",
     "coveredYears": [
       2025
     ],
@@ -79296,9 +79296,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070228nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:52+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:52+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:27+00:00",
     "coveredYears": [
       2025
     ],
@@ -79316,9 +79316,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070312nyuusatukekka2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:53+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:28+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:53+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:28+00:00",
     "coveredYears": [
       2025
     ],
@@ -79336,9 +79336,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070408nyuusatukekka1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:54+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:29+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:54+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:29+00:00",
     "coveredYears": [
       2025
     ],
@@ -79356,9 +79356,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070422nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:54+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:54+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:30+00:00",
     "coveredYears": [
       2025
     ],
@@ -79376,9 +79376,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070520nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:55+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:30+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:55+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:30+00:00",
     "coveredYears": [
       2025
     ],
@@ -79396,9 +79396,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070603nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:55+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:31+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:55+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:31+00:00",
     "coveredYears": [
       2025
     ],
@@ -79416,9 +79416,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070617nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:56+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:56+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:32+00:00",
     "coveredYears": [
       2025
     ],
@@ -79436,9 +79436,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/081029nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:56+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:32+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:56+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:32+00:00",
     "coveredYears": [
       2026
     ],
@@ -79456,9 +79456,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/071216nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:57+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:33+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:57+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:33+00:00",
     "coveredYears": [
       2025
     ],
@@ -79476,9 +79476,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/071118nyuusatukekka2.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:57+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:34+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:57+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:34+00:00",
     "coveredYears": [
       2025
     ],
@@ -79496,9 +79496,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/071007nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:58+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:58+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:35+00:00",
     "coveredYears": [
       2025
     ],
@@ -79516,9 +79516,9 @@
     "municipalityCode": "152056",
     "url": "https://www.city.kashiwazaki.lg.jp/material/files/group/10/070909nyuusatukekka.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:58+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:35+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:58+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:35+00:00",
     "coveredYears": [
       2025
     ],
@@ -79536,9 +79536,9 @@
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r2kekka-buppin.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:41:00+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:36+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:41:00+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:36+00:00",
     "coveredYears": [
       2020
     ],
@@ -79547,18 +79547,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8a57-65febac7ec87d\"",
-    "lastModified": "Tue, 10 Nov 2026 13:01:16 GMT",
-    "contentHash": "6963789345ae05e225701cd21d2cfec8d5f47fa7ff83f327dbd291e273b7bb79"
+    "etag": "\"8a97-663ef4c38590b\"",
+    "lastModified": "Thu, 31 Dec 2026 15:01:27 GMT",
+    "contentHash": "4ac14c9b5e6bd5c7034edb761b3d00670b45f3e6aa383b2d61c6c7f2073ee209"
   },
   {
     "id": "ebdfefccc65bc00d",
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r3kekka-buppin.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:41:00+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:41:00+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:37+00:00",
     "coveredYears": [
       2021
     ],
@@ -79567,18 +79567,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8668-65febacb9ff6d\"",
-    "lastModified": "Tue, 10 Nov 2026 13:01:20 GMT",
-    "contentHash": "d5d6b6103dc50c95687fbdf77a35391a6f4384fd2af7508901989465cfd2bb89"
+    "etag": "\"86a8-663ef4c898c6f\"",
+    "lastModified": "Thu, 31 Dec 2026 15:01:32 GMT",
+    "contentHash": "089d4d6c199b35f4265a5e9b7db09c84db886088ccd7eab438a43854f5bc0147"
   },
   {
     "id": "e613573e085057bc",
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/site/nyusatsu/nyusatu-r7kekka-kensetu.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:41:01+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:37+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:41:01+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:37+00:00",
     "coveredYears": [
       2025
     ],
@@ -79587,18 +79587,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8a2a-65febaed36e19\"",
-    "lastModified": "Tue, 10 Nov 2026 13:01:55 GMT",
-    "contentHash": "d28bf688b6d9337bd5f1cc94b86cb8c9ffbae1181a53fa7c6d7142d19d8b043f"
+    "etag": "\"8a6a-663ef4ea1c68e\"",
+    "lastModified": "Thu, 31 Dec 2026 15:02:07 GMT",
+    "contentHash": "a33142bb42e828f3fce92dd04cac963916b9c40c7772a1698c428a6c35a6fda8"
   },
   {
     "id": "72545757cc08a5b3",
     "municipalityCode": "152081",
     "url": "https://www.city.ojiya.niigata.jp/soshiki/kikakuseisaku/nyusatu-r2kekka-kensetu.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:41:02+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:38+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:41:02+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:38+00:00",
     "coveredYears": [
       2020
     ],
@@ -79607,18 +79607,18 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"54ea-65febac861b56\"",
-    "lastModified": "Tue, 10 Nov 2026 13:01:16 GMT",
-    "contentHash": "5dd81ba3faa928e21c6bf4b6a8c0e05027ef56adf3ccdbcf7d9aa7eae08f3451"
+    "etag": "\"552a-663ef4c41d2a1\"",
+    "lastModified": "Thu, 31 Dec 2026 15:01:27 GMT",
+    "contentHash": "a9f4d8ecf8f83dd9db78c9250e78c5f0c5a0f94162ee6009982948ad92392021"
   },
   {
     "id": "234e100ec967b6db",
     "municipalityCode": "152234",
     "url": "https://www.city.agano.niigata.jp/soshiki/zaimuka/nyusatsu_keiyaku/nyusatsu_kekka/index.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T21:01:36+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:44+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T21:01:36+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:44+00:00",
     "coveredYears": [
       2020
     ],
@@ -79627,9 +79627,9 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6aed8f88-c6fe\"",
-    "lastModified": "Fri, 06 Nov 2026 08:27:52 GMT",
-    "contentHash": "084655c7b0ac183ffc5e059811b6bd509100b5cb1ca745b9662c076b36e67404"
+    "etag": "\"6b2cbad8-c703\"",
+    "lastModified": "Thu, 24 Dec 2026 06:25:28 GMT",
+    "contentHash": "fe025307f6f03dbd07bf0814ced69766f86f0508fa5ecb11b84cde896c8808bd"
   },
   {
     "id": "1bade55318a698e0",
@@ -85756,10 +85756,10 @@
     "id": "68a9fdf00d63f18c",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd45577297c1.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-13T09:40:42+00:00",
-    "lastFailureAt": "2026-11-13T02:04:04+00:00",
-    "nextCrawlAt": "2026-11-13T14:04:04+00:00",
+    "lastFailureAt": "2026-12-31T15:31:40+00:00",
+    "nextCrawlAt": "2027-01-01T15:31:40+00:00",
     "coveredYears": [
       2016
     ],
@@ -85777,10 +85777,10 @@
     "id": "54ac7c48448b6d83",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4557745b1d.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-13T09:40:42+00:00",
-    "lastFailureAt": "2026-11-13T02:04:05+00:00",
-    "nextCrawlAt": "2026-11-13T14:04:05+00:00",
+    "lastFailureAt": "2026-12-31T15:31:41+00:00",
+    "nextCrawlAt": "2027-01-01T15:31:41+00:00",
     "coveredYears": [
       2016
     ],
@@ -85798,10 +85798,10 @@
     "id": "7a5f6990746f57e5",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd4557767ea2.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-13T09:40:43+00:00",
-    "lastFailureAt": "2026-11-13T02:04:05+00:00",
-    "nextCrawlAt": "2026-11-13T14:04:05+00:00",
+    "lastFailureAt": "2026-12-31T15:31:42+00:00",
+    "nextCrawlAt": "2027-01-01T15:31:42+00:00",
     "coveredYears": [
       2016
     ],
@@ -85819,10 +85819,10 @@
     "id": "7cb277f1512fb739",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd455778a81a.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-13T09:40:44+00:00",
-    "lastFailureAt": "2026-11-13T02:04:06+00:00",
-    "nextCrawlAt": "2026-11-13T14:04:06+00:00",
+    "lastFailureAt": "2026-12-31T15:31:42+00:00",
+    "nextCrawlAt": "2027-01-01T15:31:42+00:00",
     "coveredYears": [
       2016
     ],
@@ -85840,10 +85840,10 @@
     "id": "1cb6ffccf550540e",
     "municipalityCode": "083020",
     "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/5fd45577b0812.pdf",
-    "failureCount": 1,
+    "failureCount": 2,
     "lastSuccessAt": "2026-10-13T09:40:44+00:00",
-    "lastFailureAt": "2026-11-13T02:04:07+00:00",
-    "nextCrawlAt": "2026-11-13T14:04:07+00:00",
+    "lastFailureAt": "2026-12-31T15:31:43+00:00",
+    "nextCrawlAt": "2027-01-01T15:31:43+00:00",
     "coveredYears": [
       2015,
       2016
@@ -116907,7 +116907,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果公表について（令和８年５月執行分)",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": null,
@@ -121413,9 +121413,9 @@
     "municipalityCode": "400009",
     "url": "https://www.pref.fukuoka.lg.jp/uploaded/attachment/298542.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-10T13:40:51+00:00",
+    "lastSuccessAt": "2026-12-31T15:31:27+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-13T13:40:51+00:00",
+    "nextCrawlAt": "2027-01-03T15:31:27+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "入札結果表 [PDFファイル／142KB]",
@@ -146238,5 +146238,40 @@
     "priority": 1,
     "active": true,
     "lastError": "404 Client Error: Not Found for url: https://www.town.minami.lg.jp/docs/KekkaAList2026k/2026/KekkaAList2026/2026-11-26/1_00112.pdf"
+  },
+  {
+    "id": "0e7fb6954bdd11d4",
+    "municipalityCode": "394122",
+    "url": "https://www.town.shimanto.lg.jp/life/detail.php?hdnKey=12506",
+    "failureCount": 0,
+    "lastSuccessAt": "2026-12-31T15:31:20+00:00",
+    "lastFailureAt": null,
+    "nextCrawlAt": "2027-01-03T15:31:20+00:00",
+    "coveredYears": [
+      2026
+    ],
+    "sourceType": "result",
+    "title": "入札結果公表について（令和８年８月執行分)",
+    "discoveryMethod": "procurement_page",
+    "priority": 1,
+    "active": true,
+    "etag": null,
+    "lastModified": null,
+    "contentHash": "b7f1b7930f2c54f3dd14ed59f6ccd6ff669099d11cb79e6fe1268206085d113b"
+  },
+  {
+    "id": "8f7fc58e36eb3a7d",
+    "municipalityCode": "400009",
+    "url": "https://www.pref.fukuoka.lg.jp/bid-info/mititomizube.html",
+    "failureCount": 0,
+    "lastSuccessAt": null,
+    "lastFailureAt": null,
+    "nextCrawlAt": null,
+    "coveredYears": [],
+    "sourceType": "result",
+    "title": "落札者等の公示について（令和8年度ふくおかみちとみずべの交流会企画・運営業務委託）",
+    "discoveryMethod": "procurement_page",
+    "priority": 3,
+    "active": true
   }
 ]
