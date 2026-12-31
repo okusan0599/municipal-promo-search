@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2026-12-31T15:24:30+00:00",
-  "updated_at": "2026-12-31T15:31:45+00:00",
+  "started_at": "2026-12-31T21:55:23+00:00",
+  "updated_at": "2026-12-31T22:02:58+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 117,
     "status": {
       "state": "error",
-      "started_at": "2026-12-31T15:24:30+00:00",
-      "updated_at": "2026-12-31T15:24:32+00:00",
+      "started_at": "2026-12-31T21:55:23+00:00",
+      "updated_at": "2026-12-31T21:55:24+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -29,29 +29,29 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 79,
-    "failed": 21,
+    "succeeded": 78,
+    "failed": 22,
     "sourcesAdded": 0,
-    "historySourcesAdded": 16
+    "historySourcesAdded": 14
   },
   "direct": {
     "processed": 50,
-    "succeeded": 36,
-    "failed": 14,
-    "projects": 106,
-    "unchanged": 6,
-    "historySourcesAdded": 128
+    "succeeded": 41,
+    "failed": 9,
+    "projects": 154,
+    "unchanged": 5,
+    "historySourcesAdded": 96
   },
   "history": {
     "processed": 30,
-    "succeeded": 25,
-    "failed": 5,
+    "succeeded": 29,
+    "failed": 1,
     "awards": 0,
-    "documents": 27,
-    "unchanged": 18
+    "documents": 0,
+    "unchanged": 29
   },
   "statusNormalized": 0,
-  "historyLinkedProjects": 6,
+  "historyLinkedProjects": 0,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,
@@ -60,7 +60,7 @@
     "sources": 7005,
     "projects": 6471,
     "projectsWithDeadline": 2280,
-    "historySources": 8477,
+    "historySources": 8478,
     "historyMunicipalities": 548,
     "historyAwards": 1952,
     "historyLinkedProjects": 616
@@ -73,7 +73,7 @@
     "sources": 7005,
     "projects": 6471,
     "projectsWithDeadline": 2280,
-    "historySources": 8477,
+    "historySources": 8478,
     "historyMunicipalities": 548,
     "historyAwards": 1952,
     "historyLinkedProjects": 616,
