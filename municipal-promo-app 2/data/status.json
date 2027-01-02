@@ -1,15 +1,15 @@
 {
   "state": "completed",
-  "started_at": "2027-01-01T19:58:55+00:00",
-  "updated_at": "2027-01-01T20:06:47+00:00",
+  "started_at": "2027-01-02T01:15:38+00:00",
+  "updated_at": "2027-01-02T01:23:09+00:00",
   "mode": "github-actions-json",
   "seed": null,
   "kkj": {
     "count": 117,
     "status": {
       "state": "error",
-      "started_at": "2027-01-01T19:58:56+00:00",
-      "updated_at": "2027-01-01T19:58:57+00:00",
+      "started_at": "2027-01-02T01:15:38+00:00",
+      "updated_at": "2027-01-02T01:15:39+00:00",
       "source": "官公需情報ポータルサイト検索API",
       "query_groups_total": 1,
       "query_groups_completed": 1,
@@ -29,29 +29,29 @@
   },
   "discovery": {
     "processed": 100,
-    "succeeded": 85,
-    "failed": 15,
+    "succeeded": 79,
+    "failed": 21,
     "sourcesAdded": 0,
-    "historySourcesAdded": 33
+    "historySourcesAdded": 10
   },
   "direct": {
     "processed": 50,
-    "succeeded": 48,
-    "failed": 2,
-    "projects": 135,
-    "unchanged": 9,
-    "historySourcesAdded": 162
+    "succeeded": 37,
+    "failed": 13,
+    "projects": 125,
+    "unchanged": 14,
+    "historySourcesAdded": 89
   },
   "history": {
     "processed": 30,
     "succeeded": 30,
     "failed": 0,
-    "awards": 1,
-    "documents": 22,
-    "unchanged": 18
+    "awards": 0,
+    "documents": 5,
+    "unchanged": 2
   },
   "statusNormalized": 0,
-  "historyLinkedProjects": 4,
+  "historyLinkedProjects": 0,
   "coverage": {
     "municipalities": 1788,
     "municipalitiesVisited": 1787,

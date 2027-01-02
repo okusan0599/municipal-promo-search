@@ -19608,7 +19608,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果の公表",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b0b8886-3f58\"",
@@ -19626,7 +19626,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "入札結果等の公表",
-    "discoveryMethod": "result_archive_link",
+    "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
     "etag": "\"6b0b889c-77eb\"",
@@ -53274,7 +53274,7 @@
     ],
     "sourceType": "result",
     "title": "入札結果",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
     "etag": "\"20a14-6630ae6d80694\"",
@@ -53292,7 +53292,7 @@
     "coveredYears": [],
     "sourceType": "result",
     "title": "特命随意契約・海外活動契約の公表",
-    "discoveryMethod": "procurement_page",
+    "discoveryMethod": "result_archive_link",
     "priority": 3,
     "active": true
   },
@@ -82805,9 +82805,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_10_27.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:34+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:45+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:34+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:45+00:00",
     "coveredYears": [
       2022
     ],
@@ -82816,8 +82816,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"3e9b16afe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"dfc88e31129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "484eda725fd86ac9f4e865636a7041c32acf8a3caeed64ff81022a4c0f29beed"
   },
   {
@@ -82825,9 +82825,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_10_7.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:35+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:46+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:35+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:46+00:00",
     "coveredYears": [
       2022
     ],
@@ -82836,8 +82836,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"adfd18afe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"542b9131129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "9d2bc29cd3a399fecfb7a3913fd1f3213796c230fb9454ec9ac4547417a34507"
   },
   {
@@ -82845,9 +82845,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_11_24.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:36+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:36+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:47+00:00",
     "coveredYears": [
       2022
     ],
@@ -82856,8 +82856,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"f45f1bafe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"ad8d9331129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "e4c069bcf8525730d6a0665996301a7827c841d8b90f516cf32f450d1d2e77c1"
   },
   {
@@ -82865,9 +82865,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_12_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:37+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:47+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:37+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:47+00:00",
     "coveredYears": [
       2022
     ],
@@ -82876,8 +82876,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"47c21dafe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"f0ef9531129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "09afda9f2da3f666c83d6f27c78ede08e045978f803f40b4d62411763e6391b9"
   },
   {
@@ -82885,9 +82885,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_12_22.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:37+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:48+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:37+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:48+00:00",
     "coveredYears": [
       2022
     ],
@@ -82896,8 +82896,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"47c21dafe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"f0ef9531129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "f327f98805ba5cbd5430f39a6de036f8117078da3dbbcec7b83ecbdb71e520ca"
   },
   {
@@ -82905,9 +82905,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_4_14.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:38+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:49+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:38+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:49+00:00",
     "coveredYears": [
       2022
     ],
@@ -82916,8 +82916,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"a72420afe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"4c529831129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "106bebdca7ba8726ae76bf2b1ce6995804c13049dd36601c36280ed0e6aafb1a"
   },
   {
@@ -82925,9 +82925,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_4_28.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:40+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:50+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:40+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:50+00:00",
     "coveredYears": [
       2022
     ],
@@ -82936,8 +82936,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"3b8722afe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"a8b49a31129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "e0b72995385bf2ca0f54e16dc932c3ae531a564ba9bfd3c08f32e4574bdbbe89"
   },
   {
@@ -82945,9 +82945,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_5_12.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:40+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:40+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:51+00:00",
     "coveredYears": [
       2022
     ],
@@ -82956,8 +82956,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"59e924afe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"fc169d31129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "0493525732ff72f047241f1e736a7fd2e57e1e5704e00ee75211c8e2416f1e21"
   },
   {
@@ -82965,9 +82965,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_5_26.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:41+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:51+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:41+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:51+00:00",
     "coveredYears": [
       2022
     ],
@@ -82976,8 +82976,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"59e924afe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"54799f31129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "ac70ec7f77dbad4431d791b6c20b2be75177a835b5bc1d072db7cc654b6409a9"
   },
   {
@@ -82985,9 +82985,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p012634_d/fil/r4_6_8.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:42+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:52+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:42+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:52+00:00",
     "coveredYears": [
       2022
     ],
@@ -82996,8 +82996,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"6cae29afe71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 16:59:39 GMT",
+    "etag": "\"1b3ea431129add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:04:42 GMT",
     "contentHash": "9b7c5917e6159dd6a2685e042584ddf35b48838436921ef471ed6ad990153f78"
   },
   {
@@ -83005,9 +83005,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_10_12.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:43+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:43+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:53+00:00",
     "coveredYears": [
       2023
     ],
@@ -83016,8 +83016,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"33bc35fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"1c16909b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "5f256510fb60ee2b46c8e7f62d0c3b269e90f82fb1ff342589e90220e450488b"
   },
   {
@@ -83025,9 +83025,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_10_26.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:43+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:53+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:43+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:53+00:00",
     "coveredYears": [
       2023
     ],
@@ -83036,8 +83036,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"33bc35fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"1c16909b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "4662e7afaaabf3529d17db72655e3067c2236a381eebe1900c5b2c03be715fcc"
   },
   {
@@ -83045,9 +83045,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_12_22.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:44+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:54+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:44+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:54+00:00",
     "coveredYears": [
       2023
     ],
@@ -83056,8 +83056,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"a99dc55fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"7278929b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "4c83c6aea9918f3abe7474d4458f02f131a796a3bfa72a5ce6b271582b3352a7"
   },
   {
@@ -83065,9 +83065,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_12_7.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:44+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:55+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:44+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:55+00:00",
     "coveredYears": [
       2023
     ],
@@ -83076,8 +83076,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"b8ffc75fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"d2da949b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "54719df9fa47b683486b2aae57f96eb3caa45c609a2b22425fcd795fbf7ac825"
   },
   {
@@ -83085,9 +83085,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_4_13.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:47+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:47+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:57+00:00",
     "coveredYears": [
       2023
     ],
@@ -83096,8 +83096,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"b8ffc75fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"d2da949b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "6a922c9954ecaca5897c90d64f9b0f27983945acade91325a09fcb4990774da1"
   },
   {
@@ -83105,9 +83105,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_4_27.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:48+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:58+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:48+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:58+00:00",
     "coveredYears": [
       2023
     ],
@@ -83116,8 +83116,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"4c62ca5fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"3c3d979b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "bc21dd4f38c7977c9fde489341b9f069acb132d34d1f5fcf57c21a248dea2577"
   },
   {
@@ -83125,9 +83125,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_5_18.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:49+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:59+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:49+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:59+00:00",
     "coveredYears": [
       2023
     ],
@@ -83136,8 +83136,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"b4c4cc5fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"e119c9b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "afc905505bab36d5c6afd8ed360a2ee6cb6d28ce4f1937f9df9b972a871534cf"
   },
   {
@@ -83145,9 +83145,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_5_25.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:50+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:50+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:00+00:00",
     "coveredYears": [
       2023
     ],
@@ -83156,8 +83156,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"e426cf5fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"35649e9b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "428baa0d33ef9005adbc5aa489e4193107f955eb44b0980476ce567db9f3c27e"
   },
   {
@@ -83165,9 +83165,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p013319_d/fil/r5_6_8.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:50+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:00+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:50+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:00+00:00",
     "coveredYears": [
       2023
     ],
@@ -83176,8 +83176,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"9debd35fff71dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:09:12 GMT",
+    "etag": "\"98c6a09b139add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:14:49 GMT",
     "contentHash": "1abe0152ece32c7479fc775d2f148490716a52e1b99596c3eccfb5aa33c76cb9"
   },
   {
@@ -83185,9 +83185,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p014161_d/fil/R6_10_24.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:51+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:01+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:51+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:01+00:00",
     "coveredYears": [
       2024
     ],
@@ -83196,8 +83196,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"86a87460172dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:23:32 GMT",
+    "etag": "\"89788bb4159add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:29:50 GMT",
     "contentHash": "8babfbe505150860197a5b1c3c975bdc2e78d551e23151e333f41f6dacef7782"
   },
   {
@@ -83205,9 +83205,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p014161_d/fil/R6_11_28.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:23+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:23+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:05+00:00",
     "coveredYears": [
       2024
     ],
@@ -83216,8 +83216,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"86a87460172dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:23:32 GMT",
+    "etag": "\"89788bb4159add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:29:50 GMT",
     "contentHash": "dedeaa2ca36c710a208c2ae30cb65517d03f3fe0ee107c45b7f6f78f98698518"
   },
   {
@@ -83225,9 +83225,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p014161_d/fil/R6_12_19.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:24+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:24+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:06+00:00",
     "coveredYears": [
       2024
     ],
@@ -83236,8 +83236,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"3eb7760172dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:23:32 GMT",
+    "etag": "\"f1da8db4159add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:29:50 GMT",
     "contentHash": "5627b0a61fa209a179c423e588c87e2286c14435c4d3f9d3580abdb0fc8443cd"
   },
   {
@@ -83245,9 +83245,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p014161_d/fil/R6_4_11.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:25+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:06+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:25+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:06+00:00",
     "coveredYears": [
       2024
     ],
@@ -83256,8 +83256,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"4d6d7960172dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:23:33 GMT",
+    "etag": "\"303d90b4159add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:29:50 GMT",
     "contentHash": "e0938be170108c741f2143f7dc8f66d8bb57f78dbfac6b9c1cd68301eb19373a"
   },
   {
@@ -83265,9 +83265,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p014161_d/fil/R6_4_25.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:27+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:07+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:27+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:07+00:00",
     "coveredYears": [
       2024
     ],
@@ -83276,8 +83276,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8fcf7b60172dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:23:33 GMT",
+    "etag": "\"8f9f92b4159add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:29:50 GMT",
     "contentHash": "c101b5340c2eb6034cef5fe7b1edeaaabafd6ecaea8b34db147855304d12b01c"
   },
   {
@@ -83285,9 +83285,9 @@
     "municipalityCode": "182087",
     "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0103/p014161_d/fil/R6_5_16.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:27+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:08+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:27+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:08+00:00",
     "coveredYears": [
       2024
     ],
@@ -83296,8 +83296,8 @@
     "discoveryMethod": "result_archive_link",
     "priority": 1,
     "active": true,
-    "etag": "\"8fcf7b60172dd1:0\"",
-    "lastModified": "Wed, 11 Nov 2026 17:23:33 GMT",
+    "etag": "\"32295b4159add1:0\"",
+    "lastModified": "Fri, 01 Jan 2027 17:29:50 GMT",
     "contentHash": "a3c06f517d7e5d7a07d49e6ad7eca15383500416b9db9827f92f4bde18c08ca6"
   },
   {
@@ -121616,9 +121616,9 @@
     "municipalityCode": "472085",
     "url": "https://www.city.urasoe.lg.jp/doc/63043c0350f259402391c38d/",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:46+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:56+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:46+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:56+00:00",
     "coveredYears": [
       2020,
       2021,
@@ -121686,9 +121686,9 @@
     "municipalityCode": "472085",
     "url": "https://www.city.urasoe.lg.jp/doc/630aba8aea4ac91bd2612ff1/file_contents/file_2026515141246_1.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-11T23:00:47+00:00",
+    "lastSuccessAt": "2027-01-02T01:22:57+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-14T23:00:47+00:00",
+    "nextCrawlAt": "2027-01-05T01:22:57+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "浦添市建設工事請負契約約款（R8.5.1版）[PDF：407KB]",
@@ -134519,9 +134519,9 @@
     "municipalityCode": "392014",
     "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/186058.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:19+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:19+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:03+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "優先交渉権者の決定に関する報告書 [PDFファイル／320KB]",
@@ -134537,9 +134537,9 @@
     "municipalityCode": "392014",
     "url": "https://www.city.kochi.kochi.jp/uploaded/attachment/186059.pdf",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:20+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:03+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:20+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:03+00:00",
     "coveredYears": [],
     "sourceType": "result_pdf",
     "title": "優先交渉権者の提案概要 [PDFファイル／1.88MB]",
@@ -134570,9 +134570,9 @@
     "municipalityCode": "400009",
     "url": "https://www.pref.fukuoka.lg.jp/contents/kohyo20260103.html",
     "failureCount": 0,
-    "lastSuccessAt": "2026-11-12T04:00:21+00:00",
+    "lastSuccessAt": "2027-01-02T01:23:05+00:00",
     "lastFailureAt": null,
-    "nextCrawlAt": "2026-11-15T04:00:21+00:00",
+    "nextCrawlAt": "2027-01-05T01:23:05+00:00",
     "coveredYears": [
       2026
     ],
@@ -134581,9 +134581,9 @@
     "discoveryMethod": "procurement_page",
     "priority": 1,
     "active": true,
-    "etag": "\"106db-6600380afa9c2\"",
-    "lastModified": "Wed, 11 Nov 2026 17:27:00 GMT",
-    "contentHash": "f352f79402c283976078bc8b7e4b572ba79d6fafde918d13125b49554fd8fa57"
+    "etag": "\"10b6b-66405715d9040\"",
+    "lastModified": "Fri, 01 Jan 2027 17:26:39 GMT",
+    "contentHash": "366025a28814d2ace679e230960237919882b64e5dec5e6fd56497a513943141"
   },
   {
     "id": "d569d6406b3c0cd5",
